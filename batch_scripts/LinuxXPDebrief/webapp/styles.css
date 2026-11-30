@@ -1066,6 +1066,73 @@ tbody tr.is-selected td:first-child {
   cursor: default;
 }
 
+.landing-airport-leader {
+  stroke: rgba(129, 169, 216, 0.55);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.landing-airport-node-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.landing-airport-node {
+  position: absolute;
+  display: grid;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  transform: translate(-50%, -50%);
+  place-items: center;
+  border: 1px solid rgba(155, 192, 236, 0.55);
+  border-radius: 50%;
+  background: rgba(17, 31, 42, 0.72);
+  color: #b6c4cc;
+  cursor: pointer;
+  pointer-events: auto;
+  scroll-margin-top: 110px;
+}
+
+.landing-airport-node::before {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #9bc0ec;
+  content: "";
+}
+
+.landing-airport-node span {
+  position: absolute;
+  top: -10px;
+  left: 19px;
+  color: #b6c4cc;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  pointer-events: none;
+  text-shadow: 0 1px 3px #12222e, 1px 0 3px #12222e, 0 -1px 3px #12222e;
+}
+
+.landing-airport-node.is-active {
+  border-color: rgba(86, 211, 194, 0.78);
+  background: rgba(86, 211, 194, 0.17);
+}
+
+.landing-airport-node.is-active::before {
+  background: var(--accent);
+}
+
+.landing-airport-node.is-active span {
+  color: #b4f4e9;
+}
+
+.landing-airport-node:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .airport-marker circle.marker-halo {
   fill: rgba(129, 169, 216, 0.18);
 }
@@ -1102,6 +1169,59 @@ tbody tr.is-selected td:first-child {
 
 .airport-marker.is-active text {
   fill: #b4f4e9;
+}
+
+.landing-map-canvas {
+  aspect-ratio: 960 / 460;
+}
+
+.landing-world-map {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.landing-results-description {
+  margin: 0;
+  padding: 0 20px 14px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.landing-runway-filters {
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  margin-right: 20px;
+  margin-left: 20px;
+}
+
+.landing-profile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+  gap: 14px;
+  padding: 0 20px 20px;
+}
+
+.landing-profile-card {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #314350;
+  border-radius: 9px;
+  background: #111f2a;
+}
+
+.landing-profile-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+}
+
+.landing-profile-card figcaption {
+  overflow-wrap: anywhere;
+  padding: 9px 11px;
+  color: #b7c4cc;
+  font-size: 10px;
 }
 
 .map-caption {

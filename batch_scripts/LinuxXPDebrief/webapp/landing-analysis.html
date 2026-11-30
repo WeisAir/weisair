@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101820" />
+    <meta
+      name="description"
+      content="Explore X-Plane landing profiles by destination airport."
+    />
+    <title>Landing Analysis | WeisAir</title>
+    <link rel="icon" href="./custom_assets/weisair_logo_dark.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./landing-analysis.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="WeisAir home">
+          <img
+            class="brand-logo"
+            src="./custom_assets/weisair_logo_dark.png"
+            alt=""
+          />
+          <span class="brand-divider" aria-hidden="true"></span>
+          <span class="brand-name">WeisAir</span>
+        </a>
+        <nav class="primary-navigation" aria-label="Main navigation">
+          <a href="./index.html">Home</a>
+          <span aria-hidden="true">|</span>
+          <a href="./flight-log.html">Flight Log</a>
+          <span aria-hidden="true">|</span>
+          <a href="./landing-analysis.html" aria-current="page">Landing Analysis</a>
+          <span aria-hidden="true">|</span>
+          <a href="./knowledge-base.html">Knowledge Base</a>
+        </nav>
+        <div class="topbar-meta">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>X-Plane 12</span>
+        </div>
+      </header>
+
+      <main>
+        <section class="page-heading" aria-labelledby="page-title">
+          <div>
+            <p class="eyebrow">ARRIVAL REVIEW</p>
+            <h1 id="page-title">Landing <span>Analysis</span></h1>
+            <p class="page-description">
+              Explore recorded runway profiles by destination airport.
+            </p>
+          </div>
+          <div class="log-status">
+            <span class="status-indicator" aria-hidden="true"></span>
+            <span id="landing-status">Loading destination airports</span>
+          </div>
+        </section>
+
+        <section class="panel map-panel landing-map-panel" aria-labelledby="landing-map-title">
+          <div class="panel-heading map-heading">
+            <div>
+              <p class="eyebrow">DESTINATIONS</p>
+              <h2 id="landing-map-title">Airports you have landed at</h2>
+            </div>
+            <div class="map-legend" aria-label="Map legend">
+              <span><i class="legend-dot"></i> Destination airport</span>
+              <span><i class="legend-dot legend-dot-active"></i> Selected</span>
+            </div>
+          </div>
+          <div class="map-canvas landing-map-canvas">
+            <svg
+              id="landing-map"
+              class="landing-world-map"
+              viewBox="0 0 960 460"
+              role="group"
+              aria-labelledby="landing-world-map-title"
+            >
+              <title id="landing-world-map-title">Map of destination airports</title>
+              <defs>
+                <pattern
+                  id="landing-map-grid"
+                  width="80"
+                  height="80"
+                  patternUnits="userSpaceOnUse"
+                >
+                  <path
+                    d="M 80 0 L 0 0 0 80"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="0.7"
+                  />
+                </pattern>
+              </defs>
+              <rect class="map-ocean" width="960" height="460" rx="14" />
+              <rect class="map-grid" width="960" height="460" />
+              <g id="landing-landmasses"></g>
+              <g id="landing-airport-leaders" aria-hidden="true"></g>
+            </svg>
+            <div
+              class="landing-airport-node-layer"
+              id="landing-airports"
+              role="group"
+              aria-label="Destination airports"
+            ></div>
+            <div class="map-caption">
+              <span id="landing-airport-count">0 destination airports</span>
+              <span class="caption-separator" aria-hidden="true"></span>
+              <span id="landing-map-selection">Select an airport to view its landing profiles</span>
+            </div>
+          </div>
+          <p class="table-hint">
+            Select an airport marker with your mouse or keyboard to see its recorded landing profile images.
+          </p>
+          <p class="map-note" id="landing-map-note" role="status" hidden></p>
+          <div class="error-state" id="landing-error" role="alert" hidden></div>
+        </section>
+
+        <section class="panel landing-results-panel" aria-labelledby="landing-results-title">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">RECORDED PROFILES</p>
+              <h2 id="landing-results-title">Choose a destination airport</h2>
+            </div>
+            <span class="flight-count" id="landing-results-count">— flights</span>
+          </div>
+          <div
+            class="flight-filters landing-runway-filters"
+            id="landing-runway-filters"
+            role="group"
+            aria-label="Filter landing profiles by runway"
+            hidden
+          ></div>
+          <p class="landing-results-description" id="landing-results-description">
+            Select an airport on the map to view the landing profiles generated for its flights.
+          </p>
+          <div class="landing-profile-grid" id="landing-profile-grid"></div>
+          <div class="empty-state" id="landing-empty" hidden>
+            <span class="empty-state-mark" aria-hidden="true">✦</span>
+            <p class="empty-state-title" id="landing-empty-title">No landing profiles available</p>
+            <p id="landing-empty-description"></p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="page-footer">
+        <span>WeisAir</span>
+        <nav aria-label="Legal information">
+          <a href="./datenschutz.html">Datenschutz</a>
+          <a href="./impress.html">Impressum</a>
+        </nav>
+        <span>Built for the love of flying</span>
+      </footer>
+    </div>
+  </body>
+</html>

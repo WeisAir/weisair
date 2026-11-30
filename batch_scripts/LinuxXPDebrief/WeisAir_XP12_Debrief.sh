@@ -20,6 +20,9 @@ WEBAPP_FLIGHT_LOG="${WEBAPP_DATA_DIRECTORY}/FlightLog1.0.csv"
 WEBAPP_PHOTO_SYNC="${SCRIPT_DIR}/sync_webapp_photos.py"
 WEBAPP_STATISTICS_SYNC="${SCRIPT_DIR}/sync_webapp_statistics.py"
 WEBAPP_FLIGHT_PATH_SYNC="${SCRIPT_DIR}/sync_webapp_flight_paths.py"
+WEBAPP_LANDING_SYNC="${SCRIPT_DIR}/sync_webapp_landings.py"
+LANDING_ANALYSIS_SCRIPT="${SCRIPT_DIR}/../ApproachRunwayProfileExporter/map_flightdata_to_runway_profile.py"
+LANDINGS_DIRECTORY="${SCRIPT_DIR}/landings"
 LOG_FILE="${SCRIPT_DIR}/LinuxXPDebrief.log"
 POLL_INTERVAL=5
 FLIGHT_DIRECTORY=""
@@ -62,6 +65,19 @@ sync_webapp_flight_paths() {
         log_status "ERROR: Failed to sync flight paths to the webapp"
         return 1
     fi
+}
+
+sync_webapp_landings() {
+    if [[ ! -f "$WEBAPP_LANDING_SYNC" || ! -r "$WEBAPP_LANDING_SYNC" ]]; then
+        log_status "ERROR: Webapp landing sync script is missing or unreadable: $WEBAPP_LANDING_SYNC"
+        return 1
+    fi
+    log_status "Updating landing analysis in the webapp"
+    if ! "$PYTHON_EXECUTABLE" "$WEBAPP_LANDING_SYNC" >> "$LOG_FILE" 2>&1; then
+        log_status "ERROR: Failed to update landing analysis in the webapp"
+        return 1
+    fi
+    log_status "Successfully updated landing analysis in the webapp"
 }
 
 process_is_active() {
@@ -228,6 +244,33 @@ plot_flight_csv() {
     log_status "Flight plot script completed successfully for $csv_filename"
 }
 
+run_landing_analysis() {
+    local flight_csv
+    flight_csv="${FLIGHT_DIRECTORY}/data/$(basename -- "$FLIGHT_DIRECTORY").csv"
+
+    if [[ ! -f "$LANDING_ANALYSIS_SCRIPT" || ! -r "$LANDING_ANALYSIS_SCRIPT" ]]; then
+        log_status "ERROR: Landing analysis script is missing or unreadable: $LANDING_ANALYSIS_SCRIPT"
+        return 1
+    fi
+    if [[ ! -r "$flight_csv" ]]; then
+        log_status "ERROR: Landing analysis flight CSV is missing or unreadable: $flight_csv"
+        return 1
+    fi
+    if ! command -v -- "$PYTHON_EXECUTABLE" >/dev/null 2>&1; then
+        log_status "ERROR: Python executable was not found: $PYTHON_EXECUTABLE"
+        return 1
+    fi
+
+    log_status "Running landing analysis for $flight_csv"
+    if ! "$PYTHON_EXECUTABLE" "$LANDING_ANALYSIS_SCRIPT" \
+        --flight "$flight_csv" \
+        --output-dir "$LANDINGS_DIRECTORY" >> "$LOG_FILE" 2>&1; then
+        log_status "ERROR: Landing analysis script failed for $flight_csv"
+        return 1
+    fi
+    log_status "Landing analysis script completed successfully for $flight_csv"
+}
+
 copy_xplane_logs() {
     local source_file destination_directory
     destination_directory="${FLIGHT_DIRECTORY}/xp_logs_stats"
@@ -353,6 +396,10 @@ fi
 
 if ! sync_webapp_flight_paths; then
     exit 1
+fi
+
+if ! sync_webapp_landings; then
+    log_status "WARNING: Continuing without landing analysis data in the webapp"
 fi
 
 last_line_count="$(wc -l < "$SOURCE_FILE")"
@@ -484,6 +531,13 @@ PY
         fi
         if ! copy_xplane_logs; then
             exit 1
+        fi
+        if run_landing_analysis; then
+            if ! sync_webapp_landings; then
+                log_status "WARNING: Landing profiles were generated but not published to the webapp"
+            fi
+        else
+            log_status "WARNING: Continuing without a landing profile for $ICAO_A"
         fi
         last_line_count="$current_line_count"
     fi

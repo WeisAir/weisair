@@ -45,6 +45,16 @@ connection; the local track view remains available if the globe cannot load.
 Flight altitude comes from the KML coordinates and waypoint metadata; no
 separate terrain-elevation service is configured.
 
+The debrief watcher also runs
+`../ApproachRunwayProfileExporter/map_flightdata_to_runway_profile.py` against
+each completed flight's copied telemetry CSV. Landing profile PNGs are written
+under `landings/<destination ICAO>` and published to `data/landings`. The
+Landing Analysis page maps destination airports from the flight log; select an
+airport to view its available profile images. The mapper and webapp publication
+results are recorded in `LinuxXPDebrief.log`. The runway filter is populated
+from the runway-direction data generated for each airport and shows profiles
+for one selected runway at a time.
+
 The update script also publishes `data/flight-folders.json` from folders
 present under `flights`. The Photos, Flight Path, and Statistics buttons appear
 only for log entries that match one of those folders. Older log entries without
@@ -64,9 +74,9 @@ statistics, and flight-path publishers.
 
 Upload the contents of this directory, including `data/FlightLog1.0.csv`,
 `data/flight-folders.json`, `data/airports.json`, `data/world-land.json`,
-`data/photos`, `data/statistics`, and `data/flight-paths`, to your static
-hosting space. Keep the `data` and `custom_assets` directories alongside
-`index.html`.
+`data/photos`, `data/statistics`, `data/flight-paths`, and `data/landings`, to
+your static hosting space. Keep the `data` and `custom_assets` directories
+alongside `index.html`.
 
 To upload the current local site over SFTP, configure an SSH alias in
 `~/.ssh/config` with the SFTP hostname, account name, and private-key path, then

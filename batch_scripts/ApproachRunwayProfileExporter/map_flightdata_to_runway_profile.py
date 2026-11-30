@@ -790,6 +790,12 @@ def main():
     )
     parser.add_argument("--flight", required=True, help="Path to X-Plane 12 flight CSV file.")
     parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=Path.cwd(),
+        help="Parent directory for per-airport landing profiles (default: current directory).",
+    )
+    parser.add_argument(
         "--distance-before-thr-nm",
         "--approach-nm",
         dest="distance_before_thr_nm",
@@ -823,7 +829,7 @@ def main():
         raise FileNotFoundError(f"Flight CSV not found: {flight_csv}")
 
     dest_icao = extract_destination_icao(flight_csv)
-    out_dir = Path.cwd() / dest_icao
+    out_dir = args.output_dir.resolve() / dest_icao
     script_dir = Path(__file__).resolve().parent
 
     profile_script = find_runway_profile_script(script_dir)

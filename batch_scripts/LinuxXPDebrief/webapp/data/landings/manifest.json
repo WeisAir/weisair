@@ -1,0 +1,87 @@
+{
+  "version": 2,
+  "airports": [
+    {
+      "icao": "EDDC",
+      "flightCount": 1,
+      "runways": [],
+      "profiles": []
+    },
+    {
+      "icao": "EDDF",
+      "flightCount": 1,
+      "runways": [
+        "07C",
+        "07L",
+        "07R",
+        "18",
+        "25C",
+        "25L",
+        "25R",
+        "36"
+      ],
+      "profiles": [
+        {
+          "src": "data/landings/EDDF/20261026_1045_B738_EDDC_EDDF_EDDF_RWY_25C_flight_profile.png",
+          "name": "20261026_1045_B738_EDDC_EDDF_EDDF_RWY_25C_flight_profile.png",
+          "runway": "25C",
+          "version": "1796077906161552425"
+        }
+      ]
+    },
+    {
+      "icao": "ENBN",
+      "flightCount": 1,
+      "runways": [],
+      "profiles": []
+    },
+    {
+      "icao": "ENKB",
+      "flightCount": 1,
+      "runways": [],
+      "profiles": []
+    },
+    {
+      "icao": "ENOV",
+      "flightCount": 1,
+      "runways": [],
+      "profiles": []
+    },
+    {
+      "icao": "ENRM",
+      "flightCount": 1,
+      "runways": [],
+      "profiles": []
+    },
+    {
+      "icao": "ENVA",
+      "flightCount": 2,
+      "runways": [],
+      "profiles": []
+    },
+    {
+      "icao": "KSFO",
+      "flightCount": 1,
+      "runways": [],
+      "profiles": []
+    },
+    {
+      "icao": "LKVR",
+      "flightCount": 1,
+      "runways": [],
+      "profiles": []
+    },
+    {
+      "icao": "LPMA",
+      "flightCount": 1,
+      "runways": [],
+      "profiles": []
+    },
+    {
+      "icao": "VHHX",
+      "flightCount": 1,
+      "runways": [],
+      "profiles": []
+    }
+  ]
+}

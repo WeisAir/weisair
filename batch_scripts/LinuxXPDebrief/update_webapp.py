@@ -23,6 +23,7 @@ SYNC_SCRIPTS = (
     "sync_webapp_photos.py",
     "sync_webapp_statistics.py",
     "sync_webapp_flight_paths.py",
+    "sync_webapp_landings.py",
 )
 
 
