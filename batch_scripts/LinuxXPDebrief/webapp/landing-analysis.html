@@ -117,7 +117,7 @@
         <section class="panel landing-results-panel" aria-labelledby="landing-results-title">
           <div class="panel-heading">
             <div>
-              <p class="eyebrow">RECORDED PROFILES</p>
+              <p class="eyebrow">APPROACH COMPARISON</p>
               <h2 id="landing-results-title">Choose a destination airport</h2>
             </div>
             <span class="flight-count" id="landing-results-count">— flights</span>
@@ -130,8 +130,70 @@
             hidden
           ></div>
           <p class="landing-results-description" id="landing-results-description">
-            Select an airport on the map to view the landing profiles generated for its flights.
+            Select an airport on the map to compare its recorded approaches.
           </p>
+          <div class="landing-chart-controls" id="landing-chart-controls" hidden>
+            <div
+              class="landing-flight-filters"
+              id="landing-flight-filters"
+              role="group"
+              aria-label="Select flights to compare"
+            ></div>
+            <div
+              class="landing-approach-window"
+              id="landing-approach-window"
+              role="group"
+              aria-label="Approach distance before threshold"
+            >
+              <span>Approach</span>
+              <button class="flight-filter" type="button" data-approach-window="1" aria-pressed="false">1 NM</button>
+              <button class="flight-filter" type="button" data-approach-window="2" aria-pressed="false">2 NM</button>
+              <button class="flight-filter is-active" type="button" data-approach-window="3" aria-pressed="true">3 NM</button>
+            </div>
+            <label class="landing-runway-toggle">
+              <input id="landing-runway-toggle" type="checkbox" checked />
+              <span>Show runway overlay</span>
+            </label>
+            <label class="landing-runway-toggle">
+              <input id="landing-runway-profile-toggle" type="checkbox" checked />
+              <span>Real runway profile</span>
+            </label>
+          </div>
+          <p class="landing-comparison-status" id="landing-comparison-status" role="status" hidden></p>
+          <div
+            class="landing-comparison-error"
+            id="landing-comparison-error"
+            role="alert"
+            hidden
+          ></div>
+          <div class="landing-comparison-layout">
+            <div
+              class="landing-comparison-chart"
+              id="landing-comparison-chart"
+              aria-label="Interactive landing approach comparison chart"
+            ></div>
+            <aside
+              class="landing-flight-metrics"
+              id="landing-flight-metrics"
+              aria-label="Flight metrics at selected aircraft position"
+              hidden
+            ></aside>
+          </div>
+          <div class="landing-flight-scrubber" id="landing-flight-scrubber" hidden>
+            <label for="landing-flight-position">Aircraft position</label>
+            <input
+              id="landing-flight-position"
+              type="range"
+              min="0"
+              max="100"
+              step="1"
+              value="0"
+              aria-valuetext="0% from approach start to touchdown"
+            />
+            <output id="landing-flight-position-value" for="landing-flight-position">0%</output>
+            <span>Scrub selected approaches from the chosen window to touchdown.</span>
+          </div>
+          <h3 class="landing-image-heading" id="landing-image-heading" hidden>Generated profile images</h3>
           <div class="landing-profile-grid" id="landing-profile-grid"></div>
           <div class="empty-state" id="landing-empty" hidden>
             <span class="empty-state-mark" aria-hidden="true">✦</span>

@@ -88,14 +88,24 @@ def publish_profiles(destination_counts):
                 destination = output_directory / source.name
                 shutil.copy2(source, destination)
                 relative_path = (Path("data") / "landings" / icao / source.name).as_posix()
-                profiles.append(
-                    {
-                        "src": quote(relative_path, safe="/"),
-                        "name": source.name,
-                        "runway": runway_match.group(1).upper(),
-                        "version": str(source.stat().st_mtime_ns),
-                    }
+                profile = {
+                    "src": quote(relative_path, safe="/"),
+                    "name": source.name,
+                    "runway": runway_match.group(1).upper(),
+                    "version": str(source.stat().st_mtime_ns),
+                }
+                data_source = source.with_name(
+                    f"{source.name.removesuffix('_flight_profile.png')}_landing_data.json"
                 )
+                if data_source.is_file():
+                    data_destination = output_directory / data_source.name
+                    shutil.copy2(data_source, data_destination)
+                    data_relative_path = (
+                        Path("data") / "landings" / icao / data_source.name
+                    ).as_posix()
+                    profile["dataSrc"] = quote(data_relative_path, safe="/")
+                    profile["dataVersion"] = str(data_source.stat().st_mtime_ns)
+                profiles.append(profile)
         airports.append(
             {
                 "icao": icao,
@@ -105,7 +115,7 @@ def publish_profiles(destination_counts):
             }
         )
 
-    manifest = {"version": 2, "airports": airports}
+    manifest = {"version": 3, "airports": airports}
     temporary_path = MANIFEST_PATH.with_name(f".{MANIFEST_PATH.name}.{os.getpid()}.tmp")
     try:
         with temporary_path.open("w", encoding="utf-8") as manifest_file:

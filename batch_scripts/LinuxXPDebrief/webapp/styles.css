@@ -1194,6 +1194,384 @@ tbody tr.is-selected td:first-child {
   margin-left: 20px;
 }
 
+.landing-chart-controls {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 20px 12px;
+}
+
+.landing-flight-filters {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.landing-approach-window {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 3px;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: rgba(13, 21, 28, 0.45);
+}
+
+.landing-approach-window > span {
+  padding: 0 6px;
+  color: #91a2ae;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.landing-approach-window .flight-filter {
+  min-width: 46px;
+  min-height: 30px;
+  padding: 5px 7px;
+}
+
+.landing-runway-toggle {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: rgba(13, 21, 28, 0.45);
+  color: #b7c4cc;
+  cursor: pointer;
+  font-size: 11px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.landing-runway-toggle input {
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.landing-flight-option {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 7px;
+  max-width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: rgba(13, 21, 28, 0.45);
+  color: #b7c4cc;
+  cursor: pointer;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.landing-flight-option input {
+  flex: 0 0 auto;
+  margin: 1px 0 0;
+}
+
+.landing-flight-option span {
+  overflow-wrap: anywhere;
+}
+
+.landing-comparison-status,
+.landing-comparison-error {
+  margin: 0 20px 12px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.landing-comparison-error {
+  color: #ff9a91;
+}
+
+.landing-comparison-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 230px;
+  align-items: stretch;
+  gap: 14px;
+  margin: 0 16px 18px;
+}
+
+.landing-comparison-chart {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: #111f2a;
+}
+
+.landing-comparison-chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-family: inherit;
+}
+
+.landing-chart-title {
+  fill: var(--text);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.landing-chart-tick {
+  fill: #91a2ae;
+  font-size: 10px;
+}
+
+.landing-chart-axis-label {
+  fill: #b7c4cc;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.landing-chart-grid {
+  stroke: rgba(139, 154, 166, 0.16);
+  stroke-width: 1;
+}
+
+.landing-chart-axis {
+  stroke: #536875;
+  stroke-width: 1;
+}
+
+.landing-chart-threshold {
+  stroke: #f0a36d;
+  stroke-dasharray: 4 4;
+  stroke-width: 1.2;
+}
+
+.landing-runway-pavement {
+  fill: #383c42;
+  stroke: #f5f5f5;
+  stroke-width: 1;
+}
+
+.landing-runway-marking {
+  fill: #f5f5f5;
+}
+
+.landing-runway-centerline {
+  stroke: #f5f5f5;
+  stroke-dasharray: 6 5;
+  stroke-width: 1;
+}
+
+.landing-runway-number {
+  fill: #f5f5f5;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.landing-chart-runway {
+  fill: none;
+  stroke: #82939b;
+  stroke-width: 2;
+  stroke-dasharray: 5 3;
+}
+
+.landing-chart-glide-path {
+  fill: none;
+  stroke: #f0a36d;
+  stroke-dasharray: 7 4;
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+.landing-chart-glide-path-label {
+  fill: #f0a36d;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.landing-chart-flight {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.landing-chart-touchdown {
+  stroke: #101820;
+  stroke-width: 1.5;
+}
+
+.landing-aircraft-marker {
+  fill: #fff;
+  stroke: #101820;
+  stroke-width: 0.8;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.landing-flight-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: #111f2a;
+}
+
+.landing-flight-metrics[hidden] {
+  display: none;
+}
+
+.landing-flight-metrics-title,
+.landing-flight-metrics-card h4 {
+  margin: 0;
+  color: var(--text);
+}
+
+.landing-flight-metrics-title {
+  font-size: 13px;
+}
+
+.landing-flight-metrics-card {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  padding-top: 9px;
+  border-top: 1px solid var(--border);
+}
+
+.landing-flight-metrics-card h4 {
+  overflow: hidden;
+  margin-bottom: 7px;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.landing-flight-metrics-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px 8px;
+  margin: 0;
+  font-size: 10px;
+}
+
+.landing-flight-metrics-list dt {
+  color: #b7c4cc;
+}
+
+.landing-flight-metrics-list dd {
+  margin: 0;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  text-align: right;
+}
+
+.landing-flight-wind {
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  margin: auto 0;
+  padding-top: 10px;
+  text-align: center;
+}
+
+.landing-flight-wind svg {
+  display: block;
+  width: 128px;
+  height: 106px;
+}
+
+.landing-flight-wind-runway {
+  fill: #383c42;
+  stroke: #82939b;
+  stroke-width: 1.5;
+}
+
+.landing-flight-wind-centerline {
+  stroke: #f5f5f5;
+  stroke-dasharray: 5 4;
+  stroke-width: 1;
+}
+
+.landing-flight-wind-arrow {
+  pointer-events: none;
+}
+
+.landing-flight-wind-arrow line {
+  stroke-width: 3;
+  vector-effect: non-scaling-stroke;
+}
+
+.landing-flight-wind-arrow path {
+  stroke: none;
+}
+
+.landing-flight-wind-caption,
+.landing-flight-wind-angle {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.landing-flight-wind-caption {
+  color: var(--text);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.landing-flight-wind-angle {
+  color: var(--accent);
+  font-size: 10px;
+}
+
+.landing-flight-scrubber {
+  display: grid;
+  grid-template-columns: auto minmax(100px, 1fr) auto;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 0 20px 20px;
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: rgba(13, 21, 28, 0.45);
+  color: #b7c4cc;
+  font-size: 11px;
+}
+
+.landing-flight-scrubber label {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.landing-flight-scrubber input {
+  width: 100%;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.landing-flight-scrubber output {
+  min-width: 38px;
+  color: var(--accent);
+  font-weight: 700;
+  text-align: right;
+}
+
+.landing-flight-scrubber > span {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.landing-image-heading {
+  margin: 0 20px 12px;
+  color: var(--text);
+  font-size: 14px;
+}
+
 .landing-profile-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
@@ -1284,6 +1662,28 @@ tbody tr.is-selected td:first-child {
     width: min(100% - 40px, 1560px);
   }
 
+  .landing-comparison-layout {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .landing-flight-metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .landing-flight-metrics-title {
+    grid-column: 1 / -1;
+  }
+
+  .landing-flight-metrics-card {
+    flex: initial;
+  }
+
+  .landing-flight-wind {
+    margin: 14px auto 0;
+  }
+
   .stats-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1358,6 +1758,21 @@ tbody tr.is-selected td:first-child {
     padding-right: 5px;
     padding-left: 5px;
     font-size: 10px;
+  }
+
+  .landing-chart-controls {
+    flex-direction: column-reverse;
+    margin-right: 12px;
+    margin-left: 12px;
+  }
+
+  .landing-runway-toggle {
+    align-self: flex-end;
+  }
+
+  .landing-flight-scrubber {
+    margin-right: 12px;
+    margin-left: 12px;
   }
 
   .stat-card {

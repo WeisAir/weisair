@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "airports": [
     {
       "icao": "EDDC",
@@ -25,15 +25,29 @@
           "src": "data/landings/EDDF/20261026_1045_B738_EDDC_EDDF_EDDF_RWY_25C_flight_profile.png",
           "name": "20261026_1045_B738_EDDC_EDDF_EDDF_RWY_25C_flight_profile.png",
           "runway": "25C",
-          "version": "1796077906161552425"
+          "version": "1796163326239565924",
+          "dataSrc": "data/landings/EDDF/20261026_1045_B738_EDDC_EDDF_EDDF_RWY_25C_landing_data.json",
+          "dataVersion": "1796163326318964692"
         }
       ]
     },
     {
       "icao": "ENBN",
       "flightCount": 1,
-      "runways": [],
-      "profiles": []
+      "runways": [
+        "04",
+        "22"
+      ],
+      "profiles": [
+        {
+          "src": "data/landings/ENBN/20261028_2156_BE58_ENRM_ENBN_ENBN_RWY_04_flight_profile.png",
+          "name": "20261028_2156_BE58_ENRM_ENBN_ENBN_RWY_04_flight_profile.png",
+          "runway": "04",
+          "version": "1796162922575397652",
+          "dataSrc": "data/landings/ENBN/20261028_2156_BE58_ENRM_ENBN_ENBN_RWY_04_landing_data.json",
+          "dataVersion": "1796162922658641708"
+        }
+      ]
     },
     {
       "icao": "ENKB",

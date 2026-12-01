@@ -21,6 +21,7 @@ Features:
 
 import argparse
 import csv
+import json
 import math
 import re
 import subprocess
@@ -83,6 +84,24 @@ def project_to_runway_frame(
     along_m = pt_north * u_along_n + pt_east * u_along_e
     cross_m = pt_north * u_right_n + pt_east * u_right_e
     return along_m, cross_m, rwy_len_m
+
+
+def initial_bearing_deg(
+    start_lat: float,
+    start_lon: float,
+    end_lat: float,
+    end_lon: float,
+) -> float:
+    """Return the initial true bearing from the runway threshold toward its far end."""
+    start_lat_rad = math.radians(start_lat)
+    end_lat_rad = math.radians(end_lat)
+    delta_lon_rad = math.radians(end_lon - start_lon)
+    east = math.sin(delta_lon_rad) * math.cos(end_lat_rad)
+    north = (
+        math.cos(start_lat_rad) * math.sin(end_lat_rad)
+        - math.sin(start_lat_rad) * math.cos(end_lat_rad) * math.cos(delta_lon_rad)
+    )
+    return (math.degrees(math.atan2(east, north)) + 360.0) % 360.0
 
 
 # ==============================================================================
@@ -173,8 +192,23 @@ def load_flight_csv(csv_path: Path) -> dict:
         idx_palt = find_col("p_alt_ftmsl", "p-alt_ftmsl", "p-alt__ftmsl", "alt_ftmsl")
         idx_time = find_col("real_time", "totl_time", "missn_time", "time")
         idx_vvi = find_col("vvi_fpm", "vvi__fpm")
+        idx_speed = find_col("vind_kias")
+        idx_heading = find_col("hdg_true")
+        idx_wind_speed = find_col("weather_wind_kts")
+        idx_wind_direction = find_col("weather_wind_dir")
 
         lats, lons, cg_msl, gear_agl, terrn_msl, p_alt, times, vvi = [], [], [], [], [], [], [], []
+        speed_kias, heading_true_deg, wind_speed_kts, wind_from_true_deg = [], [], [], []
+
+        def optional_float(row: list[str], index: int | None) -> float:
+            if index is None or index >= len(row) or not row[index].strip():
+                return np.nan
+            try:
+                value = float(row[index])
+            except ValueError:
+                return np.nan
+            return value if np.isfinite(value) and value != -999.0 else np.nan
+
         for row in reader:
             if len(row) <= max(idx_lat, idx_lon):
                 continue
@@ -190,7 +224,11 @@ def load_flight_csv(csv_path: Path) -> dict:
             terrn_msl.append(float(row[idx_terrn]) if idx_terrn is not None and row[idx_terrn].strip() else np.nan)
             p_alt.append(float(row[idx_palt]) if idx_palt is not None and row[idx_palt].strip() else np.nan)
             times.append(float(row[idx_time]) if idx_time is not None and row[idx_time].strip() else float(len(times)))
-            vvi.append(float(row[idx_vvi]) if idx_vvi is not None and row[idx_vvi].strip() else np.nan)
+            vvi.append(optional_float(row, idx_vvi))
+            speed_kias.append(optional_float(row, idx_speed))
+            heading_true_deg.append(optional_float(row, idx_heading))
+            wind_speed_kts.append(optional_float(row, idx_wind_speed))
+            wind_from_true_deg.append(optional_float(row, idx_wind_direction))
 
     return {
         "lat": np.array(lats),
@@ -201,6 +239,10 @@ def load_flight_csv(csv_path: Path) -> dict:
         "p_alt": np.array(p_alt),
         "time": np.array(times),
         "vvi": np.array(vvi),
+        "speed_kias": np.array(speed_kias),
+        "heading_true_deg": np.array(heading_true_deg),
+        "wind_speed_kts": np.array(wind_speed_kts),
+        "wind_from_true_deg": np.array(wind_from_true_deg),
     }
 
 
@@ -241,6 +283,30 @@ def compute_wheel_altitude_ft(flight: dict, on_ground_mask: np.ndarray) -> tuple
         return palt + offset, f"QNH-Adjusted Pressure Altitude (p-alt {offset:+.1f} ft)"
 
     raise RuntimeError("No valid altitude columns found in flight CSV.")
+
+
+def derive_vertical_speed_fpm(times: np.ndarray, altitudes_ft: np.ndarray) -> np.ndarray:
+    """Derive a smoothed vertical speed from neighboring altitude samples."""
+    vertical_speed = np.full(len(times), np.nan)
+    for index in range(len(times)):
+        start = max(0, index - 2)
+        end = min(len(times), index + 3)
+        sample_times = times[start:end]
+        sample_altitudes = altitudes_ft[start:end]
+        valid = np.isfinite(sample_times) & np.isfinite(sample_altitudes)
+        if np.count_nonzero(valid) < 2:
+            continue
+        sample_times = sample_times[valid]
+        sample_altitudes = sample_altitudes[valid]
+        centered_times = sample_times - np.mean(sample_times)
+        denominator = float(np.sum(centered_times**2))
+        if denominator <= 0.0:
+            continue
+        centered_altitudes = sample_altitudes - np.mean(sample_altitudes)
+        vertical_speed[index] = (
+            float(np.sum(centered_times * centered_altitudes)) / denominator * 60.0
+        )
+    return vertical_speed
 
 
 # ==============================================================================
@@ -549,6 +615,7 @@ def plot_flight_on_runway(
     lateral_margin_m: float,
     lateral_auto: bool,
     out_png: Path,
+    out_json: Path,
 ):
     thr_id = match["thr_id"]
     end_id = match["end_id"]
@@ -607,6 +674,68 @@ def plot_flight_on_runway(
     tch_ft = float(alt_w[thr_idx] - rwy_elev_ft[0])
 
     td = detect_touchdown(along_w, cross_w, alt_w, rwy_dist_m, rwy_elev_ft, sub_w)
+    derived_vertical_speed = derive_vertical_speed_fpm(sub_w["time"], alt_w)
+
+    filename_parts = flight_csv.stem.split("_")
+    landing_data = {
+        "version": 1,
+        "airport": icao,
+        "runway": thr_id,
+        "oppositeRunway": end_id,
+        "runwayHeadingTrueDeg": initial_bearing_deg(
+            match["thr_lat"], match["thr_lon"], match["end_lat"], match["end_lon"]
+        ),
+        "flight": flight_csv.stem,
+        "date": filename_parts[0] if len(filename_parts) >= 5 else None,
+        "time": filename_parts[1] if len(filename_parts) >= 5 else None,
+        "aircraft": filename_parts[2] if len(filename_parts) >= 5 else "Unknown",
+        "departure": filename_parts[-2] if len(filename_parts) >= 5 else None,
+        "windowNm": distance_before_thr_nm,
+        "runwayProfile": {
+            "lengthM": float(rwy_len_m),
+            "widthM": float(rwy_width_m),
+            "distanceM": [float(value) for value in rwy_dist_m],
+            "elevationFtMsl": [float(value) for value in rwy_elev_ft],
+        },
+        "touchdown": None
+        if td is None
+        else {
+            "distanceM": float(td["along_m"]),
+            "lateralOffsetM": float(td["cross_m"]),
+            "altitudeFtMsl": float(td["elev_ft"]),
+            "verticalSpeedFpm": float(td["fpm"]) if np.isfinite(td["fpm"]) else None,
+        },
+        "samples": [
+            {
+                "timeSeconds": float(sub_w["time"][index]),
+                "distanceM": float(along_w[index]),
+                "lateralOffsetM": float(cross_w[index]),
+                "altitudeFtMsl": float(alt_w[index])
+                if np.isfinite(alt_w[index])
+                else None,
+                "speedKias": float(sub_w["speed_kias"][index])
+                if np.isfinite(sub_w["speed_kias"][index])
+                else None,
+                "verticalSpeedFpm": float(sub_w["vvi"][index])
+                if np.isfinite(sub_w["vvi"][index])
+                else (
+                    float(derived_vertical_speed[index])
+                    if np.isfinite(derived_vertical_speed[index])
+                    else None
+                ),
+                "headingTrueDeg": float(sub_w["heading_true_deg"][index]) % 360.0
+                if np.isfinite(sub_w["heading_true_deg"][index])
+                else None,
+                "windSpeedKts": float(sub_w["wind_speed_kts"][index])
+                if np.isfinite(sub_w["wind_speed_kts"][index])
+                else None,
+                "windFromTrueDeg": float(sub_w["wind_from_true_deg"][index]) % 360.0
+                if np.isfinite(sub_w["wind_from_true_deg"][index])
+                else None,
+            }
+            for index in range(len(along_w))
+        ],
+    }
 
     fig, (ax_vert, ax_lat) = plt.subplots(
         2,
@@ -768,6 +897,15 @@ def plot_flight_on_runway(
     fig.subplots_adjust(top=0.84, bottom=0.09, left=0.08, right=0.97)
     plt.savefig(out_png)
     print(f"Saved flight-to-runway profile chart to: {out_png}")
+    temporary_path = out_json.with_name(f".{out_json.name}.tmp")
+    try:
+        with temporary_path.open("w", encoding="utf-8") as data_file:
+            json.dump(landing_data, data_file, ensure_ascii=False, allow_nan=False)
+            data_file.write("\n")
+        temporary_path.replace(out_json)
+    finally:
+        temporary_path.unlink(missing_ok=True)
+    print(f"Saved interactive landing data to: {out_json}")
 
 
 # ==============================================================================
@@ -841,6 +979,7 @@ def main():
 
     rwy_width_m = get_runway_width_from_scenery(dest_icao, match["thr_id"], match["end_id"])
     out_png = out_dir / f"{flight_csv.stem}_{dest_icao}_RWY_{match['thr_id']}_flight_profile.png"
+    out_json = out_dir / f"{flight_csv.stem}_{dest_icao}_RWY_{match['thr_id']}_landing_data.json"
 
     print(
         f"Matched approach to {dest_icao} RWY {match['thr_id']} "
@@ -856,6 +995,7 @@ def main():
         lateral_margin_m=args.lateral_margin_m,
         lateral_auto=args.lateral_auto,
         out_png=out_png,
+        out_json=out_json,
     )
 
 

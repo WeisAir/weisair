@@ -47,13 +47,28 @@ separate terrain-elevation service is configured.
 
 The debrief watcher also runs
 `../ApproachRunwayProfileExporter/map_flightdata_to_runway_profile.py` against
-each completed flight's copied telemetry CSV. Landing profile PNGs are written
-under `landings/<destination ICAO>` and published to `data/landings`. The
-Landing Analysis page maps destination airports from the flight log; select an
-airport to view its available profile images. The mapper and webapp publication
-results are recorded in `LinuxXPDebrief.log`. The runway filter is populated
-from the runway-direction data generated for each airport and shows profiles
-for one selected runway at a time.
+each completed flight's copied telemetry CSV. Landing profile PNGs and
+runway-relative approach data are written under
+`landings/<destination ICAO>` and published to `data/landings`. When wind
+telemetry is present, its speed and direction are included per sample so the
+runway wind indicator is populated automatically for new flights. The Landing
+Analysis page maps destination airports from the flight log; select an airport
+and runway, then choose flights to compare their altitude and lateral approach
+tracks in the interactive chart. Use the runway-overlay checkbox to show or
+hide runway markings in the lateral chart. The real runway profile is shown by
+default; uncheck its option to use a flat runway reference. Choose a 1, 2, or
+3 NM approach window above the chart. Use the slider below it to scrub the
+selected aircraft markers from the start of the approach window to touchdown.
+The metrics beside the chart follow the slider and show altitude, indicated
+airspeed, vertical speed, true heading, and current approach angle for each
+selected flight. The altitude plot includes a 3-degree reference glide path
+that crosses 50 feet above the runway threshold; the lower aircraft markers
+rotate relative to the runway heading to show heading corrections. Wind
+direction is shown beside the chart as an arrow relative to a runway marker,
+with its direction, speed, and runway-relative angle; it follows the selected
+aircraft position.
+Generated profile images remain available below the chart. The mapper and
+webapp publication results are recorded in `LinuxXPDebrief.log`.
 
 The update script also publishes `data/flight-folders.json` from folders
 present under `flights`. The Photos, Flight Path, and Statistics buttons appear
@@ -68,7 +83,7 @@ gallery wraps from the last image to the first and vice versa.
 For a manual refresh after changing debrief data outside the watcher, run
 `python3 ../update_webapp.py` from this directory. It updates
 `data/FlightLog1.0.csv` only when its contents differ, then runs the screenshot,
-statistics, and flight-path publishers.
+statistics, flight-path, and landing-analysis publishers.
 
 ## Host online
 
