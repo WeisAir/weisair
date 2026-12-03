@@ -70,11 +70,11 @@ aircraft position.
 Generated profile images remain available below the chart. The mapper and
 webapp publication results are recorded in `LinuxXPDebrief.log`.
 
-The update script also publishes `data/flight-folders.json` from folders
-present under `flights`. The Photos, Flight Path, and Statistics buttons appear
-only for log entries that match one of those folders. Older log entries without
-a corresponding folder remain visible in the table and on the map, without
-those buttons.
+The debrief watcher and update script publish `data/flight-folders.json` from
+folders present under `flights`. The Photos, Flight Path, and Statistics
+buttons appear only for log entries that match one of those folders. Older log
+entries without a corresponding folder remain visible in the table and on the
+map, without those buttons.
 
 Open a gallery image to view it enlarged. Use the viewer's previous/next
 buttons or the left/right arrow keys to browse that flight's screenshots; the

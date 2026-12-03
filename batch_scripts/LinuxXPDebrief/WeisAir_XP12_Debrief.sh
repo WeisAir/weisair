@@ -20,6 +20,7 @@ WEBAPP_FLIGHT_LOG="${WEBAPP_DATA_DIRECTORY}/FlightLog1.0.csv"
 WEBAPP_PHOTO_SYNC="${SCRIPT_DIR}/sync_webapp_photos.py"
 WEBAPP_STATISTICS_SYNC="${SCRIPT_DIR}/sync_webapp_statistics.py"
 WEBAPP_FLIGHT_PATH_SYNC="${SCRIPT_DIR}/sync_webapp_flight_paths.py"
+WEBAPP_FLIGHT_FOLDERS_SYNC="${SCRIPT_DIR}/sync_webapp_flight_folders.py"
 WEBAPP_LANDING_SYNC="${SCRIPT_DIR}/sync_webapp_landings.py"
 LANDING_ANALYSIS_SCRIPT="${SCRIPT_DIR}/../ApproachRunwayProfileExporter/map_flightdata_to_runway_profile.py"
 LANDINGS_DIRECTORY="${SCRIPT_DIR}/landings"
@@ -63,6 +64,17 @@ sync_webapp_flight_paths() {
     fi
     if ! "$PYTHON_EXECUTABLE" "$WEBAPP_FLIGHT_PATH_SYNC" >> "$LOG_FILE" 2>&1; then
         log_status "ERROR: Failed to sync flight paths to the webapp"
+        return 1
+    fi
+}
+
+sync_webapp_flight_folders() {
+    if [[ ! -f "$WEBAPP_FLIGHT_FOLDERS_SYNC" || ! -r "$WEBAPP_FLIGHT_FOLDERS_SYNC" ]]; then
+        log_status "ERROR: Webapp flight folder sync script is missing or unreadable: $WEBAPP_FLIGHT_FOLDERS_SYNC"
+        return 1
+    fi
+    if ! "$PYTHON_EXECUTABLE" "$WEBAPP_FLIGHT_FOLDERS_SYNC" >> "$LOG_FILE" 2>&1; then
+        log_status "ERROR: Failed to sync flight folders to the webapp"
         return 1
     fi
 }
@@ -386,6 +398,10 @@ if ! cp -- "$SOURCE_FILE" "$WEBAPP_FLIGHT_LOG"; then
     exit 1
 fi
 
+if ! sync_webapp_flight_folders; then
+    exit 1
+fi
+
 if ! sync_webapp_photos; then
     exit 1
 fi
@@ -506,6 +522,9 @@ PY
         IFS=$'\t' read -r ACF ICAO_D ICAO_A DATE_FLIGHT TIME_FLIGHT <<< "$flight_info"
         log_status "Detected $((current_line_count - last_line_count)) new line(s); copied $current_line_count lines to $DESTINATION_FILE; ACF=$ACF ICAO_D=$ICAO_D ICAO_A=$ICAO_A DATE_FLIGHT=$DATE_FLIGHT TIME_FLIGHT=$TIME_FLIGHT"
         if ! create_flight_directories; then
+            exit 1
+        fi
+        if ! sync_webapp_flight_folders; then
             exit 1
         fi
         if ! copy_udp_logger_csv; then

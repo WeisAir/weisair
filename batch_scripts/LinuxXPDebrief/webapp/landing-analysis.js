@@ -805,6 +805,7 @@ function renderFlightFilters(flights) {
   const coloredFlights = flights.map((flight, colorIndex) => ({ ...flight, colorIndex }));
   selectedComparisonFlights = coloredFlights;
   landingFlightFilters.replaceChildren();
+  landingFlightFilters.hidden = coloredFlights.length < 2;
   coloredFlights.forEach(({ profile, data }, index) => {
     const label = document.createElement("label");
     label.className = "landing-flight-option";

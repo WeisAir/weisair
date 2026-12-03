@@ -645,9 +645,15 @@ def plot_flight_on_runway(
         )
 
     idx_candidates = np.where(in_window)[0]
-    first_idx = int(idx_candidates[0])
+    segment_starts = np.flatnonzero(np.diff(idx_candidates) > 1) + 1
+    first_idx = (
+        int(idx_candidates[segment_starts[-1]])
+        if segment_starts.size
+        else int(idx_candidates[0])
+    )
     last_idx = int(idx_candidates[-1])
-    for i in idx_candidates:
+    # Ignore earlier overflights that only happen to share the runway's along-track window.
+    for i in idx_candidates[idx_candidates >= first_idx]:
         if along_m[i] > 100.0 and abs(cross_m[i]) > rwy_width_m * 0.85:
             last_idx = int(i)
             break

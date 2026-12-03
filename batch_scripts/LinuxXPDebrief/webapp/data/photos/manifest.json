@@ -388,6 +388,136 @@
         "width": 1920,
         "height": 1080
       }
+    ],
+    "20261203_2238_BE58_EDAB_EDBX": [
+      {
+        "src": "data/photos/20261203_2238_BE58_EDAB_EDBX/photo-001.webp",
+        "originalName": "Baron_58 - 2026-12-03 10.39.39 PM.png",
+        "sourceSize": 5183461,
+        "sourceModifiedNs": "1796333979848366235",
+        "size": 156014,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261203_2238_BE58_EDAB_EDBX/photo-002.webp",
+        "originalName": "Baron_58 - 2026-12-03 10.43.07 PM.png",
+        "sourceSize": 5010692,
+        "sourceModifiedNs": "1796334187790258211",
+        "size": 125130,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261203_2238_BE58_EDAB_EDBX/photo-003.webp",
+        "originalName": "Baron_58 - 2026-12-03 10.43.13 PM.png",
+        "sourceSize": 4015795,
+        "sourceModifiedNs": "1796334194541254785",
+        "size": 102534,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261203_2238_BE58_EDAB_EDBX/photo-004.webp",
+        "originalName": "Baron_58 - 2026-12-03 10.44.34 PM.png",
+        "sourceSize": 5268959,
+        "sourceModifiedNs": "1796334275061214238",
+        "size": 155338,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261203_2238_BE58_EDAB_EDBX/photo-005.webp",
+        "originalName": "Baron_58 - 2026-12-03 10.46.31 PM.png",
+        "sourceSize": 4119480,
+        "sourceModifiedNs": "1796334392129156215",
+        "size": 106636,
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "20261203_2311_B738_EDFH_EDDF": [
+      {
+        "src": "data/photos/20261203_2311_B738_EDFH_EDDF/photo-001.webp",
+        "originalName": "b738 - 2026-12-03 11.15.01 PM.png",
+        "sourceSize": 3443911,
+        "sourceModifiedNs": "1796336101667509292",
+        "size": 73128,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261203_2311_B738_EDFH_EDDF/photo-002.webp",
+        "originalName": "b738 - 2026-12-03 11.18.41 PM.png",
+        "sourceSize": 4547190,
+        "sourceModifiedNs": "1796336322498340220",
+        "size": 132814,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261203_2311_B738_EDFH_EDDF/photo-003.webp",
+        "originalName": "b738 - 2026-12-03 11.19.39 PM.png",
+        "sourceSize": 2634958,
+        "sourceModifiedNs": "1796336380182297201",
+        "size": 71422,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261203_2311_B738_EDFH_EDDF/photo-004.webp",
+        "originalName": "b738 - 2026-12-03 11.22.18 PM.png",
+        "sourceSize": 4145821,
+        "sourceModifiedNs": "1796336539626180142",
+        "size": 114402,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261203_2311_B738_EDFH_EDDF/photo-005.webp",
+        "originalName": "b738 - 2026-12-03 11.25.11 PM.png",
+        "sourceSize": 3946324,
+        "sourceModifiedNs": "1796336712347055724",
+        "size": 140028,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261203_2311_B738_EDFH_EDDF/photo-006.webp",
+        "originalName": "b738 - 2026-12-03 11.26.14 PM.png",
+        "sourceSize": 3804010,
+        "sourceModifiedNs": "1796336775405010777",
+        "size": 127406,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261203_2311_B738_EDFH_EDDF/photo-007.webp",
+        "originalName": "b738 - 2026-12-03 11.26.53 PM.png",
+        "sourceSize": 4899490,
+        "sourceModifiedNs": "1796336814392983093",
+        "size": 161832,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261203_2311_B738_EDFH_EDDF/photo-008.webp",
+        "originalName": "b738 - 2026-12-03 11.28.35 PM.png",
+        "sourceSize": 4368792,
+        "sourceModifiedNs": "1796336916383825553",
+        "size": 125110,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261203_2311_B738_EDFH_EDDF/photo-009.webp",
+        "originalName": "b738 - 2026-12-03 11.28.44 PM.png",
+        "sourceSize": 4184445,
+        "sourceModifiedNs": "1796336925020801524",
+        "size": 103134,
+        "width": 1920,
+        "height": 1080
+      }
     ]
   }
 }

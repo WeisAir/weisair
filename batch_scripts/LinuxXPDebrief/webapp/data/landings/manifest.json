@@ -2,6 +2,12 @@
   "version": 3,
   "airports": [
     {
+      "icao": "EDBX",
+      "flightCount": 1,
+      "runways": [],
+      "profiles": []
+    },
+    {
       "icao": "EDDC",
       "flightCount": 1,
       "runways": [],
@@ -9,7 +15,7 @@
     },
     {
       "icao": "EDDF",
-      "flightCount": 1,
+      "flightCount": 2,
       "runways": [
         "07C",
         "07L",
@@ -28,6 +34,14 @@
           "version": "1796163326239565924",
           "dataSrc": "data/landings/EDDF/20261026_1045_B738_EDDC_EDDF_EDDF_RWY_25C_landing_data.json",
           "dataVersion": "1796163326318964692"
+        },
+        {
+          "src": "data/landings/EDDF/20261203_2311_B738_EDFH_EDDF_EDDF_RWY_25C_flight_profile.png",
+          "name": "20261203_2311_B738_EDFH_EDDF_EDDF_RWY_25C_flight_profile.png",
+          "runway": "25C",
+          "version": "1796337432855736947",
+          "dataSrc": "data/landings/EDDF/20261203_2311_B738_EDFH_EDDF_EDDF_RWY_25C_landing_data.json",
+          "dataVersion": "1796337432859975851"
         }
       ]
     },
