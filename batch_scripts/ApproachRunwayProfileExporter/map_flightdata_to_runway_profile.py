@@ -21,6 +21,7 @@ Features:
 
 import argparse
 import csv
+import importlib.util
 import json
 import math
 import re
@@ -327,15 +328,101 @@ def find_runway_profile_script(script_dir: Path) -> Path:
     )
 
 
-def generate_runway_profiles(icao: str, out_dir: Path, profile_script: Path) -> list[Path]:
+def generate_runway_profiles(
+    icao: str, out_dir: Path, profile_script: Path
+) -> tuple[list[Path], bool]:
     out_dir.mkdir(parents=True, exist_ok=True)
     cmd = [sys.executable, str(profile_script), icao, "--csv"]
     print(f"Running runway profile generator for {icao} in {out_dir}...")
-    subprocess.run(cmd, cwd=str(out_dir), check=True)
+    try:
+        subprocess.run(cmd, cwd=str(out_dir), check=True)
+    except subprocess.CalledProcessError as error:
+        print(
+            f"WARNING: Sloped runway profile extraction failed for {icao} "
+            f"(exit status {error.returncode}); using flat runway elevations from apt.dat.",
+            file=sys.stderr,
+        )
+        return generate_flat_runway_profiles(icao, out_dir, profile_script), False
+
     csv_files = sorted(out_dir.glob(f"{icao}_RWY_*_profile.csv"))
     if not csv_files:
-        raise FileNotFoundError(f"No runway profile CSVs generated in {out_dir} for {icao}.")
-    return csv_files
+        print(
+            f"WARNING: No sloped runway profiles were generated for {icao}; "
+            "using flat runway elevations from apt.dat.",
+            file=sys.stderr,
+        )
+        return generate_flat_runway_profiles(icao, out_dir, profile_script), False
+    return csv_files, True
+
+
+def generate_flat_runway_profiles(
+    icao: str, out_dir: Path, profile_script: Path
+) -> list[Path]:
+    """Write flat runway CSVs from apt.dat geometry when terrain extraction fails."""
+    spec = importlib.util.spec_from_file_location("runway_profile_exporter", profile_script)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Could not load runway metadata from {profile_script}")
+    runway_exporter = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(runway_exporter)
+
+    custom_folders, global_folders = runway_exporter.get_scenery_layers(
+        runway_exporter.DEFAULT_XPLANE_ROOT,
+        runway_exporter.DEFAULT_ASSETS_ROOT,
+    )
+    airport = runway_exporter.find_airport_runways(
+        icao, custom_folders + global_folders, "DEFAULT"
+    )
+    if airport is None:
+        raise FileNotFoundError(
+            f"Airport {icao} with land runways was not found in X-Plane scenery."
+        )
+
+    profile_paths = []
+    for runway in airport["runways"]:
+        runway_id = f"{runway['rwy1_id']}_{runway['rwy2_id']}"
+        profile_path = out_dir / f"{icao}_RWY_{runway_id}_profile.csv"
+        runway_length_m = haversine_m(
+            runway["lat1"],
+            runway["lon1"],
+            runway["lat2"],
+            runway["lon2"],
+        )
+        sample_count = max(
+            25,
+            int(runway_length_m // 5) + 1,
+        )
+        with profile_path.open("w", newline="", encoding="utf-8") as profile_file:
+            writer = csv.writer(profile_file)
+            writer.writerow(
+                [
+                    "icao",
+                    "runway",
+                    "distance_m",
+                    "latitude",
+                    "longitude",
+                    "elevation_ft",
+                    "slope_pct",
+                ]
+            )
+            for index in range(sample_count):
+                fraction = index / (sample_count - 1)
+                writer.writerow(
+                    [
+                        icao,
+                        f"{runway['rwy1_id']}/{runway['rwy2_id']}",
+                        f"{runway_length_m * fraction:.2f}",
+                        f"{runway['lat1'] + (runway['lat2'] - runway['lat1']) * fraction:.7f}",
+                        f"{runway['lon1'] + (runway['lon2'] - runway['lon1']) * fraction:.7f}",
+                        f"{airport['elev_ft']:.2f}",
+                        "0.000",
+                    ]
+                )
+        profile_paths.append(profile_path)
+
+    if not profile_paths:
+        raise FileNotFoundError(f"No runway metadata found for {icao} in apt.dat.")
+    print(f"Created {len(profile_paths)} flat runway references for {icao} from apt.dat.")
+    return profile_paths
 
 
 def load_runway_profile_csv(csv_path: Path) -> dict:
@@ -614,6 +701,7 @@ def plot_flight_on_runway(
     show_runway_visual: bool,
     lateral_margin_m: float,
     lateral_auto: bool,
+    runway_profile_available: bool,
     out_png: Path,
     out_json: Path,
 ):
@@ -697,6 +785,7 @@ def plot_flight_on_runway(
         "aircraft": filename_parts[2] if len(filename_parts) >= 5 else "Unknown",
         "departure": filename_parts[-2] if len(filename_parts) >= 5 else None,
         "windowNm": distance_before_thr_nm,
+        "runwayProfileSource": "terrain" if runway_profile_available else "flat",
         "runwayProfile": {
             "lengthM": float(rwy_len_m),
             "widthM": float(rwy_width_m),
@@ -977,7 +1066,9 @@ def main():
     script_dir = Path(__file__).resolve().parent
 
     profile_script = find_runway_profile_script(script_dir)
-    profile_csvs = generate_runway_profiles(dest_icao, out_dir, profile_script)
+    profile_csvs, runway_profile_available = generate_runway_profiles(
+        dest_icao, out_dir, profile_script
+    )
 
     profiles = [load_runway_profile_csv(p) for p in profile_csvs]
     flight = load_flight_csv(flight_csv)
@@ -1000,6 +1091,7 @@ def main():
         show_runway_visual=not args.no_runway_visual,
         lateral_margin_m=args.lateral_margin_m,
         lateral_auto=args.lateral_auto,
+        runway_profile_available=runway_profile_available,
         out_png=out_png,
         out_json=out_json,
     )

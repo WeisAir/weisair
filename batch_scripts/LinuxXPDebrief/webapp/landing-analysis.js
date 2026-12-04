@@ -43,6 +43,7 @@ let profileRequestId = 0;
 let selectedComparisonFlights = [];
 let selectedApproachWindowNm = 3;
 let approachProgress = 0;
+let runwayProfileEnabled = true;
 const FLIGHT_COLORS = ["#56d3c2", "#f0a36d", "#8ba8ff", "#d18be0", "#f1d36b", "#70b77e", "#f17c8c"];
 
 function project(latitude, longitude) {
@@ -189,6 +190,9 @@ function isValidLandingData(data, airport, runway) {
     data.runway === runway &&
     typeof data.flight === "string" &&
     typeof data.aircraft === "string" &&
+    (data.runwayProfileSource === undefined ||
+      data.runwayProfileSource === "terrain" ||
+      data.runwayProfileSource === "flat") &&
     (data.runwayHeadingTrueDeg === undefined ||
       Number.isFinite(data.runwayHeadingTrueDeg)) &&
     data.runwayProfile &&
@@ -497,6 +501,21 @@ function drawRunwayOverlay(svg, runway, x, yLateral) {
 
 function drawComparisonChart(flights) {
   comparisonChart.replaceChildren();
+  const hasTerrainProfile = flights.some(
+    (flight) => flight.data.runwayProfileSource !== "flat",
+  );
+  runwayProfileToggle.disabled = !hasTerrainProfile;
+  runwayProfileToggle.checked = hasTerrainProfile && runwayProfileEnabled;
+  runwayProfileToggle.parentElement.classList.toggle(
+    "is-disabled",
+    !hasTerrainProfile,
+  );
+  runwayProfileToggle.parentElement.title = hasTerrainProfile
+    ? ""
+    : "Terrain runway profile unavailable; using a flat runway reference.";
+  runwayProfileToggle.nextElementSibling.textContent = hasTerrainProfile
+    ? "Real runway profile"
+    : "Real runway profile unavailable";
   if (flights.length === 0) {
     flightScrubber.hidden = true;
     renderFlightMetrics([]);
@@ -515,7 +534,12 @@ function drawComparisonChart(flights) {
   const upperBottom = 247;
   const lowerTop = 318;
   const lowerBottom = 452;
-  const firstProfile = flights[0].data.runwayProfile;
+  const terrainFlight = flights.find(
+    (flight) => flight.data.runwayProfileSource !== "flat",
+  );
+  const referenceFlight =
+    runwayProfileToggle.checked && terrainFlight ? terrainFlight : flights[0];
+  const firstProfile = referenceFlight.data.runwayProfile;
   const thresholdElevationFtMsl = firstProfile.elevationFtMsl[0];
   const runwayElevations = runwayProfileToggle.checked
     ? firstProfile.elevationFtMsl
@@ -658,7 +682,7 @@ function drawComparisonChart(flights) {
   }
 
   if (runwayOverlayToggle.checked) {
-    drawRunwayOverlay(svg, flights[0].data, x, yLateral);
+    drawRunwayOverlay(svg, referenceFlight.data, x, yLateral);
   }
 
   const thresholdX = x(0);
@@ -929,6 +953,7 @@ runwayOverlayToggle.addEventListener("change", () => {
 });
 
 runwayProfileToggle.addEventListener("change", () => {
+  runwayProfileEnabled = runwayProfileToggle.checked;
   drawComparisonChart(selectedComparisonFlights);
 });
 

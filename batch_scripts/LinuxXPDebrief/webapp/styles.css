@@ -1260,6 +1260,11 @@ tbody tr.is-selected td:first-child {
   accent-color: var(--accent);
 }
 
+.landing-runway-toggle.is-disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
 .landing-flight-option {
   display: inline-flex;
   align-items: flex-start;
