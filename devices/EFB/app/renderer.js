@@ -159,7 +159,7 @@ async function loadWebsites() {
 		const websites = await response.json();
 		if (!Array.isArray(websites)) throw new Error('Configuration must be an array');
 
-		websites.slice(0, 3).forEach((site, index) => {
+		websites.forEach((site, index) => {
 			if (!site || typeof site.label !== 'string' || typeof site.url !== 'string') return;
 			const button = document.createElement('button');
 			button.type = 'button';
