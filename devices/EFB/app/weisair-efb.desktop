@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=WeisAir EFB (user launcher)
+Exec=/usr/bin/npm start
+Path=/home/stephan/dev/xplane/weisair/devices/EFB/app
+Icon=/home/stephan/dev/xplane/weisair/docs/weisair_logo/streamdeck_wallpaper.png
+Terminal=false
+Categories=Game;
