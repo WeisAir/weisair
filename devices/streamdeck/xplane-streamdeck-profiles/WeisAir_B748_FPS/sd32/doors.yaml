@@ -1,0 +1,470 @@
+actions:
+  - index: 0
+    name: return
+    type: dir
+    icon: back
+
+  - index: 8
+    name: left_entry_1
+    type: single
+    file-names:
+      - doors_closed
+      - doors_open
+    dataref: sim/flightmodel2/misc/custom_slider_ratio[0]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/doors/toggle_left_entry_1
+    special-labels:
+      - label: LEFT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: ENTRY 1
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 9
+    name: left_entry_3
+    type: single
+    file-names:
+      - doors_closed
+      - doors_open
+    dataref: sim/flightmodel2/misc/custom_slider_ratio[4]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/doors/toggle_left_entry_3
+    special-labels:
+      - label: LEFT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: ENTRY 3
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 11
+    name: forward_cargo
+    type: single
+    file-names:
+      - doors_closed
+      - doors_open
+    dataref: sim/flightmodel2/misc/custom_slider_ratio[12]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/doors/toggle_forward_cargo
+    special-labels:
+      - label: FWD
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: CARGO
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 13
+    name: right_entry_1
+    type: single
+    file-names:
+      - doors_closed
+      - doors_open
+    dataref: sim/flightmodel2/misc/custom_slider_ratio[1]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/doors/toggle_right_entry_1
+    special-labels:
+      - label: RIGHT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: ENTRY 1
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 14
+    name: right_entry_3
+    type: single
+    file-names:
+      - doors_closed
+      - doors_open
+    dataref: sim/flightmodel2/misc/custom_slider_ratio[5]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/doors/toggle_right_entry_3
+    special-labels:
+      - label: RIGHT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: ENTRY 3
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 16
+    name: left_upper_deck
+    type: single
+    file-names:
+      - doors_closed
+      - doors_open
+    dataref: sim/flightmodel2/misc/custom_slider_ratio[10]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/doors/toggle_left_upper_deck
+    special-labels:
+      - label: LEFT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: UPR DCK
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 17
+    name: left_entry_4
+    type: single
+    file-names:
+      - doors_closed
+      - doors_open
+    dataref: sim/flightmodel2/misc/custom_slider_ratio[6]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/doors/toggle_left_entry_4
+    special-labels:
+      - label: LEFT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: ENTRY 4
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 19
+    name: aft_cargo
+    type: single
+    file-names:
+      - doors_closed
+      - doors_open
+    dataref: sim/flightmodel2/misc/custom_slider_ratio[13]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/doors/toggle_aft_cargo
+    special-labels:
+      - label: AFT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: CARGO
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 21
+    name: right_upper_deck
+    type: single
+    file-names:
+      - doors_closed
+      - doors_open
+    dataref: sim/flightmodel2/misc/custom_slider_ratio[11]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/doors/toggle_right_upper_deck
+    special-labels:
+      - label: RIGHT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: UPR DCK
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 22
+    name: right_entry_4
+    type: single
+    file-names:
+      - doors_closed
+      - doors_open
+    dataref: sim/flightmodel2/misc/custom_slider_ratio[7]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/doors/toggle_right_entry_4
+    special-labels:
+      - label: RIGHT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: ENTRY 4
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 24
+    name: left_entry_2
+    type: single
+    file-names:
+      - doors_closed
+      - doors_open
+    dataref: sim/flightmodel2/misc/custom_slider_ratio[2]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/doors/toggle_left_entry_2
+    special-labels:
+      - label: LEFT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: ENTRY 2
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 25
+    name: left_entry_5
+    type: single
+    file-names:
+      - doors_closed
+      - doors_open
+    dataref: sim/flightmodel2/misc/custom_slider_ratio[8]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/doors/toggle_left_entry_5
+    special-labels:
+      - label: LEFT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: ENTRY 5
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 27
+    name: bulk_cargo
+    type: single
+    file-names:
+      - doors_closed
+      - doors_open
+    dataref: sim/flightmodel2/misc/custom_slider_ratio[14]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/doors/toggle_bulk_cargo
+    special-labels:
+      - label: BULK
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: CARGO
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 29
+    name: right_entry_2
+    type: single
+    file-names:
+      - doors_closed
+      - doors_open
+    dataref: sim/flightmodel2/misc/custom_slider_ratio[3]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/doors/toggle_right_entry_2
+    special-labels:
+      - label: RIGHT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: ENTRY 2
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 30
+    name: right_entry_5
+    type: single
+    file-names:
+      - doors_closed
+      - doors_open
+    dataref: sim/flightmodel2/misc/custom_slider_ratio[9]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/doors/toggle_right_entry_5
+    special-labels:
+      - label: RIGHT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: ENTRY 5
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center

@@ -1,0 +1,533 @@
+actions:
+  - index: 0
+    name: aircraft label
+    type: single
+    icon: plane_identifier
+    command: sim/none/none
+    special-labels:
+      - label: BOEING
+        text-center:
+          x: center
+          y: 30
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: 747-8
+        text-center:
+          x: center
+          y: 50
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 1
+    name: cockpit cameras
+    type: single
+    icon: camera
+    command: WeisAIR/generic/camera/toggle_cockpit_cameras
+    special-labels:
+      - label: Cockpit
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 2
+    name: external cameras
+    type: single
+    icon: camera
+    command: WeisAIR/generic/camera/toggle_external_cameras
+    special-labels:
+      - label: External
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 3
+    name: overhead camera
+    type: single
+    icon: camera
+    command: WeisAIR/generic/camera/toggle_overhead_cameras
+    special-labels:
+      - label: OVHD
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 4
+    name: FMC camera
+    type: single
+    icon: camera
+    command: SRS/X-Camera/Select_View_ID_3
+    special-labels:
+      - label: FMC
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 5
+    name: EFB camera
+    type: single
+    icon: camera
+    command: SRS/X-Camera/Select_View_ID_2
+    special-labels:
+      - label: EFB
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 6
+    name: checklist
+    type: none
+    icon: button
+    special-labels:
+      - label: Checklist
+        text-center:
+          x: center
+          y: 66
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 7
+    name: replay
+    type: dir
+    icon: folder
+    special-labels:
+      - label: REPLAY
+        text-center:
+          x: center
+          y: 45
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: CONTROL
+        text-center:
+          x: center
+          y: 65
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 8
+    name: battery
+    type: single
+    file-names:
+      - B-ON-White_inactive
+      - B-ON-White
+    dataref: ssg/Elec/bat1_sw
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/energy/toggle_battery_switch
+    special-labels:
+      - label: BATTERY
+        text-center:
+          x: center
+          y: 18
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 9
+    name: autopilot
+    type: dir
+    icon: folder
+    special-labels:
+      - label: Autopilot
+        text-center:
+          x: center
+          y: 60
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 10
+    name: efis
+    type: dir
+    icon: folder
+    special-labels:
+      - label: EFIS
+        text-center:
+          x: center
+          y: 60
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 11
+    name: energy_placeholder
+    type: none
+    icon: folder
+    special-labels:
+      - label: Energy
+        text-center:
+          x: center
+          y: 60
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 12
+    name: systems_placeholder
+    type: none
+    icon: folder
+    special-labels:
+      - label: Systems
+        text-center:
+          x: center
+          y: 60
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 16
+    name: landing_lights
+    type: single
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: ssg/LGT/lgt_inL_sw
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/lights/land_lights_toggle
+    special-labels:
+      - label: LAND
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 17
+    name: runway_turnoff_lights
+    type: single
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: ssg/LGT/lgt_rwyL_sw
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/lights/rwto_lights_toggle
+    special-labels:
+      - label: RWTO
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 18
+    name: taxi_lights
+    type: single
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: ssg/LGT/lgt_taxi_sw
+    dataref-states:
+      - 0.0
+      - 2.0
+    command: WeisAIR/b748/lights/taxi_lights_toggle
+    special-labels:
+      - label: TAXI
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 19
+    name: beacon_lights
+    type: single
+    file-names:
+      - beacon_switch_top
+      - beacon_switch_mid
+      - beacon_switch_bot
+    dataref: ssg/LGT/lgt_bcn_sw
+    dataref-states:
+      - -1.0
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/lights/beacon_lights_toogle
+    special-labels:
+      - label: BEACON
+        text-center:
+          x: center
+          y: 12
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 20
+    name: navigation_lights
+    type: single
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: ssg/LGT/lgt_nav_sw
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/lights/nav_lights_toggle
+    special-labels:
+      - label: NAV
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 21
+    name: strobe_lights
+    type: single
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: ssg/LGT/lgt_stb_sw
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/lights/strobe_lights_toogle
+    special-labels:
+      - label: STROBE
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 22
+    name: wing_lights
+    type: single
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: ssg/LGT/lgt_wing_sw
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/lights/wing_lights_toggle
+    special-labels:
+      - label: WING
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 23
+    name: logo_lights
+    type: single
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: ssg/LGT/lgt_logo_sw
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/lights/logo_lights_toggle
+    special-labels:
+      - label: LOGO
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 24
+    name: connect_gpu_1
+    type: single
+    file-names:
+      - gpu_inactive
+      - gpu_active
+    dataref: ssg/FB/gpu_connect
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/energy/toggle_gpu_connection
+    special-labels:
+      - label: CON
+        text-center:
+          x: center
+          y: 18
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: GPU 1
+        text-center:
+          x: center
+          y: 34
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 25
+    name: chocks
+    type: single
+    file-names:
+      - chocks_active
+      - chocks_inactive
+    dataref: SSG/B748/chocks_sw
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/equip/chocks_toogle
+
+  - index: 26
+    name: flashlight
+    type: single
+    icon: flashlight
+    command: sim/view/flashlight_wht
+
+  - index: 27
+    name: doors
+    type: dir
+    icon: folder
+    special-labels:
+      - label: Doors
+        text-center:
+          x: center
+          y: 60
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 28
+    name: plan_pushback
+    type: single
+    icon: button
+    command: BetterPushback/start_planner
+    special-labels:
+      - label: Plan
+        text-center:
+          x: center
+          y: 45
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: yellow
+        direction: ltr
+        align: center
+      - label: Pushback
+        text-center:
+          x: center
+          y: 65
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: yellow
+        direction: ltr
+        align: center
+
+  - index: 29
+    name: start_pushback
+    type: single
+    icon: button
+    command: BetterPushback/start
+    special-labels:
+      - label: Start
+        text-center:
+          x: center
+          y: 45
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: green
+        direction: ltr
+        align: center
+      - label: Pushback
+        text-center:
+          x: center
+          y: 65
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: green
+        direction: ltr
+        align: center
+
+  - index: 31
+    name: env
+    type: dir
+    icon: vfr_few
+    special-labels:
+      - label: ENV
+        text-center:
+          x: center
+          y: 60
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center

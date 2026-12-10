@@ -1,0 +1,321 @@
+actions:
+  - index: 0
+    name: return
+    type: dir
+    icon: back
+
+  - index: 8
+    name: at_arm
+    type: single
+    file-names:
+      - switch_off
+      - switch_on
+    dataref: ssg/B748/MCP/mcp_at_arm_act
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: SSG/UFMC/AP_ARM_AT_Switch
+    special-labels:
+      - label: AT/ARM
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 9
+    name: thrust
+    type: single
+    file-names:
+      - weisair747thrInactive
+      - weisair747thrActive
+    dataref: ssg/B748/MCP/mcp_n1_ann
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: SSG/UFMC/AP_N1_Button
+
+  - index: 10
+    name: lnav
+    type: single
+    file-names:
+      - weisair747lnavInactive
+      - weisair747lnavActive
+    dataref: ssg/B748/MCP/mcp_lnav_ann
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: SSG/UFMC/AP_LNAV_Button
+
+  - index: 12
+    name: cmd_a
+    type: single
+    file-names:
+      - weisair747cmdInactive
+      - weisair747cmdActive
+    dataref: ssg/B748/MCP/mcp_a_comm_ann
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: SSG/UFMC/AP_CMDA_Button
+
+  - index: 13
+    name: cmd_b
+    type: single
+    file-names:
+      - weisair747cmdInactive
+      - weisair747cmdActive
+    dataref: ssg/B748/MCP/mcp_b_comm_ann
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: SSG/UFMC/AP_CMDB_Button
+
+  - index: 14
+    name: cmd_c
+    type: single
+    file-names:
+      - weisair747cmdInactive
+      - weisair747cmdActive
+    dataref: ssg/B748/MCP/mcp_c_comm_ann
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: SSG/UFMC/AP_CMDC_Button
+
+  - index: 16
+    name: speed_intervention
+    type: single
+    icon: button
+    command: SSG/UFMC/AP_SPD_Intervention_Button
+    special-labels:
+      - label: SPD
+        text-center:
+          x: center
+          y: 45
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+      - label: INTV
+        text-center:
+          x: center
+          y: 65
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 17
+    name: speed
+    type: single
+    file-names:
+      - weisair747spdInactive
+      - weisair747spdActive
+    dataref: ssg/B748/MCP/mcp_speed_ann
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: SSG/UFMC/AP_SPD_Button
+
+  - index: 18
+    name: vnav
+    type: single
+    file-names:
+      - weisair747vnavInactive
+      - weisair747vnavActive
+    dataref: ssg/B748/MCP/mcp_vnav_ann
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: SSG/UFMC/AP_VNAV_Button
+
+  - index: 19
+    name: heading_select
+    type: single
+    icon: button
+    command: SSG/UFMC/AP_HDG_Button
+    special-labels:
+      - label: HDG
+        text-center:
+          x: center
+          y: 45
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+      - label: SEL
+        text-center:
+          x: center
+          y: 65
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 21
+    name: altitude_intervention
+    type: single
+    icon: button
+    command: SSG/UFMC/AP_Altitude_Intervention_Button
+    special-labels:
+      - label: ALT
+        text-center:
+          x: center
+          y: 45
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+      - label: INTV
+        text-center:
+          x: center
+          y: 65
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 22
+    name: localizer
+    type: single
+    file-names:
+      - weisair747locInactive
+      - weisair747locActive
+    dataref: ssg/B748/MCP/mcp_vor_loc_ann
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: SSG/UFMC/AP_VORLOC_Button
+
+  - index: 24
+    name: flight_director
+    type: single
+    file-names:
+      - switch_off
+      - switch_on
+    dataref: ssg/B748/MCP/mcp_cplt_fd_act
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/MCP/toggleBothFDs
+    special-labels:
+      - label: FD
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 25
+    name: autobrakes
+    type: single
+    file-names:
+      - auto_brake_rto
+      - auto_brake_off
+      - auto_brake_1
+      - auto_brake_2
+      - auto_brake_3
+      - auto_brake_4
+      - auto_brake_max
+    dataref: ssg/GEAR/autobrake_sel
+    dataref-states:
+      - 0.0
+      - 1.0
+      - 2.0
+      - 3.0
+      - 4.0
+      - 5.0
+      - 6.0
+    command: WeisAIR/b748/gear/toggle_autobrakes
+    special-labels:
+      - label: AUTO
+        text-center:
+          x: center
+          y: 0
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+      - label: BRAKES
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 26
+    name: flight_level_change
+    type: single
+    file-names:
+      - weisair747flchInactive
+      - weisair747flchActive
+    dataref: ssg/B748/MCP/mcp_level_change_ann
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: SSG/UFMC/AP_LVLCHG_Button
+
+  - index: 27
+    name: heading_hold
+    type: single
+    file-names:
+      - weisair747hdgholdInactive
+      - weisair747hdgholdActive
+    dataref: ssg/B748/MCP/mcp_hdg_ann
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: SSG/UFMC/AP_HDGHOLD_Button
+
+  - index: 28
+    name: vertical_speed
+    type: single
+    file-names:
+      - weisair747vsInactive
+      - weisair747vsActive
+    dataref: ssg/B748/MCP/mcp_vs_ann
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: SSG/UFMC/AP_VS_Button
+
+  - index: 29
+    name: altitude_hold
+    type: single
+    file-names:
+      - weisair747altholdInactive
+      - weisair747altholdActive
+    dataref: ssg/B748/MCP/mcp_alt_hold_ann
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: SSG/UFMC/AP_ALTHOLD_Button
+
+  - index: 30
+    name: approach
+    type: single
+    file-names:
+      - weisair747appInActive
+      - weisair747appActive
+    dataref: ssg/B748/MCP/mcp_app_ann
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: SSG/UFMC/AP_APP_Button

@@ -34,22 +34,26 @@
     { "pattern": "*/E170.acf", "preset": "WeisAir_E170" },
     { "pattern": "*/B733.acf", "preset": "WeisAir_B733" },
     { "pattern": "*/SSG_B748-I_12.acf", "preset": "WeisAir_B748" },
-    { "pattern": "*/SSG_B748-F_12.acf", "preset": "WeisAir_B748" }
+    { "pattern": "*/SSG_B748-F_12.acf", "preset": "WeisAir_B748" },
+    { "pattern": "*/FPS_B748-I.acf", "preset": "WeisAir_B748_FPS" }
+
   ],
   "aircraftMappings": [
     { "pattern": "*/b738.acf", "label": "Boeing 737-800NG" },
     { "pattern": "*/Baron_58.acf", "label": "Beechcraft Baron 58" },
     { "pattern": "*/E170.acf", "label": "Embraer E170" },
     { "pattern": "*/A330.acf", "label": "AIRBUS A330" },
-    { "pattern": "*/B733.acf", "preset": "Boeing 737-300" },
-    { "pattern": "*/SSG_B748-I_12.acf", "preset": "Boeing 747-800i" },
-    { "pattern": "*/SSG_B748-F_12.acf", "preset": "Boeing 747-800f" }
+    { "pattern": "*/B733.acf", "label": "Boeing 737-300" },
+    { "pattern": "*/SSG_B748-I_12.acf", "label": "Boeing 747-800i" },
+    { "pattern": "*/SSG_B748-F_12.acf", "label": "Boeing 747-800f" },
+    { "pattern": "*/FPS_B748-I.acf", "label": "Boeing 747-800i" }
   ],
   "checklistMappings": [
     { "pattern": "*/b738.acf", "pdf": "/home/stephan/dev/xplane/weisair/docs/checklists/B737/Checklist B737.pdf" },
     { "pattern": "*/E170.acf", "pdf": "/home/stephan/dev/xplane/weisair/docs/checklists/E170/Embraer E170 Checklist.pdf" },
     { "pattern": "*/B733.acf", "pdf": "/home/stephan/dev/xplane/weisair/docs/checklists/B737/737-CLASSIC Normal Checklist Full_1.2.pdf" },
     { "pattern": "*/SSG_B748-I_12.acf", "pdf": "/home/stephan/dev/xplane/weisair/docs/checklists/B748/SSG (747-8) General Pre-Flight Checklist from Cold & Dark V1.2.pdf" },
-    { "pattern": "*/SSG_B748-F_12.acf", "pdf": "/home/stephan/dev/xplane/weisair/docs/checklists/B748/SSG (747-8) General Pre-Flight Checklist from Cold & Dark V1.2.pdf" }
+    { "pattern": "*/SSG_B748-F_12.acf", "pdf": "/home/stephan/dev/xplane/weisair/docs/checklists/B748/SSG (747-8) General Pre-Flight Checklist from Cold & Dark V1.2.pdf" },
+    { "pattern": "*/FPS_B748-I.acf", "pdf": "/home/stephan/dev/xplane/weisair/docs/checklists/B748/SSG (747-8) General Pre-Flight Checklist from Cold & Dark V1.2.pdf" }
   ]
 }

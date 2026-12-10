@@ -1,0 +1,232 @@
+actions:
+  - index: 0
+    name: return
+    type: dir
+    icon: back
+
+  - index: 9
+    name: flight_path_vector
+    type: single
+    icon: button
+    command: WeisAIR/b748/EFIS/FPV_push
+    special-labels:
+      - label: FPV
+        text-center:
+          x: center
+          y: center
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 10
+    name: metric_altitude
+    type: single
+    icon: button
+    command: WeisAIR/b748/EFIS/MTRS_push
+    special-labels:
+      - label: MTRS
+        text-center:
+          x: center
+          y: center
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 16
+    name: adf_1
+    type: single
+    file-names:
+      - adf_off
+      - adf_adf
+      - adf_vor
+    dataref: ssg/B748/MCP/ap_vor_adf1
+    dataref-states:
+      - 0.0
+      - -1.0
+      - 1.0
+    command: WeisAIR/b748/EFIS/toggle_left_VOR
+    special-labels:
+      - label: ADF 1
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 17
+    name: map_mode
+    type: single
+    file-names:
+      - map_mode_selector_app
+      - map_mode_selector_vor
+      - map_mode_selector_map
+      - map_mode_selector_pln
+    dataref: ssg/B748/ND/mode_pilot
+    dataref-states:
+      - 0.0
+      - 1.0
+      - 2.0
+      - 3.0
+    command: WeisAIR/b748/EFIS/mode_toggle
+    special-labels:
+      - label: MAP
+        text-center:
+          x: center
+          y: 14
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: MODE
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 19
+    name: adf_2
+    type: single
+    file-names:
+      - adf_off
+      - adf_adf
+      - adf_vor
+    dataref: ssg/B748/MCP/ap_vor_adf2
+    dataref-states:
+      - 0.0
+      - -1.0
+      - 1.0
+    command: WeisAIR/b748/EFIS/toggle_right_vor
+    special-labels:
+      - label: ADF 2
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 24
+    name: weather_radar
+    type: single
+    icon: button
+    command: WeisAIR/b748/EFIS/WXR_push_cpt
+    special-labels:
+      - label: WXR
+        text-center:
+          x: center
+          y: center
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 25
+    name: stations
+    type: single
+    icon: button
+    command: WeisAIR/b748/EFIS/STA_push_cpt
+    special-labels:
+      - label: STA
+        text-center:
+          x: center
+          y: center
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 26
+    name: waypoints
+    type: single
+    icon: button
+    command: WeisAIR/b748/EFIS/WPT_push_cpt
+    special-labels:
+      - label: WPT
+        text-center:
+          x: center
+          y: center
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 27
+    name: airports
+    type: single
+    icon: button
+    command: WeisAIR/b748/EFIS/ARPT_push_cpt
+    special-labels:
+      - label: ARPT
+        text-center:
+          x: center
+          y: center
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 28
+    name: data
+    type: single
+    icon: button
+    command: WeisAIR/b748/EFIS/DATA_push_cpt
+    special-labels:
+      - label: DATA
+        text-center:
+          x: center
+          y: center
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 29
+    name: position
+    type: single
+    icon: button
+    command: WeisAIR/b748/EFIS/POS_push_cpt
+    special-labels:
+      - label: POS
+        text-center:
+          x: center
+          y: center
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 30
+    name: terrain
+    type: single
+    icon: button
+    command: WeisAIR/b748/EFIS/TERR_push_cpt
+    special-labels:
+      - label: TERR
+        text-center:
+          x: center
+          y: center
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center

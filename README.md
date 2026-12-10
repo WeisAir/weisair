@@ -279,3 +279,14 @@ Below I log learning nuggets that came up once I tried to achieve a 1:1 feature 
 - For IFR flights, the default XP12 scenery is more than enough. For VFR flight choose XP Map Enhancement for an easy-to-setup ortho solution
 
 - Do not improve your setup too much based on theoretical ideas or other ones opinions. Instead: FLY in your setup -> note down issues and fight them specificallysudo udevadm trigger
+
+# TODO
+
+- WebFMC Click sound
+- SSG -> FPS migration (Streamdeck Profile, Airmanager, what else?) -> simply search replace of SSG/ string to FPS/ string?
+- Flywithlua does not store quarantine setting
+- Park brake general
+- EFB App should auto toggle Streamdeck profile on acf change
+- add default checklists
+- 737 -> 733 conversion
+- fix ai generated bugs in streamdeck profiles
