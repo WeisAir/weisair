@@ -1,0 +1,165 @@
+actions:
+  - index: 0
+    name: return
+    type: dir
+    icon: back
+
+  - index: 9
+    name: hsi
+    type: single
+    icon: button
+    command: XCrafts/ERJ/PFD/HSI_mode
+    special-labels:
+      - label: HSI
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 17
+    name: bearing_1
+    type: single
+    file-names:
+      - mcp_button_inactive
+      - mcp_button_active_green
+      - mcp_button_active_orange
+    dataref: XCrafts/ERJ/BRG1
+    dataref-states:
+      - 1.0
+      - 2.0
+      - 3.0
+    command: WeisAIR/e170/dcp/toggle_brg1
+    special-labels:
+      - label: O
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: BRG
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 25
+    name: bearing_2
+    type: single
+    file-names:
+      - mcp_button_inactive
+      - mcp_button_active_green
+      - mcp_button_active_orange
+    dataref: XCrafts/ERJ/brg2
+    dataref-states:
+      - 1.0
+      - 2.0
+      - 3.0
+    command: WeisAIR/e170/dcp/toggle_brg2
+    special-labels:
+      - label: <>
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: BRG
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 10
+    name: weather
+    type: single
+    icon: button
+    special-labels:
+      - label: WX
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 18
+    name: preview
+    type: single
+    icon: button
+    command: sim/autopilot/hsi_toggle_preview
+    special-labels:
+      - label: PREV
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 26
+    name: flight_plan_route
+    type: single
+    icon: button
+    special-labels:
+      - label: FPR
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 11
+    name: fms
+    type: single
+    icon: button
+    command: sim/autopilot/hsi_select_gps
+    special-labels:
+      - label: FMS
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 19
+    name: vor_localizer
+    type: single
+    icon: button
+    command: XCrafts/ERJ/CA_DCU_NAV
+    special-labels:
+      - label: V/L
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center

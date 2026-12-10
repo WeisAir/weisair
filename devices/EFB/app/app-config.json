@@ -30,14 +30,17 @@
   "streamDeckConfigPath": "/home/stephan/dev/xplane/xplane-streamdeck-master/config.yaml",
   "streamDeckMappings": [
     { "pattern": "*/b738.acf", "preset": "WeisAir_B738" },
-    { "pattern": "*/Baron_58.acf", "preset": "WeisAir_B58" }
+    { "pattern": "*/Baron_58.acf", "preset": "WeisAir_B58" },
+    { "pattern": "*/E170.acf", "preset": "WeisAir_E170" }
   ],
   "aircraftMappings": [
     { "pattern": "*/b738.acf", "label": "Boeing 737-800NG" },
     { "pattern": "*/Baron_58.acf", "label": "Beechcraft Baron 58" },
+    { "pattern": "*/E170.acf", "label": "Embraer E170" },
     { "pattern": "*/A330.acf", "label": "AIRBUS A330" }
   ],
   "checklistMappings": [
-    { "pattern": "*/b738.acf", "pdf": "/home/stephan/dev/xplane/weisair/docs/checklists/B737/Checklist B737.pdf" }
+    { "pattern": "*/b738.acf", "pdf": "/home/stephan/dev/xplane/weisair/docs/checklists/B737/Checklist B737.pdf" },
+    { "pattern": "*/E170.acf", "pdf": "/home/stephan/dev/xplane/weisair/docs/checklists/E170/Embraer E170 Checklist.pdf" }
   ]
 }

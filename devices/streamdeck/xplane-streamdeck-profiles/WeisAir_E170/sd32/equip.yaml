@@ -1,0 +1,82 @@
+actions:
+  - index: 0
+    name: return
+    type: dir
+    icon: back
+
+  - index: 9
+    name: windshield_heat_1
+    type: single
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: sim/cockpit2/ice/ice_window_heat_on_window[0]
+    dataref-states:
+      - 1.0
+      - 0.0
+    command: sim/ice/window_heat_tog
+    special-labels:
+      - label: WIND
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: SHIELD 1
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 10
+    name: windshield_heat_2
+    type: single
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: sim/cockpit2/ice/ice_window_heat_on_window[1]
+    dataref-states:
+      - 1.0
+      - 0.0
+    command: sim/ice/window2_heat_tog
+    special-labels:
+      - label: WIND
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: SHIELD 2
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 12
+    name: heat_label
+    type: none
+    icon: button
+    special-labels:
+      - label: HEAT
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center

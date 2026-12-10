@@ -1,0 +1,552 @@
+actions:
+  - index: 0
+    name: aircraft label
+    type: single
+    icon: plane_identifier
+    command: sim/none/none
+    special-labels:
+      - label: EMBRAER
+        text-center:
+          x: center
+          y: 30
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: E170
+        text-center:
+          x: center
+          y: 50
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 1
+    name: cockpit cameras
+    type: single
+    icon: camera
+    command: WeisAIR/generic/camera/toggle_cockpit_cameras
+    special-labels:
+      - label: Cockpit
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 2
+    name: external cameras
+    type: single
+    icon: camera
+    command: WeisAIR/generic/camera/toggle_external_cameras
+    special-labels:
+      - label: External
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 3
+    name: overhead cameras
+    type: single
+    icon: camera
+    command: WeisAIR/generic/camera/toggle_overhead_cameras
+    special-labels:
+      - label: OVHD
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 4
+    name: FMC camera
+    type: single
+    icon: camera
+    command: SRS/X-Camera/Select_View_ID_6
+    special-labels:
+      - label: FMC
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 5
+    name: EFB camera
+    type: single
+    icon: camera
+    command: SRS/X-Camera/Select_View_ID_7
+    special-labels:
+      - label: EFB
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 7
+    name: replay
+    type: dir
+    icon: folder
+    special-labels:
+      - label: REPLAY
+        text-center:
+          x: center
+          y: 45
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: CONTROL
+        text-center:
+          x: center
+          y: 65
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 8
+    name: autopilot
+    type: dir
+    icon: folder
+    special-labels:
+      - label: AP
+        text-center:
+          x: center
+          y: 60
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 9
+    name: pfd
+    type: dir
+    icon: folder
+    special-labels:
+      - label: PFD
+        text-center:
+          x: center
+          y: 60
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 10
+    name: energy_label
+    type: none
+    icon: folder
+    special-labels:
+      - label: Energy
+        text-center:
+          x: center
+          y: 60
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 11
+    name: systems
+    type: dir
+    icon: folder
+    special-labels:
+      - label: Systems
+        text-center:
+          x: center
+          y: 60
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 16
+    name: landing lights
+    type: dual
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: sim/cockpit/electrical/landing_lights_on
+    dataref-states:
+      - 0.0
+      - 1.0
+    command-on: XCrafts/Lights/all_landing_lights_on
+    command-off: XCrafts/Lights/all_landing_lights_off
+    special-labels:
+      - label: LAND
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 17
+    name: nose taxi lights
+    type: dual
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: sim/cockpit/electrical/taxi_light_on
+    dataref-states:
+      - 0.0
+      - 1.0
+    command-on: sim/lights/taxi_lights_on
+    command-off: sim/lights/taxi_lights_off
+    special-labels:
+      - label: TAXI
+        text-center:
+          x: center
+          y: 12
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: NOSE
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 18
+    name: side taxi lights
+    type: single
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: sim/cockpit2/switches/generic_lights_switch[21]
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: sim/lights/generic_22_light_tog
+    special-labels:
+      - label: TAXI
+        text-center:
+          x: center
+          y: 12
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: SIDE
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 19
+    name: strobe lights
+    type: dual
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: sim/cockpit/electrical/strobe_lights_on
+    dataref-states:
+      - 0.0
+      - 1.0
+    command-on: sim/lights/strobe_lights_on
+    command-off: sim/lights/strobe_lights_off
+    special-labels:
+      - label: STROBE
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 20
+    name: navigation lights
+    type: dual
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: sim/cockpit/electrical/nav_lights_on
+    dataref-states:
+      - 0.0
+      - 1.0
+    command-on: sim/lights/nav_lights_on
+    command-off: sim/lights/nav_lights_off
+    special-labels:
+      - label: NAV
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 21
+    name: red beacon lights
+    type: dual
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: sim/cockpit/electrical/beacon_lights_on
+    dataref-states:
+      - 0.0
+      - 1.0
+    command-on: sim/lights/beacon_lights_on
+    command-off: sim/lights/beacon_lights_off
+    special-labels:
+      - label: RED
+        text-center:
+          x: center
+          y: 12
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: BEACON
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 22
+    name: logo lights
+    type: single
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: XCrafts/light/logo_switch
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: sim/lights/generic_11_light_tog
+    special-labels:
+      - label: LOGO
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 23
+    name: inspection lights
+    type: single
+    file-names:
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: XCrafts/light/inspection_switch
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: sim/lights/generic_12_light_tog
+    special-labels:
+      - label: INSP
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 24
+    name: connect GPU
+    type: single
+    file-names:
+      - gpu_inactive
+      - gpu_active
+    dataref: XCrafts/other/GPU
+    command: XCrafts/ERJ/OPS/GPU_toggle
+    special-labels:
+      - label: Connect
+        text-center:
+          x: center
+          y: 18
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: GPU
+        text-center:
+          x: center
+          y: 34
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 25
+    name: ground objects
+    type: single
+    file-names:
+      - chocks_inactive
+      - chocks_active
+    dataref: XCrafts/other/ground_objects
+    command: XCrafts/ERJ/OPS/ground_equipment_toggle
+    special-labels:
+      - label: GND OBJ
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 26
+    name: engine covers
+    type: single
+    file-names:
+      - eng_cover_off
+      - eng_cover_on
+    dataref: XCrafts/other/remove_before_flight
+    command: XCrafts/ERJ/OPS/engine_covers_toggle
+    special-labels:
+      - label: ENGINE
+        text-center:
+          x: center
+          y: 12
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: COVERS
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 27
+    name: doors
+    type: dir
+    icon: folder
+    special-labels:
+      - label: Doors
+        text-center:
+          x: center
+          y: 60
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 28
+    name: plan pushback
+    type: single
+    command: BetterPushback/start_planner
+    icon: button
+    special-labels:
+      - label: Plan
+        text-center:
+          x: center
+          y: 45
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: yellow
+        direction: ltr
+        align: center
+      - label: Pushback
+        text-center:
+          x: center
+          y: 65
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: yellow
+        direction: ltr
+        align: center
+
+  - index: 29
+    name: start pushback
+    type: single
+    command: BetterPushback/start
+    icon: button
+    special-labels:
+      - label: Start
+        text-center:
+          x: center
+          y: 45
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: green
+        direction: ltr
+        align: center
+      - label: Pushback
+        text-center:
+          x: center
+          y: 65
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: green
+        direction: ltr
+        align: center
+
+  - index: 31
+    name: env
+    type: dir
+    icon: vfr_few
+    special-labels:
+      - label: ENV
+        text-center:
+          x: center
+          y: 60
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center

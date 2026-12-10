@@ -1,0 +1,164 @@
+actions:
+  - index: 0
+    name: return
+    type: dir
+    icon: back
+
+  - index: 8
+    name: emergency_exit_lights
+    type: single
+    file-names:
+      - emer_light_switch_off
+      - emer_light_switch_armed
+      - emer_light_switch_on
+    dataref: XCrafts/light/emerg_switch
+    dataref-states:
+      - 0.0
+      - 1.0
+      - 2.0
+    command: WeisAIR/e170/lights/toggle_emer_exit_lights
+    special-labels:
+      - label: EMER / EXIT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: LTs
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 9
+    name: fuel_pumps_label
+    type: none
+    icon: folder
+    special-labels:
+      - label: FUEL
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: PUMPS
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 10
+    name: hydraulic_pumps_label
+    type: none
+    icon: folder
+    special-labels:
+      - label: HYDR
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: PUMPS
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 11
+    name: anti_ice_label
+    type: none
+    icon: folder
+    special-labels:
+      - label: ANTI
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: ICE
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 12
+    name: equip
+    type: dir
+    icon: folder
+    special-labels:
+      - label: HEAT
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 13
+    name: air_press_label
+    type: none
+    icon: folder
+    special-labels:
+      - label: AIR
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: PRESS
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 14
+    name: fire_label
+    type: none
+    icon: folder
+    special-labels:
+      - label: FIRE
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center

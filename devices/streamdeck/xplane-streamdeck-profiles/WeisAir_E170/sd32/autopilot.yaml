@@ -1,0 +1,315 @@
+actions:
+  - index: 0
+    name: return
+    type: dir
+    icon: back
+
+  - index: 8
+    name: autopilot
+    type: single
+    file-names:
+      - mcp_button_inactive
+      - mcp_button_active_green
+    dataref: sim/cockpit/warnings/annunciators/autopilot
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: XCrafts/APYD_Toggle
+    special-labels:
+      - label: AP
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 16
+    name: approach
+    type: single
+    file-names:
+      - mcp_button_inactive
+      - mcp_button_active_green
+    dataref: XCrafts/ERJ/autopilot/mode_hnav
+    dataref-states:
+      - 0.0
+      - 21.0
+    command: XCrafts/ERJ/APPCH
+    special-labels:
+      - label: APP
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 24
+    name: bank_angle
+    type: single
+    icon: button
+    special-labels:
+      - label: BANK
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 9
+    name: autothrottle
+    type: single
+    file-names:
+      - mcp_button_inactive
+      - mcp_button_active_green
+    dataref: XCrafts/ERJ/autothrottle_armed
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: XCrafts/ERJ/AutoThrottle
+    special-labels:
+      - label: A/T
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 17
+    name: yaw_damper
+    type: single
+    file-names:
+      - mcp_button_inactive
+      - mcp_button_active_green
+    dataref: sim/cockpit/warnings/annunciators/yaw_damper
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: sim/systems/yaw_damper_toggle
+    special-labels:
+      - label: YD
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 25
+    name: autobrake
+    type: single
+    file-names:
+      - auto_brake_rto
+      - auto_brake_off
+      - auto_brake_1
+      - auto_brake_2
+      - auto_brake_3
+    dataref: sim/cockpit/switches/auto_brake_settings
+    dataref-states:
+      - 0.0
+      - 1.0
+      - 3.0
+      - 4.0
+      - 5.0
+    command: WeisAIR/e170/misc/toggle_autobrake
+    special-labels:
+      - label: AUTO
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: BRAKE
+        text-center:
+          x: center
+          y: 36
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 10
+    name: vnav
+    type: single
+    file-names:
+      - mcp_button_inactive
+      - mcp_button_active_green
+    dataref: XCrafts/ERJ/VNAV_stat
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: XCrafts/ERJ/VNAV
+    special-labels:
+      - label: VNAV
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 18
+    name: flight_level_change
+    type: single
+    file-names:
+      - mcp_button_inactive
+      - mcp_button_active_green
+    dataref: XCrafts/ERJ/FLCH_stat
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: XCrafts/ERJ/FLCH
+    special-labels:
+      - label: FLCH
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 11
+    name: altitude_hold
+    type: single
+    file-names:
+      - mcp_button_inactive
+      - mcp_button_active_green
+    dataref: XCrafts/ERJ/ALT_stat
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: XCrafts/ERJ/alt_hold
+    special-labels:
+      - label: ALT
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 19
+    name: navigation
+    type: single
+    file-names:
+      - mcp_button_inactive
+      - mcp_button_active_green
+    dataref: XCrafts/ERJ/LNAV_armed
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: XCrafts/ERJ/LNAV
+    special-labels:
+      - label: NAV
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 12
+    name: flight_path_angle
+    type: single
+    file-names:
+      - mcp_button_inactive
+      - mcp_button_active_green
+    dataref: XCrafts/ERJ/FPA_stat
+    dataref-states:
+      - 0.0
+      - 2.0
+    command: XCrafts/ERJ/FPA
+    special-labels:
+      - label: FPA
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 13
+    name: vertical_speed
+    type: single
+    file-names:
+      - mcp_button_inactive
+      - mcp_button_active_green
+    dataref: XCrafts/ERJ/VS_stat
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: XCrafts/ERJ/VS
+    special-labels:
+      - label: VS
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 21
+    name: heading
+    type: single
+    icon: button
+    command: sim/autopilot/heading
+    special-labels:
+      - label: HDG
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 29
+    name: flight_directors
+    type: single
+    file-names:
+      - mcp_button_inactive
+      - mcp_button_active_green
+    dataref: sim/cockpit/warnings/annunciators/flight_director
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: XCrafts/ERJ/fdir_toggle
+    special-labels:
+      - label: FDs
+        text-center:
+          x: center
+          y: 28
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 18
+        color: white
+        direction: ltr
+        align: center

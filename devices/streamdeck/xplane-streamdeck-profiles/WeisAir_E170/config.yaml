@@ -1,0 +1,12 @@
+# font used for labels (displays use different one)
+default-font: IBMPlexMono-Bold.ttf
+default-font-size: 13
+
+# set False if you want lower case labels
+only-uppercase: True
+
+# use caching of the graphics
+caching-enabled: True
+
+# this flag is used for overriding loaded configurations that the software detects automatically
+force-config: False
