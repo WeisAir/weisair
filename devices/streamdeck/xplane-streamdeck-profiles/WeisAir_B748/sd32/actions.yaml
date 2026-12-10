@@ -14,7 +14,7 @@ actions:
         color: white
         direction: ltr
         align: center
-      - label: 737-800NG
+      - label: 747-8
         text-center:
           x: center
           y: 50
@@ -39,7 +39,7 @@ actions:
         color: white
         direction: ltr
         align: center
-  
+
   - index: 2
     name: external cameras
     type: single
@@ -55,9 +55,9 @@ actions:
         color: white
         direction: ltr
         align: center
-    
+
   - index: 3
-    name: overhead cameras
+    name: overhead camera
     type: single
     icon: camera
     command: WeisAIR/generic/camera/toggle_overhead_cameras
@@ -71,7 +71,7 @@ actions:
         color: white
         direction: ltr
         align: center
-  
+
   - index: 4
     name: FMC camera
     type: single
@@ -87,7 +87,7 @@ actions:
         color: white
         direction: ltr
         align: center
-  
+
   - index: 5
     name: EFB camera
     type: single
@@ -105,26 +105,16 @@ actions:
         align: center
 
   - index: 6
-    name: screenshot
-    type: single
+    name: checklist
+    type: none
     icon: button
-    command: WeisAIR/generic/take_screenshot
     special-labels:
-      - label: Screen
+      - label: Checklist
         text-center:
           x: center
-          y: 45
+          y: 66
         font-path: IBMPlexMono-Bold.ttf
-        font-size: 20
-        color: white
-        direction: ltr
-        align: center
-      - label: Shot
-        text-center:
-          x: center
-          y: 65
-        font-path: IBMPlexMono-Bold.ttf
-        font-size: 20
+        font-size: 16
         color: white
         direction: ltr
         align: center
@@ -155,37 +145,35 @@ actions:
 
   - index: 8
     name: battery
-    type: dual
+    type: single
     file-names:
-      - switch_off
-      - switch_on
-    dataref: laminar/B738/electric/battery_pos
+      - B-ON-White_inactive
+      - B-ON-White
+    dataref: ssg/Elec/bat1_sw
     dataref-states:
       - 0.0
       - 1.0
-    command-on: laminar/B738/switch/battery_dn
-    command-off: laminar/B738/switch/battery_up
+    command: WeisAIR/b748/energy/toggle_battery_switch
     special-labels:
-      - label: BAT
+      - label: BATTERY
         text-center:
           x: center
-          y: 20
+          y: 18
         font-path: IBMPlexMono-Bold.ttf
-        font-size: 20
+        font-size: 18
         color: white
         direction: ltr
         align: center
-  
 
   - index: 9
     name: autopilot
     type: dir
     icon: folder
     special-labels:
-      - label: AUTOPILOT
+      - label: Autopilot
         text-center:
           x: center
-          y: 50
+          y: 60
         font-path: IBMPlexMono-Bold.ttf
         font-size: 16
         color: white
@@ -200,7 +188,37 @@ actions:
       - label: EFIS
         text-center:
           x: center
-          y: 50
+          y: 60
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 11
+    name: energy_placeholder
+    type: none
+    icon: folder
+    special-labels:
+      - label: Energy
+        text-center:
+          x: center
+          y: 60
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 12
+    name: systems_placeholder
+    type: none
+    icon: folder
+    special-labels:
+      - label: Systems
+        text-center:
+          x: center
+          y: 60
         font-path: IBMPlexMono-Bold.ttf
         font-size: 16
         color: white
@@ -208,17 +226,16 @@ actions:
         align: center
 
   - index: 16
-    name: land lights
-    type: dual
+    name: landing_lights
+    type: single
     file-names:
       - generic_toggle_2pos_off
       - generic_toggle_2pos_on
-    dataref: sim/cockpit/electrical/landing_lights_on
+    dataref: ssg/LGT/lgt_inL_sw
     dataref-states:
       - 0.0
       - 1.0
-    command-on: sim/lights/landing_lights_on
-    command-off: sim/lights/landing_lights_off
+    command: WeisAIR/b748/lights/land_lights_toggle
     special-labels:
       - label: LAND
         text-center:
@@ -231,19 +248,18 @@ actions:
         align: center
 
   - index: 17
-    name: rwto lights
-    type: dual
+    name: runway_turnoff_lights
+    type: single
     file-names:
       - generic_toggle_2pos_off
       - generic_toggle_2pos_on
-    dataref: laminar/B738/toggle_switch/rwy_light_left
+    dataref: ssg/LGT/lgt_rwyL_sw
     dataref-states:
       - 0.0
       - 1.0
-    command-on: WeisAIR/b738/LIGHTS/rwto_lights_on
-    command-off: WeisAIR/b738/LIGHTS/rwto_lights_off
+    command: WeisAIR/b748/lights/rwto_lights_toggle
     special-labels:
-      - label: RTWO
+      - label: RWTO
         text-center:
           x: center
           y: 28
@@ -254,16 +270,16 @@ actions:
         align: center
 
   - index: 18
-    name: taxi lights
+    name: taxi_lights
     type: single
     file-names:
       - generic_toggle_2pos_off
       - generic_toggle_2pos_on
-    dataref: laminar/B738/toggle_switch/taxi_light_brightness_pos
+    dataref: ssg/LGT/lgt_taxi_sw
     dataref-states:
       - 0.0
       - 2.0
-    command: laminar/B738/toggle_switch/taxi_light_brigh_toggle
+    command: WeisAIR/b748/lights/taxi_lights_toggle
     special-labels:
       - label: TAXI
         text-center:
@@ -276,18 +292,23 @@ actions:
         align: center
 
   - index: 19
-    name: logo lights
+    name: beacon_lights
     type: single
     file-names:
-      - generic_toggle_2pos_off
-      - generic_toggle_2pos_on
-    dataref: laminar/B738/toggle_switch/logo_light
-    command: laminar/B738/switch/logo_light_toggle
+      - beacon_switch_top
+      - beacon_switch_mid
+      - beacon_switch_bot
+    dataref: ssg/LGT/lgt_bcn_sw
+    dataref-states:
+      - -1.0
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/lights/beacon_lights_toogle
     special-labels:
-      - label: LOGO
+      - label: BEACON
         text-center:
           x: center
-          y: 28
+          y: 12
         font-path: IBMPlexMono-Bold.ttf
         font-size: 18
         color: white
@@ -295,20 +316,18 @@ actions:
         align: center
 
   - index: 20
-    name: position lights
+    name: navigation_lights
     type: single
     file-names:
-      - strobe_lgt_strobesteady
-      - strobe_lgt_off
-      - strobe_lgt_steady
-    dataref: laminar/B738/toggle_switch/position_light_pos
+      - generic_toggle_2pos_off
+      - generic_toggle_2pos_on
+    dataref: ssg/LGT/lgt_nav_sw
     dataref-states:
-      - -1.0
       - 0.0
       - 1.0
-    command: WeisAIR/b738/LIGHTS/b738_pos_lights_toggle
+    command: WeisAIR/b748/lights/nav_lights_toggle
     special-labels:
-      - label: POS
+      - label: NAV
         text-center:
           x: center
           y: 28
@@ -319,15 +338,18 @@ actions:
         align: center
 
   - index: 21
-    name: anti-collision lights
+    name: strobe_lights
     type: single
     file-names:
       - generic_toggle_2pos_off
       - generic_toggle_2pos_on
-    dataref: sim/cockpit/electrical/beacon_lights_on
-    command: sim/lights/beacon_lights_toggle
+    dataref: ssg/LGT/lgt_stb_sw
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/lights/strobe_lights_toogle
     special-labels:
-      - label: ANTI COL
+      - label: STROBE
         text-center:
           x: center
           y: 28
@@ -338,13 +360,16 @@ actions:
         align: center
 
   - index: 22
-    name: wing lights
+    name: wing_lights
     type: single
     file-names:
       - generic_toggle_2pos_off
       - generic_toggle_2pos_on
-    dataref: sim/cockpit2/switches/generic_lights_switch[0]
-    command: laminar/B738/switch/wing_light_toggle
+    dataref: ssg/LGT/lgt_wing_sw
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/lights/wing_lights_toggle
     special-labels:
       - label: WING
         text-center:
@@ -357,15 +382,18 @@ actions:
         align: center
 
   - index: 23
-    name: wheel well lights
+    name: logo_lights
     type: single
     file-names:
       - generic_toggle_2pos_off
       - generic_toggle_2pos_on
-    dataref: laminar/B738/toggle_switch/wheel_light
-    command: laminar/B738/switch/wheel_light_toggle
+    dataref: ssg/LGT/lgt_logo_sw
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/lights/logo_lights_toggle
     special-labels:
-      - label: W-WELL
+      - label: LOGO
         text-center:
           x: center
           y: 28
@@ -376,15 +404,18 @@ actions:
         align: center
 
   - index: 24
-    name: connect_gpu
+    name: connect_gpu_1
     type: single
     file-names:
       - gpu_inactive
       - gpu_active
-    dataref: laminar/B738/gpu_available
-    command: laminar/B738/gpu_toggle
+    dataref: ssg/FB/gpu_connect
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/energy/toggle_gpu_connection
     special-labels:
-      - label: Connect
+      - label: CON
         text-center:
           x: center
           y: 18
@@ -393,7 +424,7 @@ actions:
         color: white
         direction: ltr
         align: center
-      - label: GPU
+      - label: GPU 1
         text-center:
           x: center
           y: 34
@@ -402,53 +433,45 @@ actions:
         color: white
         direction: ltr
         align: center
-  
+
   - index: 25
-    name: gnd_object
+    name: chocks
     type: single
     file-names:
-      - chocks_inactive
       - chocks_active
-    dataref: laminar/B738/fms/chock_status
-    command: laminar/B738/toggle_switch/chock
-    special-labels:
-      - label: GND OBJ
-        text-center:
-          x: center
-          y: 20
-        font-path: IBMPlexMono-Bold.ttf
-        font-size: 20
-        color: white
-        direction: ltr
-        align: center
+      - chocks_inactive
+    dataref: SSG/B748/chocks_sw
+    dataref-states:
+      - 0.0
+      - 1.0
+    command: WeisAIR/b748/equip/chocks_toogle
 
   - index: 26
     name: flashlight
     type: single
     icon: flashlight
     command: sim/view/flashlight_wht
-    
-        
+
   - index: 27
     name: doors
     type: dir
     icon: folder
     special-labels:
-      - label: DOORS
+      - label: Doors
         text-center:
           x: center
-          y: 50
+          y: 60
         font-path: IBMPlexMono-Bold.ttf
-        font-size: 20
+        font-size: 16
         color: white
         direction: ltr
         align: center
 
   - index: 28
-    name: plan pushback
+    name: plan_pushback
     type: single
-    command: BetterPushback/start_planner
     icon: button
+    command: BetterPushback/start_planner
     special-labels:
       - label: Plan
         text-center:
@@ -470,10 +493,10 @@ actions:
         align: center
 
   - index: 29
-    name: plan pushback
+    name: start_pushback
     type: single
-    command: BetterPushback/start
     icon: button
+    command: BetterPushback/start
     special-labels:
       - label: Start
         text-center:

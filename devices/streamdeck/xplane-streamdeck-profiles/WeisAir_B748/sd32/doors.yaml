@@ -4,9 +4,8 @@ actions:
     type: dir
     icon: back
 
-
   - index: 8
-    name: door_left_entry_1
+    name: left_entry_1
     type: single
     file-names:
       - doors_closed
@@ -34,10 +33,10 @@ actions:
         font-size: 16
         color: white
         direction: ltr
-        align: center 
+        align: center
 
   - index: 9
-    name: door_left_entry_3
+    name: left_entry_3
     type: single
     file-names:
       - doors_closed
@@ -68,7 +67,7 @@ actions:
         align: center
 
   - index: 11
-    name: door_forward_cargo
+    name: forward_cargo
     type: single
     file-names:
       - doors_closed
@@ -96,10 +95,10 @@ actions:
         font-size: 16
         color: white
         direction: ltr
-        align: center 
+        align: center
 
   - index: 13
-    name: door_right_entry_1
+    name: right_entry_1
     type: single
     file-names:
       - doors_closed
@@ -127,10 +126,10 @@ actions:
         font-size: 16
         color: white
         direction: ltr
-        align: center        
+        align: center
 
   - index: 14
-    name: door_right_entry_3
+    name: right_entry_3
     type: single
     file-names:
       - doors_closed
@@ -159,9 +158,9 @@ actions:
         color: white
         direction: ltr
         align: center
-  
+
   - index: 16
-    name: door_left_upper_deck
+    name: left_upper_deck
     type: single
     file-names:
       - doors_closed
@@ -189,10 +188,10 @@ actions:
         font-size: 16
         color: white
         direction: ltr
-        align: center  
+        align: center
 
   - index: 17
-    name: door_left_entry_4
+    name: left_entry_4
     type: single
     file-names:
       - doors_closed
@@ -220,10 +219,10 @@ actions:
         font-size: 16
         color: white
         direction: ltr
-        align: center  
+        align: center
 
   - index: 19
-    name: door_aft_cargo
+    name: aft_cargo
     type: single
     file-names:
       - doors_closed
@@ -251,10 +250,10 @@ actions:
         font-size: 16
         color: white
         direction: ltr
-        align: center  
+        align: center
 
   - index: 21
-    name: door_right_upper_deck
+    name: right_upper_deck
     type: single
     file-names:
       - doors_closed
@@ -285,7 +284,7 @@ actions:
         align: center
 
   - index: 22
-    name: door_right_entry_4
+    name: right_entry_4
     type: single
     file-names:
       - doors_closed
@@ -313,10 +312,10 @@ actions:
         font-size: 16
         color: white
         direction: ltr
-        align: center  
+        align: center
 
   - index: 24
-    name: door_left_entry_2
+    name: left_entry_2
     type: single
     file-names:
       - doors_closed
@@ -347,7 +346,7 @@ actions:
         align: center
 
   - index: 25
-    name: door_left_entry_5
+    name: left_entry_5
     type: single
     file-names:
       - doors_closed
@@ -378,7 +377,7 @@ actions:
         align: center
 
   - index: 27
-    name: door_bulk_cargo
+    name: bulk_cargo
     type: single
     file-names:
       - doors_closed
@@ -409,7 +408,7 @@ actions:
         align: center
 
   - index: 29
-    name: door_right_entry_2
+    name: right_entry_2
     type: single
     file-names:
       - doors_closed
@@ -440,7 +439,7 @@ actions:
         align: center
 
   - index: 30
-    name: door_right_entry_5
+    name: right_entry_5
     type: single
     file-names:
       - doors_closed
