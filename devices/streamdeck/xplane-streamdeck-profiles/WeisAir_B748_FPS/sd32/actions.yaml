@@ -149,11 +149,11 @@ actions:
     file-names:
       - B-ON-White_inactive
       - B-ON-White
-    dataref: ssg/Elec/bat1_sw
+    dataref: FPS/Elec/bat1_sw
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/energy/toggle_battery_switch
+    command: WeisAIR/b748_fps/energy/toggle_battery_switch
     special-labels:
       - label: BATTERY
         text-center:
@@ -231,11 +231,11 @@ actions:
     file-names:
       - generic_toggle_2pos_off
       - generic_toggle_2pos_on
-    dataref: ssg/LGT/lgt_inL_sw
+    dataref: FPS/LGT/lgt_inL_sw
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/lights/land_lights_toggle
+    command: WeisAIR/b748_fps/lights/land_lights_toggle
     special-labels:
       - label: LAND
         text-center:
@@ -253,11 +253,11 @@ actions:
     file-names:
       - generic_toggle_2pos_off
       - generic_toggle_2pos_on
-    dataref: ssg/LGT/lgt_rwyL_sw
+    dataref: FPS/LGT/lgt_rwyL_sw
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/lights/rwto_lights_toggle
+    command: WeisAIR/b748_fps/lights/rwto_lights_toggle
     special-labels:
       - label: RWTO
         text-center:
@@ -275,11 +275,11 @@ actions:
     file-names:
       - generic_toggle_2pos_off
       - generic_toggle_2pos_on
-    dataref: ssg/LGT/lgt_taxi_sw
+    dataref: FPS/LGT/lgt_taxi_sw
     dataref-states:
       - 0.0
       - 2.0
-    command: WeisAIR/b748/lights/taxi_lights_toggle
+    command: WeisAIR/b748_fps/lights/taxi_lights_toggle
     special-labels:
       - label: TAXI
         text-center:
@@ -298,12 +298,12 @@ actions:
       - beacon_switch_top
       - beacon_switch_mid
       - beacon_switch_bot
-    dataref: ssg/LGT/lgt_bcn_sw
+    dataref: FPS/LGT/lgt_bcn_sw
     dataref-states:
       - -1.0
       - 0.0
       - 1.0
-    command: WeisAIR/b748/lights/beacon_lights_toogle
+    command: WeisAIR/b748_fps/lights/beacon_lights_toogle
     special-labels:
       - label: BEACON
         text-center:
@@ -321,11 +321,11 @@ actions:
     file-names:
       - generic_toggle_2pos_off
       - generic_toggle_2pos_on
-    dataref: ssg/LGT/lgt_nav_sw
+    dataref: FPS/LGT/lgt_nav_sw
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/lights/nav_lights_toggle
+    command: WeisAIR/b748_fps/lights/nav_lights_toggle
     special-labels:
       - label: NAV
         text-center:
@@ -343,11 +343,11 @@ actions:
     file-names:
       - generic_toggle_2pos_off
       - generic_toggle_2pos_on
-    dataref: ssg/LGT/lgt_stb_sw
+    dataref: FPS/LGT/lgt_stb_sw
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/lights/strobe_lights_toogle
+    command: WeisAIR/b748_fps/lights/strobe_lights_toogle
     special-labels:
       - label: STROBE
         text-center:
@@ -365,11 +365,11 @@ actions:
     file-names:
       - generic_toggle_2pos_off
       - generic_toggle_2pos_on
-    dataref: ssg/LGT/lgt_wing_sw
+    dataref: FPS/LGT/lgt_wing_sw
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/lights/wing_lights_toggle
+    command: WeisAIR/b748_fps/lights/wing_lights_toggle
     special-labels:
       - label: WING
         text-center:
@@ -387,11 +387,11 @@ actions:
     file-names:
       - generic_toggle_2pos_off
       - generic_toggle_2pos_on
-    dataref: ssg/LGT/lgt_logo_sw
+    dataref: FPS/LGT/lgt_logo_sw
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/lights/logo_lights_toggle
+    command: WeisAIR/b748_fps/lights/logo_lights_toggle
     special-labels:
       - label: LOGO
         text-center:
@@ -409,11 +409,11 @@ actions:
     file-names:
       - gpu_inactive
       - gpu_active
-    dataref: ssg/FB/gpu_connect
+    dataref: FPS/FB/gpu_connect
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/energy/toggle_gpu_connection
+    command: WeisAIR/b748_fps/energy/toggle_gpu_connection
     special-labels:
       - label: CON
         text-center:
@@ -440,11 +440,11 @@ actions:
     file-names:
       - chocks_active
       - chocks_inactive
-    dataref: SSG/B748/chocks_sw
+    dataref: FPS/B748/chocks_sw
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/equip/chocks_toogle
+    command: WeisAIR/b748_fps/equip/chocks_toogle
 
   - index: 26
     name: flashlight

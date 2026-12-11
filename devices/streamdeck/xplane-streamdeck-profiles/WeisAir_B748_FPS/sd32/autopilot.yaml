@@ -10,11 +10,11 @@ actions:
     file-names:
       - switch_off
       - switch_on
-    dataref: ssg/B748/MCP/mcp_at_arm_act
+    dataref: FPS/B748/MCP/mcp_at_arm_act
     dataref-states:
       - 0.0
       - 1.0
-    command: SSG/UFMC/AP_ARM_AT_Switch
+    command: FPS/UFMC/AP_ARM_AT_Switch
     special-labels:
       - label: AT/ARM
         text-center:
@@ -32,11 +32,11 @@ actions:
     file-names:
       - weisair747thrInactive
       - weisair747thrActive
-    dataref: ssg/B748/MCP/mcp_n1_ann
+    dataref: FPS/B748/MCP/mcp_n1_ann
     dataref-states:
       - 0.0
       - 1.0
-    command: SSG/UFMC/AP_N1_Button
+    command: FPS/UFMC/AP_N1_Button
 
   - index: 10
     name: lnav
@@ -44,11 +44,11 @@ actions:
     file-names:
       - weisair747lnavInactive
       - weisair747lnavActive
-    dataref: ssg/B748/MCP/mcp_lnav_ann
+    dataref: FPS/B748/MCP/mcp_lnav_ann
     dataref-states:
       - 0.0
       - 1.0
-    command: SSG/UFMC/AP_LNAV_Button
+    command: FPS/UFMC/AP_LNAV_Button
 
   - index: 12
     name: cmd_a
@@ -56,11 +56,11 @@ actions:
     file-names:
       - weisair747cmdInactive
       - weisair747cmdActive
-    dataref: ssg/B748/MCP/mcp_a_comm_ann
+    dataref: FPS/B748/MCP/mcp_a_comm_ann
     dataref-states:
       - 0.0
       - 1.0
-    command: SSG/UFMC/AP_CMDA_Button
+    command: FPS/UFMC/AP_CMDA_Button
 
   - index: 13
     name: cmd_b
@@ -68,11 +68,11 @@ actions:
     file-names:
       - weisair747cmdInactive
       - weisair747cmdActive
-    dataref: ssg/B748/MCP/mcp_b_comm_ann
+    dataref: FPS/B748/MCP/mcp_b_comm_ann
     dataref-states:
       - 0.0
       - 1.0
-    command: SSG/UFMC/AP_CMDB_Button
+    command: FPS/UFMC/AP_CMDB_Button
 
   - index: 14
     name: cmd_c
@@ -80,17 +80,17 @@ actions:
     file-names:
       - weisair747cmdInactive
       - weisair747cmdActive
-    dataref: ssg/B748/MCP/mcp_c_comm_ann
+    dataref: FPS/B748/MCP/mcp_c_comm_ann
     dataref-states:
       - 0.0
       - 1.0
-    command: SSG/UFMC/AP_CMDC_Button
+    command: FPS/UFMC/AP_CMDC_Button
 
   - index: 16
     name: speed_intervention
     type: single
     icon: button
-    command: SSG/UFMC/AP_SPD_Intervention_Button
+    command: FPS/UFMC/AP_SPD_Intervention_Button
     special-labels:
       - label: SPD
         text-center:
@@ -117,11 +117,11 @@ actions:
     file-names:
       - weisair747spdInactive
       - weisair747spdActive
-    dataref: ssg/B748/MCP/mcp_speed_ann
+    dataref: FPS/B748/MCP/mcp_speed_ann
     dataref-states:
       - 0.0
       - 1.0
-    command: SSG/UFMC/AP_SPD_Button
+    command: FPS/UFMC/AP_SPD_Button
 
   - index: 18
     name: vnav
@@ -129,17 +129,17 @@ actions:
     file-names:
       - weisair747vnavInactive
       - weisair747vnavActive
-    dataref: ssg/B748/MCP/mcp_vnav_ann
+    dataref: FPS/B748/MCP/mcp_vnav_ann
     dataref-states:
       - 0.0
       - 1.0
-    command: SSG/UFMC/AP_VNAV_Button
+    command: FPS/UFMC/AP_VNAV_Button
 
   - index: 19
     name: heading_select
     type: single
     icon: button
-    command: SSG/UFMC/AP_HDG_Button
+    command: FPS/UFMC/AP_HDG_Button
     special-labels:
       - label: HDG
         text-center:
@@ -164,7 +164,7 @@ actions:
     name: altitude_intervention
     type: single
     icon: button
-    command: SSG/UFMC/AP_Altitude_Intervention_Button
+    command: FPS/UFMC/AP_Altitude_Intervention_Button
     special-labels:
       - label: ALT
         text-center:
@@ -191,11 +191,11 @@ actions:
     file-names:
       - weisair747locInactive
       - weisair747locActive
-    dataref: ssg/B748/MCP/mcp_vor_loc_ann
+    dataref: FPS/B748/MCP/mcp_vor_loc_ann
     dataref-states:
       - 0.0
       - 1.0
-    command: SSG/UFMC/AP_VORLOC_Button
+    command: FPS/UFMC/AP_VORLOC_Button
 
   - index: 24
     name: flight_director
@@ -203,11 +203,11 @@ actions:
     file-names:
       - switch_off
       - switch_on
-    dataref: ssg/B748/MCP/mcp_cplt_fd_act
+    dataref: FPS/B748/MCP/mcp_cplt_fd_act
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/MCP/toggleBothFDs
+    command: WeisAIR/b748_fps/MCP/toggleBothFDs
     special-labels:
       - label: FD
         text-center:
@@ -230,7 +230,7 @@ actions:
       - auto_brake_3
       - auto_brake_4
       - auto_brake_max
-    dataref: ssg/GEAR/autobrake_sel
+    dataref: FPS/GEAR/autobrake_sel
     dataref-states:
       - 0.0
       - 1.0
@@ -239,7 +239,7 @@ actions:
       - 4.0
       - 5.0
       - 6.0
-    command: WeisAIR/b748/gear/toggle_autobrakes
+    command: WeisAIR/b748_fps/gear/toggle_autobrakes
     special-labels:
       - label: AUTO
         text-center:
@@ -266,11 +266,11 @@ actions:
     file-names:
       - weisair747flchInactive
       - weisair747flchActive
-    dataref: ssg/B748/MCP/mcp_level_change_ann
+    dataref: FPS/B748/MCP/mcp_level_change_ann
     dataref-states:
       - 0.0
       - 1.0
-    command: SSG/UFMC/AP_LVLCHG_Button
+    command: FPS/UFMC/AP_LVLCHG_Button
 
   - index: 27
     name: heading_hold
@@ -278,11 +278,11 @@ actions:
     file-names:
       - weisair747hdgholdInactive
       - weisair747hdgholdActive
-    dataref: ssg/B748/MCP/mcp_hdg_ann
+    dataref: FPS/B748/MCP/mcp_hdg_ann
     dataref-states:
       - 0.0
       - 1.0
-    command: SSG/UFMC/AP_HDGHOLD_Button
+    command: FPS/UFMC/AP_HDGHOLD_Button
 
   - index: 28
     name: vertical_speed
@@ -290,11 +290,11 @@ actions:
     file-names:
       - weisair747vsInactive
       - weisair747vsActive
-    dataref: ssg/B748/MCP/mcp_vs_ann
+    dataref: FPS/B748/MCP/mcp_vs_ann
     dataref-states:
       - 0.0
       - 1.0
-    command: SSG/UFMC/AP_VS_Button
+    command: FPS/UFMC/AP_VS_Button
 
   - index: 29
     name: altitude_hold
@@ -302,11 +302,11 @@ actions:
     file-names:
       - weisair747altholdInactive
       - weisair747altholdActive
-    dataref: ssg/B748/MCP/mcp_alt_hold_ann
+    dataref: FPS/B748/MCP/mcp_alt_hold_ann
     dataref-states:
       - 0.0
       - 1.0
-    command: SSG/UFMC/AP_ALTHOLD_Button
+    command: FPS/UFMC/AP_ALTHOLD_Button
 
   - index: 30
     name: approach
@@ -314,8 +314,8 @@ actions:
     file-names:
       - weisair747appInActive
       - weisair747appActive
-    dataref: ssg/B748/MCP/mcp_app_ann
+    dataref: FPS/B748/MCP/mcp_app_ann
     dataref-states:
       - 0.0
       - 1.0
-    command: SSG/UFMC/AP_APP_Button
+    command: FPS/UFMC/AP_APP_Button
