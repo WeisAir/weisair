@@ -287,6 +287,6 @@ Below I log learning nuggets that came up once I tried to achieve a 1:1 feature 
 - Flywithlua does not store quarantine setting
 - Park brake general
 - EFB App should auto toggle Streamdeck profile on acf change
+- Default Profile
 - add default checklists
 - 737 -> 733 conversion
-- fix ai generated bugs in streamdeck profiles

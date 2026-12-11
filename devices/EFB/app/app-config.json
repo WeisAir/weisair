@@ -28,6 +28,8 @@
   "streamDeckStartScript": "/home/stephan/dev/xplane/xplane-streamdeck-master/start.py",
   "streamDeckProfilesPath": "/home/stephan/dev/xplane/weisair/devices/streamdeck/xplane-streamdeck-profiles",
   "streamDeckConfigPath": "/home/stephan/dev/xplane/xplane-streamdeck-master/config.yaml",
+  "autoStartStreamDeck": false,
+  "autoSwitchStreamDeckProfile": true,
   "streamDeckMappings": [
     { "pattern": "*/b738.acf", "preset": "WeisAir_B738" },
     { "pattern": "*/Baron_58.acf", "preset": "WeisAir_B58" },

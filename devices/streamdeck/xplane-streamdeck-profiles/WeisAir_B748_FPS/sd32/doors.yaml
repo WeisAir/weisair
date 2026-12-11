@@ -14,7 +14,7 @@ actions:
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/doors/toggle_left_entry_1
+    command: WeisAIR/b748_fps/doors/toggle_left_entry_1
     special-labels:
       - label: LEFT
         text-center:
@@ -45,7 +45,7 @@ actions:
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/doors/toggle_left_entry_3
+    command: WeisAIR/b748_fps/doors/toggle_left_entry_3
     special-labels:
       - label: LEFT
         text-center:
@@ -76,7 +76,7 @@ actions:
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/doors/toggle_forward_cargo
+    command: WeisAIR/b748_fps/doors/toggle_forward_cargo
     special-labels:
       - label: FWD
         text-center:
@@ -107,7 +107,7 @@ actions:
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/doors/toggle_right_entry_1
+    command: WeisAIR/b748_fps/doors/toggle_right_entry_1
     special-labels:
       - label: RIGHT
         text-center:
@@ -138,7 +138,7 @@ actions:
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/doors/toggle_right_entry_3
+    command: WeisAIR/b748_fps/doors/toggle_right_entry_3
     special-labels:
       - label: RIGHT
         text-center:
@@ -169,7 +169,7 @@ actions:
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/doors/toggle_left_upper_deck
+    command: WeisAIR/b748_fps/doors/toggle_left_upper_deck
     special-labels:
       - label: LEFT
         text-center:
@@ -200,7 +200,7 @@ actions:
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/doors/toggle_left_entry_4
+    command: WeisAIR/b748_fps/doors/toggle_left_entry_4
     special-labels:
       - label: LEFT
         text-center:
@@ -231,7 +231,7 @@ actions:
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/doors/toggle_aft_cargo
+    command: WeisAIR/b748_fps/doors/toggle_aft_cargo
     special-labels:
       - label: AFT
         text-center:
@@ -262,7 +262,7 @@ actions:
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/doors/toggle_right_upper_deck
+    command: WeisAIR/b748_fps/doors/toggle_right_upper_deck
     special-labels:
       - label: RIGHT
         text-center:
@@ -293,7 +293,7 @@ actions:
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/doors/toggle_right_entry_4
+    command: WeisAIR/b748_fps/doors/toggle_right_entry_4
     special-labels:
       - label: RIGHT
         text-center:
@@ -324,7 +324,7 @@ actions:
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/doors/toggle_left_entry_2
+    command: WeisAIR/b748_fps/doors/toggle_left_entry_2
     special-labels:
       - label: LEFT
         text-center:
@@ -355,7 +355,7 @@ actions:
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/doors/toggle_left_entry_5
+    command: WeisAIR/b748_fps/doors/toggle_left_entry_5
     special-labels:
       - label: LEFT
         text-center:
@@ -386,7 +386,7 @@ actions:
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/doors/toggle_bulk_cargo
+    command: WeisAIR/b748_fps/doors/toggle_bulk_cargo
     special-labels:
       - label: BULK
         text-center:
@@ -417,7 +417,7 @@ actions:
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/doors/toggle_right_entry_2
+    command: WeisAIR/b748_fps/doors/toggle_right_entry_2
     special-labels:
       - label: RIGHT
         text-center:
@@ -448,7 +448,7 @@ actions:
     dataref-states:
       - 0.0
       - 1.0
-    command: WeisAIR/b748/doors/toggle_right_entry_5
+    command: WeisAIR/b748_fps/doors/toggle_right_entry_5
     special-labels:
       - label: RIGHT
         text-center:

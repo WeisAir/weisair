@@ -17,6 +17,7 @@ let aircraftPollTimer;
 let xPlaneTunnelProcess;
 let latestAircraftPath = '';
 let streamDeckProcess;
+let streamDeckRestartGeneration = 0;
 
 function sendAirManagerStatus() {
 	if (mainWindow && !mainWindow.isDestroyed()) {
@@ -25,7 +26,16 @@ function sendAirManagerStatus() {
 }
 
 function sendAircraftStatus(pathValue) {
+	const previousAircraftPath = latestAircraftPath;
 	latestAircraftPath = pathValue;
+	if (
+		appConfig.autoSwitchStreamDeckProfile === true
+		&& pathValue
+		&& pathValue !== 'X-Plane offline'
+		&& pathValue !== previousAircraftPath
+	) {
+		switchStreamDeckProfileForAircraft(pathValue);
+	}
 	if (mainWindow && !mainWindow.isDestroyed()) {
 		mainWindow.webContents.send('aircraft-status', {
 			path: pathValue,
@@ -93,17 +103,22 @@ function mapAircraftPath(aircraftPath) {
 
 function streamDeckPresetForAircraft(aircraftPath) {
 	const mappings = Array.isArray(appConfig.streamDeckMappings) ? appConfig.streamDeckMappings : [];
-	return mappings.find(entry => entry && typeof entry.pattern === 'string' && typeof entry.preset === 'string' && globMatches(entry.pattern, aircraftPath));
+	return mappings.find(entry => entry && typeof entry.pattern === 'string' && typeof entry.preset === 'string' && globMatches(entry.pattern, aircraftPath))
+		|| { preset: 'WeisAir_EMPTY' };
 }
 
-function streamDeckGroupIsRunning() {
-	if (!streamDeckProcess || !streamDeckProcess.pid) return false;
+function processGroupIsRunning(child) {
+	if (!child || !child.pid) return false;
 	try {
-		process.kill(-streamDeckProcess.pid, 0);
+		process.kill(-child.pid, 0);
 		return true;
 	} catch {
 		return false;
 	}
+}
+
+function streamDeckGroupIsRunning() {
+	return processGroupIsRunning(streamDeckProcess);
 }
 
 function updateStreamDeckPreset(configPath, preset) {
@@ -123,54 +138,35 @@ function updateStreamDeckPreset(configPath, preset) {
 	fs.writeFileSync(configPath, updatedYaml, 'utf8');
 }
 
-function toggleStreamDeck() {
-	if (streamDeckProcess) {
-		if (streamDeckGroupIsRunning()) {
-			try {
-				process.kill(-streamDeckProcess.pid, 'SIGTERM');
-			} catch (error) {
-				console.error('Could not stop StreamDeck:', error);
-			}
-		}
-		streamDeckProcess = null;
-		sendStreamDeckStatus(false);
-		return;
-	}
-
+function configureStreamDeckPreset(preset) {
 	const configPath = appConfig.streamDeckConfigPath;
 	const profilesPath = appConfig.streamDeckProfilesPath;
 	const startScript = appConfig.streamDeckStartScript;
-	const mapping = streamDeckPresetForAircraft(latestAircraftPath);
-	if (!mapping) {
-		console.error(`No StreamDeck preset is configured for aircraft: ${latestAircraftPath || 'unknown'}`);
-		sendStreamDeckStatus(false);
-		return;
-	}
 	if (![configPath, profilesPath, startScript].every(value => typeof value === 'string' && value.length > 0)) {
 		console.error('StreamDeck paths are not fully configured.');
-		sendStreamDeckStatus(false);
-		return;
+		return false;
 	}
 	if (!fs.existsSync(configPath) || !fs.existsSync(profilesPath) || !fs.existsSync(startScript)) {
 		console.error('A configured StreamDeck path does not exist.');
-		sendStreamDeckStatus(false);
-		return;
+		return false;
 	}
-	if (!fs.existsSync(path.join(profilesPath, mapping.preset))) {
-		console.error(`StreamDeck preset directory does not exist: ${mapping.preset}`);
-		sendStreamDeckStatus(false);
-		return;
+	if (!fs.existsSync(path.join(profilesPath, preset))) {
+		console.error(`StreamDeck preset directory does not exist: ${preset}`);
+		return false;
 	}
 
 	try {
-		updateStreamDeckPreset(configPath, mapping.preset);
+		updateStreamDeckPreset(configPath, preset);
 	} catch (error) {
 		console.error('Could not update StreamDeck active-preset:', error.message);
-		sendStreamDeckStatus(false);
-		return;
+		return false;
 	}
+	return true;
+}
 
+function startStreamDeckProcess() {
 	const python = appConfig.streamDeckPython || 'python3';
+	const startScript = appConfig.streamDeckStartScript;
 	const child = spawn(python, [startScript], {
 		cwd: path.dirname(startScript),
 		stdio: 'ignore',
@@ -190,6 +186,60 @@ function toggleStreamDeck() {
 		}
 	});
 	child.unref();
+}
+
+function switchStreamDeckProfileForAircraft(aircraftPath) {
+	const mapping = streamDeckPresetForAircraft(aircraftPath);
+	if (!configureStreamDeckPreset(mapping.preset)) return;
+
+	if (!streamDeckProcess || !streamDeckGroupIsRunning()) return;
+
+	const child = streamDeckProcess;
+	const restartGeneration = ++streamDeckRestartGeneration;
+	child.once('exit', () => {
+		const restartWhenStopped = () => {
+			if (restartGeneration !== streamDeckRestartGeneration || appConfig.autoSwitchStreamDeckProfile !== true) return;
+			if (processGroupIsRunning(child)) {
+				setTimeout(restartWhenStopped, 250);
+				return;
+			}
+			if (streamDeckProcess === child) streamDeckProcess = null;
+			if (!streamDeckProcess) startStreamDeckProcess();
+		};
+		restartWhenStopped();
+	});
+
+	try {
+		process.kill(-child.pid, 'SIGTERM');
+	} catch (error) {
+		console.error('Could not restart StreamDeck after aircraft change:', error.message);
+		if (!processGroupIsRunning(child)) return;
+		streamDeckRestartGeneration++;
+	}
+}
+
+function toggleStreamDeck() {
+	streamDeckRestartGeneration++;
+	if (streamDeckProcess) {
+		if (streamDeckGroupIsRunning()) {
+			try {
+				process.kill(-streamDeckProcess.pid, 'SIGTERM');
+			} catch (error) {
+				console.error('Could not stop StreamDeck:', error);
+			}
+		}
+		streamDeckProcess = null;
+		sendStreamDeckStatus(false);
+		return;
+	}
+
+	const mapping = streamDeckPresetForAircraft(latestAircraftPath);
+	if (!configureStreamDeckPreset(mapping.preset)) {
+		sendStreamDeckStatus(false);
+		return;
+	}
+
+	startStreamDeckProcess();
 }
 
 function decodeDatarefValue(value) {
@@ -230,6 +280,7 @@ async function updateAircraftStatus() {
 function startAircraftPolling() {
 	updateAircraftStatus();
 	aircraftPollTimer = setInterval(updateAircraftStatus, Number(appConfig.xPlanePollIntervalMs) || 1000);
+	if (appConfig.autoStartStreamDeck === true) toggleStreamDeck();
 }
 
 function airManagerGroupIsRunning() {
