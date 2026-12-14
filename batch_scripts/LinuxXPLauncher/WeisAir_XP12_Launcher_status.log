@@ -492,3 +492,12 @@ AIRAC cycle 2612 is already present in /home/stephan/X-Plane-12-Assets/AIRAC; no
 [2026-12-03 23:07:24] Starting Little Navmap
 [2026-12-03 23:07:27] Little Navmap started successfully (PID 24202)
 [2026-12-03 23:07:27] All launcher steps completed successfully
+[2026-12-14 13:33:11] ===== WeisAir X-Plane 12 launcher started =====
+[2026-12-14 13:33:11] USB device check disabled
+[2026-12-14 13:33:11] X-Plane UDP data logger launch disabled
+[2026-12-14 13:33:11] AIRAC downloader disabled
+[2026-12-14 13:33:11] SimBrief PyDownloader launch disabled
+[2026-12-14 13:33:11] X-Plane ISO mount disabled
+[2026-12-14 13:33:11] X-Plane 12 launch disabled
+[2026-12-14 13:33:11] Little Navmap launch disabled
+[2026-12-14 13:33:11] All launcher steps completed successfully

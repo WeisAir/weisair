@@ -5,6 +5,15 @@ SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 USB_CHECK_SCRIPT="${SCRIPT_DIR}/check_connected_devices.sh"
 AIRAC_DOWNLOADER_SCRIPT="${SCRIPT_DIR}/../AIRAC_downloader/download_airac.sh"
 LITTLENAVMAP_EXECUTABLE="/home/stephan/X-Plane-12-Assets/tools/LittleNavmap-linux-ubuntu-24.04-3.0.18/littlenavmap"
+# Launcher step switches. Accepted values are true/false and 1/0.
+USB_CHECK_ENABLED="${WEISAIR_USB_CHECK_ENABLED:-true}"
+UDP_LOGGER_ENABLED="${WEISAIR_UDP_LOGGER_ENABLED:-true}"
+AIRAC_DOWNLOADER_ENABLED="${WEISAIR_AIRAC_DOWNLOADER_ENABLED:-true}"
+SIMBRIEF_ENABLED="${WEISAIR_SIMBRIEF_ENABLED:-true}"
+XPLANE_MOUNT_ENABLED="${WEISAIR_XPLANE_MOUNT_ENABLED:-true}"
+XPLANE_ENABLED="${WEISAIR_XPLANE_ENABLED:-true}"
+DEBRIEF_ENABLED="${WEISAIR_DEBRIEF_ENABLED:-true}"
+LITTLENAVMAP_ENABLED="${WEISAIR_LITTLENAVMAP_ENABLED:-false}"
 UDP_LOGGER_SCRIPT="../udpLogger/xplane_udp_csv.py"
 UDP_LOG_CSV="${SCRIPT_DIR}/../udpLogger/xplane_log.csv"
 PYTHON_EXECUTABLE="python3"
@@ -36,10 +45,65 @@ FAILURES=0
 declare -A COMPONENT_STATES=(
     [usb]="not_started"
     [udp_logger]="not_started"
+    [airac]="not_started"
+    [simbrief]="not_started"
+    [iso_mount]="not_started"
     [littlenavmap]="not_started"
     [debrief]="not_started"
     [xplane]="not_started"
 )
+
+normalize_boolean() {
+    local variable_name="$1"
+    local raw_value="$2"
+    case "$raw_value" in
+        true|1) printf -v "$variable_name" '%s' 1 ;;
+        false|0) printf -v "$variable_name" '%s' 0 ;;
+        *) return 1 ;;
+    esac
+}
+
+if ! normalize_boolean USB_CHECK_ENABLED "$USB_CHECK_ENABLED"; then
+    printf 'WEISAIR_USB_CHECK_ENABLED must be true or false (or 1 or 0)\n' >&2
+    exit 2
+fi
+if ! normalize_boolean UDP_LOGGER_ENABLED "$UDP_LOGGER_ENABLED"; then
+    printf 'WEISAIR_UDP_LOGGER_ENABLED must be true or false (or 1 or 0)\n' >&2
+    exit 2
+fi
+if ! normalize_boolean AIRAC_DOWNLOADER_ENABLED "$AIRAC_DOWNLOADER_ENABLED"; then
+    printf 'WEISAIR_AIRAC_DOWNLOADER_ENABLED must be true or false (or 1 or 0)\n' >&2
+    exit 2
+fi
+if ! normalize_boolean SIMBRIEF_ENABLED "$SIMBRIEF_ENABLED"; then
+    printf 'WEISAIR_SIMBRIEF_ENABLED must be true or false (or 1 or 0)\n' >&2
+    exit 2
+fi
+if ! normalize_boolean XPLANE_MOUNT_ENABLED "$XPLANE_MOUNT_ENABLED"; then
+    printf 'WEISAIR_XPLANE_MOUNT_ENABLED must be true or false (or 1 or 0)\n' >&2
+    exit 2
+fi
+if ! normalize_boolean XPLANE_ENABLED "$XPLANE_ENABLED"; then
+    printf 'WEISAIR_XPLANE_ENABLED must be true or false (or 1 or 0)\n' >&2
+    exit 2
+fi
+if ! normalize_boolean DEBRIEF_ENABLED "$DEBRIEF_ENABLED"; then
+    printf 'WEISAIR_DEBRIEF_ENABLED must be true or false (or 1 or 0)\n' >&2
+    exit 2
+fi
+if ! normalize_boolean LITTLENAVMAP_ENABLED "$LITTLENAVMAP_ENABLED"; then
+    printf 'WEISAIR_LITTLENAVMAP_ENABLED must be true or false (or 1 or 0)\n' >&2
+    exit 2
+fi
+
+(( USB_CHECK_ENABLED == 0 )) && COMPONENT_STATES[usb]="disabled"
+(( UDP_LOGGER_ENABLED == 0 )) && COMPONENT_STATES[udp_logger]="disabled"
+(( AIRAC_DOWNLOADER_ENABLED == 0 )) && COMPONENT_STATES[airac]="disabled"
+(( SIMBRIEF_ENABLED == 0 )) && COMPONENT_STATES[simbrief]="disabled"
+(( XPLANE_MOUNT_ENABLED == 0 )) && COMPONENT_STATES[iso_mount]="disabled"
+(( XPLANE_ENABLED == 0 )) && COMPONENT_STATES[xplane]="disabled"
+(( DEBRIEF_ENABLED == 0 )) && COMPONENT_STATES[debrief]="disabled"
+(( LITTLENAVMAP_ENABLED == 0 )) && COMPONENT_STATES[littlenavmap]="disabled"
 
 log_status() {
     printf '[%s] %s\n' "$(date '+%Y-%m-%d %H:%M:%S')" "$*" | tee -a "$STATUS_LOG"
@@ -64,6 +128,9 @@ write_component_states() {
     if ! {
         printf 'usb=%s\n' "${COMPONENT_STATES[usb]}"
         printf 'udp_logger=%s\n' "${COMPONENT_STATES[udp_logger]}"
+        printf 'airac=%s\n' "${COMPONENT_STATES[airac]}"
+        printf 'simbrief=%s\n' "${COMPONENT_STATES[simbrief]}"
+        printf 'iso_mount=%s\n' "${COMPONENT_STATES[iso_mount]}"
         printf 'littlenavmap=%s\n' "${COMPONENT_STATES[littlenavmap]}"
         printf 'debrief=%s\n' "${COMPONENT_STATES[debrief]}"
         printf 'xplane=%s\n' "${COMPONENT_STATES[xplane]}"
@@ -300,7 +367,6 @@ if [[ "$STATUS_BAR_CLOSE_ACTION" != close &&
     printf 'WEISAIR_STATUS_BAR_CLOSE_ACTION must be close or shutdown_apps\n' >&2
     exit 2
 fi
-
 log_status "===== WeisAir X-Plane 12 launcher started ====="
 if [[ "$STATUS_BAR_ENABLED" == 1 ]]; then
     start_status_bar
@@ -308,46 +374,97 @@ if [[ "$STATUS_BAR_ENABLED" == 1 ]]; then
         trap finish_status_bar EXIT
     fi
 fi
-run_usb_check
-usb_check_result=$?
-if (( usb_check_result == 2 )); then
-    log_status "Launcher cancelled by user during USB device check"
-    exit 0
-elif (( usb_check_result == 1 )); then
-    log_status "Launcher stopped because the USB device check did not complete"
-    exit 1
-fi
-
-if launch_python_script "X-Plane UDP data logger" "$UDP_LOGGER_SCRIPT"; then
-    set_component_state udp_logger started
-else
-    set_component_state udp_logger failed
-fi
-run_airac_downloader
-if launch_python_script "SimBrief PyDownloader" "$SIMBRIEF_SCRIPT"; then
-    SIMBRIEF_PID="$LAUNCHED_PROCESS_PID"
-    write_component_states
-fi
-if ensure_xplane_iso_mounted; then
-    if launch_native_application "X-Plane 12" "$XPLANE_EXECUTABLE"; then
-        set_component_state xplane started
-        if launch_debrief_watcher; then
-            set_component_state debrief started
-        else
-            set_component_state debrief failed
-        fi
-    else
-        set_component_state xplane failed
+if (( USB_CHECK_ENABLED == 1)); then
+    run_usb_check
+    usb_check_result=$?
+    if (( usb_check_result == 2 )); then
+        log_status "Launcher cancelled by user during USB device check"
+        exit 0
+    elif (( usb_check_result == 1 )); then
+        log_status "Launcher stopped because the USB device check did not complete"
+        exit 1
     fi
 else
-    set_component_state xplane failed
+    log_status "USB device check disabled"
 fi
-if launch_littlenavmap; then
-    LITTLENAVMAP_PID="$LAUNCHED_PROCESS_PID"
-    write_component_states
-    set_component_state littlenavmap started
+
+if (( UDP_LOGGER_ENABLED == 1)); then
+    if launch_python_script "X-Plane UDP data logger" "$UDP_LOGGER_SCRIPT"; then
+        set_component_state udp_logger started
+    else
+        set_component_state udp_logger failed
+    fi
 else
-    set_component_state littlenavmap failed
+    log_status "X-Plane UDP data logger launch disabled"
+fi
+
+if (( AIRAC_DOWNLOADER_ENABLED == 1)); then
+    if run_airac_downloader; then
+        set_component_state airac passed
+    else
+        set_component_state airac failed
+    fi
+else
+    log_status "AIRAC downloader disabled"
+fi
+
+if (( SIMBRIEF_ENABLED == 1)); then
+    if launch_python_script "SimBrief PyDownloader" "$SIMBRIEF_SCRIPT"; then
+        SIMBRIEF_PID="$LAUNCHED_PROCESS_PID"
+        set_component_state simbrief started
+        write_component_states
+    else
+        set_component_state simbrief failed
+    fi
+else
+    log_status "SimBrief PyDownloader launch disabled"
+fi
+
+xplane_mount_ready=1
+if (( XPLANE_MOUNT_ENABLED == 1)); then
+    if ensure_xplane_iso_mounted; then
+        set_component_state iso_mount passed
+    else
+        xplane_mount_ready=0
+        set_component_state iso_mount failed
+        if (( XPLANE_ENABLED == 1)); then
+            set_component_state xplane failed
+        fi
+    fi
+else
+    log_status "X-Plane ISO mount disabled"
+fi
+
+if (( XPLANE_ENABLED == 1)); then
+    if (( xplane_mount_ready == 1)) && launch_native_application "X-Plane 12" "$XPLANE_EXECUTABLE"; then
+        set_component_state xplane started
+        if (( DEBRIEF_ENABLED == 1)); then
+            if launch_debrief_watcher; then
+                set_component_state debrief started
+            else
+                set_component_state debrief failed
+            fi
+        else
+            log_status "X-Plane debrief watcher launch disabled"
+        fi
+    else
+        if (( xplane_mount_ready == 1)); then
+            set_component_state xplane failed
+        fi
+    fi
+else
+    log_status "X-Plane 12 launch disabled"
+fi
+if (( LITTLENAVMAP_ENABLED == 1)); then
+    if launch_littlenavmap; then
+        LITTLENAVMAP_PID="$LAUNCHED_PROCESS_PID"
+        write_component_states
+        set_component_state littlenavmap started
+    else
+        set_component_state littlenavmap failed
+    fi
+else
+    log_status "Little Navmap launch disabled"
 fi
 
 if (( FAILURES == 0 )); then

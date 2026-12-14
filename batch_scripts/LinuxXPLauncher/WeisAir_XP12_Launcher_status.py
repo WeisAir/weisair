@@ -13,16 +13,20 @@ import tkinter as tk
 COMPONENTS = (
     ("usb", "USB"),
     ("udp_logger", "UDP Logger"),
+    ("airac", "AIRAC"),
+    ("simbrief", "SimBrief"),
+    ("iso_mount", "ISO Mount"),
     ("littlenavmap", "LittleNavmap"),
     ("debrief", "Debrief"),
     ("xplane", "X-Plane 12"),
 )
-STATES = {"not_started", "passed", "started", "failed"}
+STATES = {"not_started", "passed", "started", "failed", "disabled"}
 COLORS = {
     "not_started": "#777d86",
     "passed": "#38c172",
     "started": "#38c172",
     "failed": "#e34b4b",
+    "disabled": "#777d86",
 }
 BACKGROUND = "#171a1f"
 FOREGROUND = "#f5f5f5"
