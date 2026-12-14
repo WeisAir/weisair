@@ -1,6 +1,6 @@
 {
-  "fullscreen": true,
-  "maximized": true,
+  "fullscreen": false,
+  "maximized": false,
   "displayIndex": 0,
   "hardwareAcceleration": true,
   "gpuRasterization": true,
