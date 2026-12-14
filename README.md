@@ -1,4 +1,4 @@
-![WeisAir Logo](docs\weisair_logo\iterations\v1.png)
+![WeisAir Logo](batch_scripts\LinuxXPDebrief\webapp\custom_assets\weisair_logo_dark.png)
 
 # Repository Description
 This repository contains all the individual customizations of my X-Plane 12 home flight simulator setup that I call <b> WeisAir Appliance </b>. It comprises configuration files, scripts for all used HID devices but also documentation and imagery such as icons, logos and artwork.
