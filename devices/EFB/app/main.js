@@ -103,8 +103,8 @@ function mapAircraftPath(aircraftPath) {
 
 function streamDeckPresetForAircraft(aircraftPath) {
 	const mappings = Array.isArray(appConfig.streamDeckMappings) ? appConfig.streamDeckMappings : [];
-	return mappings.find(entry => entry && typeof entry.pattern === 'string' && typeof entry.preset === 'string' && globMatches(entry.pattern, aircraftPath))
-		|| { preset: 'WeisAir_EMPTY' };
+	const mapping = mappings.find(entry => entry && typeof entry.pattern === 'string' && typeof entry.preset === 'string' && globMatches(entry.pattern, aircraftPath));
+	return mapping ? { preset: mapping.preset } : { preset: 'WeisAir_EMPTY' };
 }
 
 function processGroupIsRunning(child) {
@@ -154,6 +154,10 @@ function configureStreamDeckPreset(preset) {
 		console.error(`StreamDeck preset directory does not exist: ${preset}`);
 		return false;
 	}
+	if (!fs.existsSync(path.join(profilesPath, preset, 'config.yaml'))) {
+		console.error(`StreamDeck preset config does not exist: ${path.join(profilesPath, preset, 'config.yaml')}`);
+		return false;
+	}
 
 	try {
 		updateStreamDeckPreset(configPath, preset);
@@ -169,11 +173,19 @@ function startStreamDeckProcess() {
 	const startScript = appConfig.streamDeckStartScript;
 	const child = spawn(python, [startScript], {
 		cwd: path.dirname(startScript),
-		stdio: 'ignore',
+		stdio: ['ignore', 'pipe', 'pipe'],
 		detached: true
 	});
 	streamDeckProcess = child;
 	sendStreamDeckStatus(true);
+	child.stdout?.on('data', data => {
+		const output = data.toString().trim();
+		if (output) console.log(`[StreamDeck] ${output}`);
+	});
+	child.stderr?.on('data', data => {
+		const output = data.toString().trim();
+		if (output) console.error(`[StreamDeck] ${output}`);
+	});
 	child.once('error', error => {
 		console.error('Could not start StreamDeck:', error.message);
 		if (streamDeckProcess === child) streamDeckProcess = null;
