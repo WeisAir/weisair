@@ -5,8 +5,6 @@ const websiteButtons = document.getElementById('website-buttons');
 const checklistButton = document.getElementById('checklist-button');
 const checklistView = document.getElementById('checklist-view');
 const checklistMessage = document.getElementById('checklist-message');
-const brandLogo = document.getElementById('brand-logo');
-const logoSpacer = document.getElementById('logo-spacer');
 const aircraftName = document.getElementById('aircraft-name');
 const closeButton = document.getElementById('close-button');
 const airManagerToggle = document.getElementById('airmanager-toggle');
@@ -14,13 +12,6 @@ const streamDeckToggle = document.getElementById('streamdeck-toggle');
 const views = [];
 let appConfig;
 let currentAircraftPath = '';
-
-function matchLogoSpacer() {
-	logoSpacer.style.height = `${brandLogo.getBoundingClientRect().height}px`;
-}
-
-brandLogo.addEventListener('load', matchLogoSpacer);
-window.addEventListener('resize', matchLogoSpacer);
 
 closeButton.addEventListener('click', () => window.efb.closeApp());
 airManagerToggle.addEventListener('click', () => window.efb.toggleAirManager());
@@ -93,6 +84,9 @@ function applyColors(config) {
 	}
 	if (typeof config.airManagerExitSpacing === 'string') {
 		root.style.setProperty('--airmanager-exit-spacing', config.airManagerExitSpacing);
+	}
+	if (typeof config.logoGap === 'string') {
+		root.style.setProperty('--logo-gap', config.logoGap);
 	}
 }
 

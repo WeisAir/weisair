@@ -18,16 +18,16 @@
 			padding: 24px; color: #374151; background: white; font-size: 24px; text-align: center;
 		}
 		#button-bar {
-			flex: 0 0 10%; width: 10%; min-width: 90px; padding: 10px;
+			flex: 0 0 10%; width: 10%; min-width: 90px; padding: 0 0 10px;
 			display: flex; flex-direction: column; gap: 8px; overflow-y: auto;
 			background: var(--button-area-background, #1f2937); border-left: 1px solid #374151;
 		}
 		#brand-logo {
-			flex: 0 0 auto; width: 100%; height: auto; max-height: 90px;
-			object-fit: contain; object-position: top center;
+			flex: 0 0 auto; width: 100%; height: auto; margin: 0;
+			object-fit: contain; object-position: top right;
 		}
 		#logo-spacer {
-			flex: 0 0 auto; height: var(--logo-height, 90px);
+			flex: 0 0 auto; height: 60px; margin-top: var(--logo-gap, 8px);
 			display: flex; flex-direction: column; justify-content: center; align-items: center;
 			color: #e5e7eb;
 			font-size: 24px; font-weight: 600;
@@ -60,7 +60,7 @@
 		<div id="checklist-message" class="hidden">Checklist not found or configured file path is invalid</div>
 	</section>
 	<nav id="button-bar" aria-label="Websites">
-		<img id="brand-logo" src="ressources/v1.png" alt="WESAIR">
+		<img id="brand-logo" src="ressources/weisair_logo_dark_square.png" alt="WeisAir">
 		<div id="logo-spacer"><div>EFB</div><div id="aircraft-name">X-Plane offline</div></div>
 		<div id="website-buttons"></div>
 		<button id="checklist-button" class="website-button" type="button">Checklists</button>

@@ -10,6 +10,7 @@
   "inactiveButtonColor": "#374151",
   "buttonHeight": "80px",
   "buttonFontSize": "24px",
+  "logoGap": "8px",
   "websiteLongPressMs": 1000,
   "airManagerExecutable": "/home/stephan/Air Manager 5.2.7 Home use/AirManager.sh",
   "airManagerExitSpacing": "16px",
