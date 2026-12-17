@@ -4,3 +4,83 @@ actions:
     type: dir
     icon: back    
   
+  - index: 1
+    name: cockpit cameras
+    type: single
+    icon: camera
+    command: WeisAIR/generic/camera/toggle_cockpit_cameras
+    special-labels:
+      - label: Cockpit
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+  
+  - index: 2
+    name: external cameras
+    type: single
+    icon: camera
+    command: WeisAIR/generic/camera/toggle_external_cameras
+    special-labels:
+      - label: External
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 6
+    name: screenshot
+    type: single
+    icon: button
+    command: WeisAIR/generic/take_screenshot
+    special-labels:
+      - label: Screen
+        text-center:
+          x: center
+          y: 45
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+      - label: Shot
+        text-center:
+          x: center
+          y: 65
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+  
+  - index: 7
+    name: replay
+    type: dir
+    icon: folder
+    special-labels:
+      - label: REPLAY
+        text-center:
+          x: center
+          y: 45
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: CONTROL
+        text-center:
+          x: center
+          y: 65
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center

@@ -104,20 +104,6 @@ actions:
         direction: ltr
         align: center
 
-  - index: 6
-    name: checklist
-    type: none
-    icon: button
-    special-labels:
-      - label: Checklist
-        text-center:
-          x: center
-          y: 66
-        font-path: IBMPlexMono-Bold.ttf
-        font-size: 16
-        color: white
-        direction: ltr
-        align: center
 
   - index: 7
     name: replay
