@@ -4,6 +4,110 @@ actions:
     type: dir
     icon: back
 
+  - index: 1
+    name: cockpit cameras
+    type: single
+    icon: camera
+    command: WeisAIR/generic/camera/toggle_cockpit_cameras
+    special-labels:
+      - label: Cockpit
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 2
+    name: external cameras
+    type: single
+    icon: camera
+    command: WeisAIR/generic/camera/toggle_external_cameras
+    special-labels:
+      - label: External
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 3
+    name: overhead camera
+    type: single
+    icon: camera
+    command: WeisAIR/generic/camera/toggle_overhead_cameras
+    special-labels:
+      - label: OVHD
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 4
+    name: FMC camera
+    type: single
+    icon: camera
+    command: SRS/X-Camera/Select_View_ID_3
+    special-labels:
+      - label: FMC
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 5
+    name: EFB camera
+    type: single
+    icon: camera
+    command: SRS/X-Camera/Select_View_ID_2
+    special-labels:
+      - label: EFB
+        text-center:
+          x: center
+          y: 10
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 7
+    name: replay
+    type: dir
+    icon: folder
+    special-labels:
+      - label: REPLAY
+        text-center:
+          x: center
+          y: 45
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: CONTROL
+        text-center:
+          x: center
+          y: 65
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
   - index: 9
     name: flight_path_vector
     type: single
