@@ -2,6 +2,26 @@
   "version": 3,
   "airports": [
     {
+      "icao": "EDAB",
+      "flightCount": 1,
+      "runways": [
+        "07",
+        "07L",
+        "25",
+        "25R"
+      ],
+      "profiles": [
+        {
+          "src": "data/landings/EDAB/20261214_1527_BE58_EDBX_EDAB_EDAB_RWY_25_flight_profile.png",
+          "name": "20261214_1527_BE58_EDBX_EDAB_EDAB_RWY_25_flight_profile.png",
+          "runway": "25",
+          "version": "1797259279742920651",
+          "dataSrc": "data/landings/EDAB/20261214_1527_BE58_EDBX_EDAB_EDAB_RWY_25_landing_data.json",
+          "dataVersion": "1797259279745298885"
+        }
+      ]
+    },
+    {
       "icao": "EDBX",
       "flightCount": 1,
       "runways": [

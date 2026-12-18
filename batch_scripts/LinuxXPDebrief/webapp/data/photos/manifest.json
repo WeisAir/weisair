@@ -518,6 +518,116 @@
         "width": 1920,
         "height": 1080
       }
+    ],
+    "20261214_1527_BE58_EDBX_EDAB": [
+      {
+        "src": "data/photos/20261214_1527_BE58_EDBX_EDAB/photo-001.webp",
+        "originalName": "Baron_58 - 2026-12-14 03.29.22 PM.png",
+        "sourceSize": 4668592,
+        "sourceModifiedNs": "1797258563501951922",
+        "size": 114170,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261214_1527_BE58_EDBX_EDAB/photo-002.webp",
+        "originalName": "Baron_58 - 2026-12-14 03.32.04 PM.png",
+        "sourceSize": 4682079,
+        "sourceModifiedNs": "1797258725359401965",
+        "size": 137764,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261214_1527_BE58_EDBX_EDAB/photo-003.webp",
+        "originalName": "Baron_58 - 2026-12-14 03.32.59 PM.png",
+        "sourceSize": 3177398,
+        "sourceModifiedNs": "1797258780249216230",
+        "size": 83296,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261214_1527_BE58_EDBX_EDAB/photo-004.webp",
+        "originalName": "Baron_58 - 2026-12-14 03.33.06 PM.png",
+        "sourceSize": 5458044,
+        "sourceModifiedNs": "1797258786716686937",
+        "size": 169824,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261214_1527_BE58_EDBX_EDAB/photo-005.webp",
+        "originalName": "Baron_58 - 2026-12-14 03.34.50 PM.png",
+        "sourceSize": 4711004,
+        "sourceModifiedNs": "1797258891190841318",
+        "size": 132698,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261214_1527_BE58_EDBX_EDAB/photo-006.webp",
+        "originalName": "Baron_58 - 2026-12-14 03.36.03 PM.png",
+        "sourceSize": 4552686,
+        "sourceModifiedNs": "1797258964032595352",
+        "size": 125424,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261214_1527_BE58_EDBX_EDAB/photo-007.webp",
+        "originalName": "Baron_58 - 2026-12-14 03.36.36 PM.png",
+        "sourceSize": 4463695,
+        "sourceModifiedNs": "1797258997194483402",
+        "size": 114770,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261214_1527_BE58_EDBX_EDAB/photo-008.webp",
+        "originalName": "Baron_58 - 2026-12-14 03.36.51 PM.png",
+        "sourceSize": 4523535,
+        "sourceModifiedNs": "1797259012327432319",
+        "size": 120452,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261214_1527_BE58_EDBX_EDAB/photo-009.webp",
+        "originalName": "Baron_58 - 2026-12-14 03.37.24 PM.png",
+        "sourceSize": 4649517,
+        "sourceModifiedNs": "1797259045007322012",
+        "size": 124966,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261214_1527_BE58_EDBX_EDAB/photo-010.webp",
+        "originalName": "Baron_58 - 2026-12-14 03.37.51 PM.png",
+        "sourceSize": 4880882,
+        "sourceModifiedNs": "1797259072252230056",
+        "size": 133188,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261214_1527_BE58_EDBX_EDAB/photo-011.webp",
+        "originalName": "Baron_58 - 2026-12-14 03.39.43 PM.png",
+        "sourceSize": 3970348,
+        "sourceModifiedNs": "1797259184133852476",
+        "size": 132384,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261214_1527_BE58_EDBX_EDAB/photo-012.webp",
+        "originalName": "Baron_58 - 2026-12-14 03.40.06 PM.png",
+        "sourceSize": 6044124,
+        "sourceModifiedNs": "1797259206587776704",
+        "size": 192602,
+        "width": 1920,
+        "height": 1080
+      }
     ]
   }
 }
