@@ -25,3 +25,42 @@ function cockpit_panel_lights_off()
 	
 end
 create_command("WeisAIR/b58/lights/cockpit_panel_lights_off", "cockpit_panel_lights_off", "cockpit_panel_lights_off()", "", "")
+
+
+
+function increase_left_ignition_switch_begin()
+		
+	command_begin("sim/ignition/ignition_up_1")	
+	
+end
+
+function increase_left_ignition_switch_end()
+	
+	dataref("left_ignition_switch_pos", "sim/cockpit/engine/ignition_on", "readonly",0)
+	if(left_ignition_switch_pos < 4) then command_end("sim/ignition/ignition_up_1")
+	else 
+		command_end("sim/ignition/ignition_up_1")
+		command_once("sim/ignition/ignition_down_1")
+	end
+	
+end
+create_command("WeisAIR/b58/engine/increase_left_ignition_switch", "increase_left_ignition_switch", "increase_left_ignition_switch_begin()", "", "increase_left_ignition_switch_end()")
+
+
+function increase_right_ignition_switch_begin()
+		
+	command_begin("sim/ignition/ignition_up_2")	
+	
+end
+
+function increase_right_ignition_switch_end()
+	
+	dataref("right_ignition_switch_pos", "sim/cockpit/engine/ignition_on", "readonly",1)
+	if(right_ignition_switch_pos < 4) then command_end("sim/ignition/ignition_up_2")
+	else 
+		command_end("sim/ignition/ignition_up_2")
+		command_once("sim/ignition/ignition_down_2")
+	end
+	
+end
+create_command("WeisAIR/b58/engine/increase_right_ignition_switch", "increase_right_ignition_switch", "increase_right_ignition_switch_begin()", "", "increase_right_ignition_switch_end()")
