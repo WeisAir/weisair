@@ -267,7 +267,7 @@ Below I log learning nuggets that came up once I tried to achieve a 1:1 feature 
 |Traffic Global Plugin | &#10060; Not available for Linux | World Traffic Plugin (€), but probably LiveTraffic is something I will prefer over AI Traffic|
 |xjet Plugin (Airfoillabs) | &#10060; Not available for Linux | Workaround is described [here](https://forums.x-plane.org/forums/topic/341138-does-not-work-on-linux-and-i-do-not-want-to-have-a-plugin-installed/) but not sure whether I want that because I was not 100% happy with the AFL C172NG at all|
 |Simbrief Downloader | &#10060; Not available for Linux | use [SimbriefPyDownloader](https://github.com/clumsynick/SimBriefPyDownloader) instead. Included Binary won't run, use the included python script instead. AIRAC Zip files have to be downloaded manually from [Navigraph](https://navigraph.com/downloads) -> maybe an automated selenium script could do that job
-
+|HeadTracking|&#10060; facetracknoir not supported on linux|[opentrack](https://github.com/opentrack/opentrack/wiki/Building-on-Linux) + [headtrack plugin](https://github.com/amyinorbit/headtrack) + [ONNX runtime](https://github.com/microsoft/onnxruntime/releases/tag/v1.32.0) to install the NEURALNET Tracker as an input source. downloaded ONNX tarball has to be installed  with these commands: <ul><li>``` tar -xzf onnxruntime-linux-x64-1.32.0.tgz``` <li> ``` cd onnxruntime-linux-x64-1.32.0/ && sudo cp -r include/* /usr/local/include/ &&  sudo cp -r lib/* /usr/local/lib/ &&  sudo ldconfig``` </ul> Then launch opentrack, select neuralnettracker as an input and "UDP over network" as output with 127.0.0.1:4242 || 
 
 
 

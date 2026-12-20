@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=OpenTrack
+Comment=Head tracking software for flight simulation
+Exec=/home/stephan/dev/opentrack/build/install/bin/opentrack
+Path=/home/stephan/dev/opentrack/build/install/bin
+Icon=/home/stephan/dev/opentrack/gui/images/opentrack.png
+Terminal=false
+Type=Application
+Categories=Game;Simulation;
