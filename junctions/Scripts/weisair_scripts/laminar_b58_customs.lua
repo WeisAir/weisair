@@ -27,14 +27,15 @@ end
 create_command("WeisAIR/b58/lights/cockpit_panel_lights_off", "cockpit_panel_lights_off", "cockpit_panel_lights_off()", "", "")
 
 
-
-function increase_left_ignition_switch_begin()
+--dedicated press/release commands for use with streamdeck profile
+function increase_left_ignition_switch_command()
 		
 	command_begin("sim/ignition/ignition_up_1")	
 	
 end
+create_command("WeisAIR/b58/engine/increase_left_ignition_switch_command", "increase_left_ignition_switch_command", "increase_left_ignition_switch_command()", "", "")
 
-function increase_left_ignition_switch_end()
+function increase_left_ignition_switch_command_release()
 	
 	dataref("left_ignition_switch_pos", "sim/cockpit/engine/ignition_on", "readonly",0)
 	if(left_ignition_switch_pos < 4) then command_end("sim/ignition/ignition_up_1")
@@ -44,16 +45,16 @@ function increase_left_ignition_switch_end()
 	end
 	
 end
-create_command("WeisAIR/b58/engine/increase_left_ignition_switch", "increase_left_ignition_switch", "increase_left_ignition_switch_begin()", "", "increase_left_ignition_switch_end()")
+create_command("WeisAIR/b58/engine/increase_left_ignition_switch_command_release", "increase_left_ignition_switch_command_release", "increase_left_ignition_switch_command_release()", "", "")
 
-
-function increase_right_ignition_switch_begin()
+function increase_right_ignition_switch_command()
 		
 	command_begin("sim/ignition/ignition_up_2")	
 	
 end
+create_command("WeisAIR/b58/engine/increase_right_ignition_switch_command", "increase_right_ignition_switch_command", "increase_right_ignition_switch_command()", "", "")
 
-function increase_right_ignition_switch_end()
+function increase_right_ignition_switch_command_release()
 	
 	dataref("right_ignition_switch_pos", "sim/cockpit/engine/ignition_on", "readonly",1)
 	if(right_ignition_switch_pos < 4) then command_end("sim/ignition/ignition_up_2")
@@ -63,4 +64,4 @@ function increase_right_ignition_switch_end()
 	end
 	
 end
-create_command("WeisAIR/b58/engine/increase_right_ignition_switch", "increase_right_ignition_switch", "increase_right_ignition_switch_begin()", "", "increase_right_ignition_switch_end()")
+create_command("WeisAIR/b58/engine/increase_right_ignition_switch_command_release", "increase_right_ignition_switch_command_release", "increase_right_ignition_switch_command_release()", "", "")
