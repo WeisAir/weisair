@@ -177,7 +177,7 @@ actions:
     name: starter_left_decrease
     type: single
     icon: button
-    command: sim/ignition/ingition_down_1
+    command: sim/ignition/ignition_down_1
     special-labels:
       - label: "<"
         text-center:
@@ -230,7 +230,8 @@ actions:
     name: starter_left_increase
     type: single
     icon: button
-    command: WeisAIR/b58/engine/increase_left_ignition_switch
+    command: WeisAIR/b58/engine/increase_left_ignition_switch_command
+    command-release: WeisAIR/b58/engine/increase_left_ignition_switch_command_release
     special-labels:
       - label: ">"
         text-center:
@@ -246,7 +247,7 @@ actions:
     name: starter_right_decrease
     type: single
     icon: button
-    command: sim/ignition/ingition_down_1
+    command: sim/ignition/ignition_down_2
     special-labels:
       - label: "<"
         text-center:
@@ -276,7 +277,7 @@ actions:
       - 4.0
     command: sim/none/none
     special-labels:
-      - label: LEFT
+      - label: RIGHT
         text-center:
           x: center
           y: 20
@@ -299,7 +300,8 @@ actions:
     name: starter_right_increase
     type: single
     icon: button
-    command: WeisAIR/b58/engine/increase_right_ignition_switch
+    command: WeisAIR/b58/engine/increase_right_ignition_switch_command
+    command-release: WeisAIR/b58/engine/increase_right_ignition_switch_command_release
     special-labels:
       - label: ">"
         text-center:
