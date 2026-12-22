@@ -172,3 +172,141 @@ actions:
         color: white
         direction: ltr
         align: center
+
+  - index: 16
+    name: starter_left_decrease
+    type: single
+    icon: button
+    command: sim/ignition/ingition_down_1
+    special-labels:
+      - label: "<"
+        text-center:
+          x: center
+          y: 70
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 50
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 17
+    name: starter_left_state
+    type: single
+    file-names:
+      - eng_starter_switch_off
+      - eng_starter_switch_r
+      - eng_starter_switch_l
+      - eng_starter_switch_both
+      - eng_starter_switch_start
+    dataref: sim/cockpit/engine/ignition_on[0]
+    dataref-states:
+      - 0.0
+      - 1.0
+      - 2.0
+      - 3.0
+      - 4.0
+    command: sim/none/none
+    special-labels:
+      - label: LEFT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+      - label: STARTER
+        text-center:
+          x: center
+          y: 40
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 18
+    name: starter_left_increase
+    type: single
+    icon: button
+    command: WeisAIR/b58/engine/increase_left_ignition_switch
+    special-labels:
+      - label: ">"
+        text-center:
+          x: center
+          y: 70
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 50
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 24
+    name: starter_right_decrease
+    type: single
+    icon: button
+    command: sim/ignition/ingition_down_1
+    special-labels:
+      - label: "<"
+        text-center:
+          x: center
+          y: 70
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 50
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 25
+    name: starter_right_state
+    type: single
+    file-names:
+      - eng_starter_switch_off
+      - eng_starter_switch_r
+      - eng_starter_switch_l
+      - eng_starter_switch_both
+      - eng_starter_switch_start
+    dataref: sim/cockpit/engine/ignition_on[1]
+    dataref-states:
+      - 0.0
+      - 2.0
+      - 1.0
+      - 3.0
+      - 4.0
+    command: sim/none/none
+    special-labels:
+      - label: LEFT
+        text-center:
+          x: center
+          y: 20
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+      - label: STARTER
+        text-center:
+          x: center
+          y: 40
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 20
+        color: white
+        direction: ltr
+        align: center
+
+  - index: 26
+    name: starter_right_increase
+    type: single
+    icon: button
+    command: WeisAIR/b58/engine/increase_right_ignition_switch
+    special-labels:
+      - label: ">"
+        text-center:
+          x: center
+          y: 70
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 50
+        color: white
+        direction: ltr
+        align: center
