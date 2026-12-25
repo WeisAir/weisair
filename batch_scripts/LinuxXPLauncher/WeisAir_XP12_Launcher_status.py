@@ -17,6 +17,7 @@ COMPONENTS = (
     ("simbrief", "SimBrief"),
     ("iso_mount", "ISO Mount"),
     ("littlenavmap", "LittleNavmap"),
+    ("headtracker", "Headtracker"),
     ("debrief", "Debrief"),
     ("xplane", "X-Plane 12"),
 )
@@ -100,10 +101,16 @@ def read_states(path: Path) -> dict[str, str]:
             "debrief_pid": "",
             "simbrief_pid": "",
             "littlenavmap_pid": "",
+            "opentrack_pid": "",
         }
     )
     states["launcher_finished"] = "0"
-    process_keys = {"debrief_pid", "simbrief_pid", "littlenavmap_pid"}
+    process_keys = {
+        "debrief_pid",
+        "simbrief_pid",
+        "littlenavmap_pid",
+        "opentrack_pid",
+    }
     with path.open(encoding="utf-8") as state_file:
         for line in state_file:
             key, separator, value = line.strip().partition("=")
@@ -120,7 +127,7 @@ def process_is_running(process_id: int) -> bool:
     except FileNotFoundError:
         return False
     except OSError:
-        logging.exception("Unable to inspect debrief process %s", process_id)
+        logging.exception("Unable to inspect process %s", process_id)
         return True
 
     _, separator, process_details = process_stat.rpartition(")")
@@ -265,7 +272,7 @@ class LauncherStatusBar:
                 logging.exception("Unable to read app PIDs for status-bar shutdown")
                 states = {}
 
-            for key in ("littlenavmap_pid", "simbrief_pid"):
+            for key in ("littlenavmap_pid", "simbrief_pid", "opentrack_pid"):
                 value = states.get(key, "")
                 if not value.isdecimal() or int(value) <= 1:
                     continue
@@ -341,17 +348,39 @@ class LauncherStatusBar:
             logging.exception("Unable to read launcher status state")
             states = {}
 
+        headtracker_pid = states.get("opentrack_pid", "")
+        headtracker_running = headtracker_pid.isdecimal() and process_is_running(
+            int(headtracker_pid)
+        )
+
         for key, _ in COMPONENTS:
             state = states.get(key, "not_started")
+            if (
+                key == "headtracker"
+                and state == "started"
+                and not headtracker_running
+            ):
+                state = "not_started"
             self.indicators[key].itemconfigure(
                 1, fill=COLORS.get(state, COLORS["not_started"])
             )
 
         debrief_pid = states.get("debrief_pid", "")
-        if debrief_pid.isdecimal() and not process_is_running(int(debrief_pid)):
+        debrief_running = debrief_pid.isdecimal() and process_is_running(
+            int(debrief_pid)
+        )
+        if (
+            debrief_pid.isdecimal()
+            and not debrief_running
+            and not headtracker_running
+        ):
             self.close()
             return
-        if states.get("launcher_finished") == "1" and not debrief_pid:
+        if (
+            states.get("launcher_finished") == "1"
+            and not debrief_running
+            and not headtracker_running
+        ):
             self.close()
             return
 

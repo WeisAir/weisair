@@ -5,6 +5,8 @@ SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 USB_CHECK_SCRIPT="${SCRIPT_DIR}/check_connected_devices.sh"
 AIRAC_DOWNLOADER_SCRIPT="${SCRIPT_DIR}/../AIRAC_downloader/download_airac.sh"
 LITTLENAVMAP_EXECUTABLE="/home/stephan/X-Plane-12-Assets/tools/LittleNavmap-linux-ubuntu-24.04-3.0.18/littlenavmap"
+# Override with WEISAIR_OPENTRACK_EXECUTABLE if opentrack is installed elsewhere.
+OPENTRACK_EXECUTABLE="${WEISAIR_OPENTRACK_EXECUTABLE:-/home/stephan/dev/opentrack/build/install/bin/opentrack}"
 # Launcher step switches. Accepted values are true/false and 1/0.
 USB_CHECK_ENABLED="${WEISAIR_USB_CHECK_ENABLED:-true}"
 UDP_LOGGER_ENABLED="${WEISAIR_UDP_LOGGER_ENABLED:-true}"
@@ -14,6 +16,8 @@ XPLANE_MOUNT_ENABLED="${WEISAIR_XPLANE_MOUNT_ENABLED:-true}"
 XPLANE_ENABLED="${WEISAIR_XPLANE_ENABLED:-true}"
 DEBRIEF_ENABLED="${WEISAIR_DEBRIEF_ENABLED:-true}"
 LITTLENAVMAP_ENABLED="${WEISAIR_LITTLENAVMAP_ENABLED:-false}"
+# Set WEISAIR_OPENTRACK_ENABLED=false to skip the headtracker.
+OPENTRACK_ENABLED="${WEISAIR_OPENTRACK_ENABLED:-true}"
 UDP_LOGGER_SCRIPT="../udpLogger/xplane_udp_csv.py"
 UDP_LOG_CSV="${SCRIPT_DIR}/../udpLogger/xplane_log.csv"
 PYTHON_EXECUTABLE="python3"
@@ -39,6 +43,7 @@ LAUNCHED_PROCESS_PID=""
 DEBRIEF_WATCHER_PID=""
 SIMBRIEF_PID=""
 LITTLENAVMAP_PID=""
+OPENTRACK_PID=""
 LAUNCHER_FINISHED=0
 
 FAILURES=0
@@ -51,6 +56,7 @@ declare -A COMPONENT_STATES=(
     [littlenavmap]="not_started"
     [debrief]="not_started"
     [xplane]="not_started"
+    [headtracker]="not_started"
 )
 
 normalize_boolean() {
@@ -95,6 +101,10 @@ if ! normalize_boolean LITTLENAVMAP_ENABLED "$LITTLENAVMAP_ENABLED"; then
     printf 'WEISAIR_LITTLENAVMAP_ENABLED must be true or false (or 1 or 0)\n' >&2
     exit 2
 fi
+if ! normalize_boolean OPENTRACK_ENABLED "$OPENTRACK_ENABLED"; then
+    printf 'WEISAIR_OPENTRACK_ENABLED must be true or false (or 1 or 0)\n' >&2
+    exit 2
+fi
 
 (( USB_CHECK_ENABLED == 0 )) && COMPONENT_STATES[usb]="disabled"
 (( UDP_LOGGER_ENABLED == 0 )) && COMPONENT_STATES[udp_logger]="disabled"
@@ -104,6 +114,7 @@ fi
 (( XPLANE_ENABLED == 0 )) && COMPONENT_STATES[xplane]="disabled"
 (( DEBRIEF_ENABLED == 0 )) && COMPONENT_STATES[debrief]="disabled"
 (( LITTLENAVMAP_ENABLED == 0 )) && COMPONENT_STATES[littlenavmap]="disabled"
+(( OPENTRACK_ENABLED == 0 )) && COMPONENT_STATES[headtracker]="disabled"
 
 log_status() {
     printf '[%s] %s\n' "$(date '+%Y-%m-%d %H:%M:%S')" "$*" | tee -a "$STATUS_LOG"
@@ -132,11 +143,13 @@ write_component_states() {
         printf 'simbrief=%s\n' "${COMPONENT_STATES[simbrief]}"
         printf 'iso_mount=%s\n' "${COMPONENT_STATES[iso_mount]}"
         printf 'littlenavmap=%s\n' "${COMPONENT_STATES[littlenavmap]}"
+        printf 'headtracker=%s\n' "${COMPONENT_STATES[headtracker]}"
         printf 'debrief=%s\n' "${COMPONENT_STATES[debrief]}"
         printf 'xplane=%s\n' "${COMPONENT_STATES[xplane]}"
         printf 'debrief_pid=%s\n' "$DEBRIEF_WATCHER_PID"
         printf 'simbrief_pid=%s\n' "$SIMBRIEF_PID"
         printf 'littlenavmap_pid=%s\n' "$LITTLENAVMAP_PID"
+        printf 'opentrack_pid=%s\n' "$OPENTRACK_PID"
         printf 'launcher_finished=%s\n' "$LAUNCHER_FINISHED"
     } >"$temporary_file" || ! mv -f -- "$temporary_file" "$STATUS_STATE_FILE"; then
         rm -f -- "$temporary_file"
@@ -294,6 +307,15 @@ launch_littlenavmap() {
         QT_QPA_PLATFORM=xcb "$LITTLENAVMAP_EXECUTABLE"
 }
 
+launch_opentrack() {
+    if [[ ! -x "$OPENTRACK_EXECUTABLE" ]]; then
+        record_failure "Headtracker is missing or not executable: $OPENTRACK_EXECUTABLE"
+        return 1
+    fi
+
+    launch_native_application "Headtracker (opentrack)" "$OPENTRACK_EXECUTABLE"
+}
+
 launch_python_script() {
     local label="$1"
     local script="$2"
@@ -418,6 +440,18 @@ if (( SIMBRIEF_ENABLED == 1)); then
     fi
 else
     log_status "SimBrief PyDownloader launch disabled"
+fi
+
+if (( OPENTRACK_ENABLED == 1 )); then
+    if launch_opentrack; then
+        OPENTRACK_PID="$LAUNCHED_PROCESS_PID"
+        set_component_state headtracker started
+        write_component_states
+    else
+        set_component_state headtracker failed
+    fi
+else
+    log_status "Headtracker launch disabled"
 fi
 
 xplane_mount_ready=1

@@ -67366,3 +67366,132 @@ tf'
 [2026-12-14 15:41:24] X-Plane is no longer running; stopping the UDP logger
 [2026-12-14 15:41:24] Stopped xplane_udp_csv.py process 8303 with SIGTERM
 [2026-12-14 15:41:24] X-Plane shutdown detected; debrief watcher exiting
+DEBUG [/home/stephan/dev/opentrack/opentrack/main-window.cpp:285]: dbus: attaching main service
+
+(X-Plane-x86_64:59728): Gtk-WARNING **: 23:48:35.899: gtk_disable_setlocale() must be called before gtk_init()
+[1225/234835.911190:WARNING:policy_logger.cc(148)] :components/enterprise/browser/controller/chrome_browser_cloud_management_controller.cc(88) Could not create policy manager as CBCM is not enabled.
+int XPluginStart(char*, char*, char*) Little Xpconnect
+MicroProfile: Web server started on 127.0.0.1:1338
+MicroProfile: Web server started on 192.168.2.112:1338
+Picking device: NVIDIA GeForce GTX 1080 Ti
+Device budget changed to 10.61 gb. Memory thresholds are now: heavy: 10.11 gb, slight: 9.86 gb, none: 9.36 gb, negative: 8.86 gb. Current: 20.94 mb
+25-12-2026 23:48:36.203 <Main Thread    > INFO Main: Starting: X-plane plugin | version 4.5.3
+25-12-2026 23:48:36.203 <Main Thread    > INFO Main: Init Air Bus...
+25-12-2026 23:48:36.203 <Main Thread    > INFO SimDataServer: listening on 7100
+25-12-2026 23:48:36.203 <Main Thread    > INFO SimDataServer: listening on 7102
+25-12-2026 23:48:36.203 <Main Thread    > INFO Main: Initializing GUI...
+25-12-2026 23:48:36.204 <Main Thread    > INFO Main: Done initializing!
+25-12-2026 23:48:36.204 <Main Thread    > INFO Main: Serving forever...
+[2026-12-25 23:48:36.402 INFO ]: static void atools::settings::Settings::logMessages() Using settings file "/home/stephan/.config/ABarthel/little_xpconnect.ini"
+[2026-12-25 23:48:36.402 INFO ]: ================================================================================
+[2026-12-25 23:48:36.402 INFO ]: Starting "Little Xpconnect" version "1.2.2"
+[2026-12-25 23:48:36.402 INFO ]: Organization "ABarthel" domain "littlenavmap.org"
+[2026-12-25 23:48:36.402 INFO ]: Application file path "/home/stephan/X-Plane 12/X-Plane-x86_64"
+[2026-12-25 23:48:36.402 INFO ]: Application dir path "/home/stephan/X-Plane 12"
+[2026-12-25 23:48:36.402 INFO ]: Application arguments ()
+[2026-12-25 23:48:36.402 INFO ]: Current working directory "/home/stephan/X-Plane 12"
+[2026-12-25 23:48:36.402 INFO ]: Library paths ("/home/stephan/X-Plane 12")
+[2026-12-25 23:48:36.402 INFO ]: Log file 1 "/tmp/abarthel-little_xpconnect.log"
+[2026-12-25 23:48:36.402 INFO ]: Default text codec "UTF-8"
+[2026-12-25 23:48:36.402 INFO ]: Locale BCP47 name "en"
+[2026-12-25 23:48:36.402 INFO ]: Locale name "en_US"
+[2026-12-25 23:48:36.402 INFO ]: Locale decimal point '.'
+[2026-12-25 23:48:36.402 INFO ]: Locale group separator ','
+[2026-12-25 23:48:36.402 INFO ]: UI languages ("en-US")
+[2026-12-25 23:48:36.402 INFO ]: ABI "x86_64-little_endian-lp64"
+[2026-12-25 23:48:36.402 INFO ]: build CPU arch "x86_64" current "x86_64"
+[2026-12-25 23:48:36.402 INFO ]: kernel "linux" version "7.0.0-44-generic"
+[2026-12-25 23:48:36.402 INFO ]: product name "Ubuntu 24.04.5 LTS" type "ubuntu" version "24.04"
+[2026-12-25 23:48:36.402 INFO ]: Qt version 5.15.2
+[2026-12-25 23:48:36.402 INFO ]: DesktopLocation ("/home/stephan/Desktop")
+[2026-12-25 23:48:36.403 INFO ]: DocumentsLocation ("/home/stephan/Documents")
+[2026-12-25 23:48:36.403 INFO ]: FontsLocation ("/home/stephan/.local/share/fonts", "/home/stephan/.fonts", "/usr/share/ubuntu/fonts", "/usr/share/gnome/fonts", "/home/stephan/.local/share/flatpak/exports/share/fonts", "/var/lib/flatpak/exports/share/fonts", "/usr/local/share/fonts", "/usr/share/fonts", "/var/lib/snapd/desktop/fonts")
+[2026-12-25 23:48:36.403 INFO ]: ApplicationsLocation ("/home/stephan/.local/share/applications", "/usr/share/ubuntu/applications", "/usr/share/gnome/applications", "/home/stephan/.local/share/flatpak/exports/share/applications", "/var/lib/flatpak/exports/share/applications", "/usr/local/share/applications", "/usr/share/applications", "/var/lib/snapd/desktop/applications")
+[2026-12-25 23:48:36.403 INFO ]: MusicLocation ("/home/stephan/Music")
+[2026-12-25 23:48:36.403 INFO ]: MoviesLocation ("/home/stephan/Videos")
+[2026-12-25 23:48:36.403 INFO ]: PicturesLocation ("/home/stephan/Pictures")
+[2026-12-25 23:48:36.403 INFO ]: TempLocation ("/tmp")
+[2026-12-25 23:48:36.403 INFO ]: HomeLocation ("/home/stephan")
+[2026-12-25 23:48:36.403 INFO ]: DataLocation ("/home/stephan/.local/share/ABarthel/Little Xpconnect", "/usr/share/ubuntu/ABarthel/Little Xpconnect", "/usr/share/gnome/ABarthel/Little Xpconnect", "/home/stephan/.local/share/flatpak/exports/share/ABarthel/Little Xpconnect", "/var/lib/flatpak/exports/share/ABarthel/Little Xpconnect", "/usr/local/share/ABarthel/Little Xpconnect", "/usr/share/ABarthel/Little Xpconnect", "/var/lib/snapd/desktop/ABarthel/Little Xpconnect")
+[2026-12-25 23:48:36.403 INFO ]: CacheLocation ("/home/stephan/.cache/ABarthel/Little Xpconnect")
+[2026-12-25 23:48:36.403 INFO ]: GenericDataLocation ("/home/stephan/.local/share", "/usr/share/ubuntu", "/usr/share/gnome", "/home/stephan/.local/share/flatpak/exports/share", "/var/lib/flatpak/exports/share", "/usr/local/share", "/usr/share", "/var/lib/snapd/desktop")
+[2026-12-25 23:48:36.403 INFO ]: RuntimeLocation ("/run/user/1000")
+[2026-12-25 23:48:36.403 INFO ]: ConfigLocation ("/home/stephan/.config", "/etc/xdg/xdg-ubuntu", "/etc/xdg")
+[2026-12-25 23:48:36.403 INFO ]: DownloadLocation ("/home/stephan/Downloads")
+[2026-12-25 23:48:36.403 INFO ]: GenericCacheLocation ("/home/stephan/.cache")
+[2026-12-25 23:48:36.403 INFO ]: GenericConfigLocation ("/home/stephan/.config", "/etc/xdg/xdg-ubuntu", "/etc/xdg")
+[2026-12-25 23:48:36.403 INFO ]: AppDataLocation ("/home/stephan/.local/share/ABarthel/Little Xpconnect", "/usr/share/ubuntu/ABarthel/Little Xpconnect", "/usr/share/gnome/ABarthel/Little Xpconnect", "/home/stephan/.local/share/flatpak/exports/share/ABarthel/Little Xpconnect", "/var/lib/flatpak/exports/share/ABarthel/Little Xpconnect", "/usr/local/share/ABarthel/Little Xpconnect", "/usr/share/ABarthel/Little Xpconnect", "/var/lib/snapd/desktop/ABarthel/Little Xpconnect")
+[2026-12-25 23:48:36.403 INFO ]: AppConfigLocation ("/home/stephan/.config/ABarthel/Little Xpconnect", "/etc/xdg/xdg-ubuntu/ABarthel/Little Xpconnect", "/etc/xdg/ABarthel/Little Xpconnect")
+[2026-12-25 23:48:37] Updating landing analysis in the webapp
+[2026-12-25 23:48:37] Successfully updated landing analysis in the webapp
+[2026-12-25 23:48:37] Watcher started; monitoring /home/stephan/X-Plane 12/FlightLog1.0.csv and /home/stephan/X-Plane 12/X-Plane-x86_64 every 5 seconds
+[2026-12-25 23:48:37] Initial flight log record count: 16
+[ALSOFT] (WW) Querying error state on null context (implicitly 0xa004)
+[ALSOFT] (EE) Failed to set real-time priority for thread: Operation not permitted (1)
+[ALSOFT] (EE) Failed to set real-time priority for thread: Operation not permitted (1)
+Backtrace due to python exception:
+/home/stephan/X-Plane 12/Resources/plugins/XPPython3/lin_x64/XPPython3.xpl(+0x39b9e) [0x7273ec981b9e]
+/home/stephan/X-Plane 12/Resources/plugins/XPPython3/lin_x64/XPPython3.xpl(+0x39ebf) [0x7273ec981ebf]
+/home/stephan/X-Plane 12/Resources/plugins/XPPython3/lin_x64/XPPython3.xpl(+0x670c7) [0x7273ec9af0c7]
+/home/stephan/X-Plane 12/Resources/plugins/XPPython3/lin_x64/XPPython3.xpl(+0x66578) [0x7273ec9ae578]
+/home/stephan/X-Plane 12/Resources/plugins/XPPython3/lin_x64/XPPython3.xpl(XPluginStart+0x247) [0x7273ec96e947]
+/home/stephan/X-Plane 12/Resources/plugins/XPLM_64.so(+0x46c2a) [0x727444246c2a]
+/home/stephan/X-Plane 12/Resources/plugins/XPLM_64.so(+0x44b7f) [0x727444244b7f]
+/home/stephan/X-Plane 12/Resources/plugins/XPLM_64.so(+0x462fe) [0x7274442462fe]
+/home/stephan/X-Plane 12/Resources/plugins/XPLM_64.so(XPLMInitializePlugins+0x114a) [0x72744423ceaa]
+/home/stephan/X-Plane 12/X-Plane-x86_64() [0x1e85380]
+/home/stephan/X-Plane 12/X-Plane-x86_64() [0x1e7d5ba]
+/home/stephan/X-Plane 12/X-Plane-x86_64() [0x8d87dd]
+/home/stephan/X-Plane 12/X-Plane-x86_64() [0x2244c42]
+/home/stephan/X-Plane 12/X-Plane-x86_64() [0x2245ad6]
+/lib/x86_64-linux-gnu/libc.so.6(+0x2a1ca) [0x7274f0a2a1ca]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x8b) [0x7274f0a2a28b]
+/home/stephan/X-Plane 12/X-Plane-x86_64(_start+0x25) [0x501075]
+chunk 'dataªd' 484522
+25-12-2026 23:48:39.184 <Main Thread    > INFO Main: Enabling plugin
+25-12-2026 23:48:39.184 <SimVideoStreamS> INFO SimVideoStreamServer: listening on 6100
+ERROR: 40964 (../FlyWithLua.cpp:864
+[2026-12-25 23:48:39.275 DEBUG]: int XPluginEnable() Little Xpconnect
+[2026-12-25 23:48:39.275 DEBUG]: SharedMemoryWriter::SharedMemoryWriter(bool)
+[2026-12-25 23:48:39.275 DEBUG]: xpc::XpConnect::XpConnect(bool)
+[2026-12-25 23:48:39.275 WARN ]: bool DataRef::find(bool) Cannot find dataref "sim/multiplayer/position/plane20_lat"
+[2026-12-25 23:48:39.275 WARN ]: bool DataRef::find(bool) Cannot find dataref "sim/multiplayer/position/plane20_lon"
+[2026-12-25 23:48:39.275 WARN ]: bool DataRef::find(bool) Cannot find dataref "sim/multiplayer/position/plane20_psi"
+[2026-12-25 23:48:39.275 WARN ]: bool DataRef::find(bool) Cannot find dataref "sim/multiplayer/position/plane20_el"
+[2026-12-25 23:48:39.275 DEBUG]: LittleXpconnect virtual void SharedMemoryWriter::run()
+[2026-12-25 23:48:39.275 INFO ]: LittleXpconnect virtual void SharedMemoryWriter::run() Created "LittleXpconnect" native "/tmp/qipc_sharedmemory_LittleXpconnect95a51c8248d6bdb605dc1935e50241bbbbc64b65"
+[2026-12-25 23:48:42] Detected X-Plane running; will stop the UDP logger after X-Plane exits
+Unable to read VR Path Registry from /home/stephan/.config/openvr/openvrpaths.vrpath
+sh: 1: xscreensaver-command: not found
+Made offscreen for pre-sim render: 2560 x 1305
+Transition level (9800) is below transition altitude (11800) in ZWFY. Discarding TRL.
+Transition level (9800) is below transition altitude (11800) in ZLYA. Discarding TRL.
+Transition level (5000) is below transition altitude (6000) in HUKS. Discarding TRL.
+Transition level (20000) is below transition altitude (21000) in XAY004L. Discarding TRL.
+Transition level (20000) is below transition altitude (21000) in AYBM. Discarding TRL.
+Transition level (20000) is below transition altitude (21000) in XAY000E. Discarding TRL.
+Transition level (20000) is below transition altitude (21000) in BAA. Discarding TRL.
+LSTSH Zermatt-Tasch airfield IS A HELIPORT WITH NO HELIPADS!
+DPMS active.
+DPMS timeouts: 0 standby, 0 suspend, 0 off.
+Trying 'libdbus-1.so.3'
+Gnome Screensaver inhibited.
+Rebuilding frame graph
+Made offscreen for pre-sim render: 2560 x 1440
+Device budget changed to 10.48 gb. Memory thresholds are now: heavy: 9.98 gb, slight: 9.73 gb, none: 9.23 gb, negative: 8.73 gb. Current: 454.62 mb
+25-12-2026 23:48:54.693 <Main Thread    > INFO Main: Disabling plugin
+[2026-12-25 23:48:54.705 DEBUG]: void XPluginDisable() Little Xpconnect
+[2026-12-25 23:48:54.739 DEBUG]: void XPluginDisable() Little Xpconnect Terminating thread
+[2026-12-25 23:48:54.739 DEBUG]: LittleXpconnect virtual void SharedMemoryWriter::run() terminate true
+[2026-12-25 23:48:54.740 INFO ]: LittleXpconnect virtual void SharedMemoryWriter::run() Detached from "LittleXpconnect" native "/tmp/qipc_sharedmemory_LittleXpconnect95a51c8248d6bdb605dc1935e50241bbbbc64b65"
+[2026-12-25 23:48:54.740 DEBUG]: virtual SharedMemoryWriter::~SharedMemoryWriter()
+[2026-12-25 23:48:54.740 DEBUG]: xpc::XpConnect::~XpConnect()
+[2026-12-25 23:48:54.740 DEBUG]: void XPluginDisable() Little Xpconnect Terminating thread done
+25-12-2026 23:48:54.897 <Main Thread    > INFO Main: Asked to stop, cleaning up...
+25-12-2026 23:48:54.954 <Main Thread    > INFO Main: Done cleaning up, exiting now.
+0x00000005: deleting my context 0x7273e38349f0
+[2026-12-25 23:48:55.156 DEBUG]: void XPluginStop() Little Xpconnect Logging shutdown
+[2026-12-25 23:48:55.156 DEBUG]: void XPluginStop() Little Xpconnect Logging shutdown done
+[2026-12-25 23:48:57] X-Plane is no longer running; stopping the UDP logger
+[2026-12-25 23:48:57] Stopped xplane_udp_csv.py process 58431 with SIGTERM
+[2026-12-25 23:48:57] X-Plane shutdown detected; debrief watcher exiting

@@ -1132,3 +1132,16 @@ Published 5 landing profiles for 13 destination airports to /home/stephan/dev/we
 [2026-12-14 15:41:24] X-Plane is no longer running; stopping the UDP logger
 [2026-12-14 15:41:24] Stopped xplane_udp_csv.py process 8303 with SIGTERM
 [2026-12-14 15:41:24] X-Plane shutdown detected; debrief watcher exiting
+Published 7 flight folders to /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/webapp/data/flight-folders.json
+Published 68 optimized screenshots for 7 flights to /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/webapp/data/photos
+Published plots for 7 flights (7 interactive, 7 PNG) to /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/webapp/data/statistics
+Published flight paths for 7 flights to /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/webapp/data/flight-paths
+[2026-12-25 23:48:37] Updating landing analysis in the webapp
+Published 5 landing profiles for 13 destination airports to /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/webapp/data/landings
+[2026-12-25 23:48:37] Successfully updated landing analysis in the webapp
+[2026-12-25 23:48:37] Watcher started; monitoring /home/stephan/X-Plane 12/FlightLog1.0.csv and /home/stephan/X-Plane 12/X-Plane-x86_64 every 5 seconds
+[2026-12-25 23:48:37] Initial flight log record count: 16
+[2026-12-25 23:48:42] Detected X-Plane running; will stop the UDP logger after X-Plane exits
+[2026-12-25 23:48:57] X-Plane is no longer running; stopping the UDP logger
+[2026-12-25 23:48:57] Stopped xplane_udp_csv.py process 58431 with SIGTERM
+[2026-12-25 23:48:57] X-Plane shutdown detected; debrief watcher exiting
