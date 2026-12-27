@@ -1,0 +1,2 @@
+- symlink flywithluascripts anpassen
+- Desktop verknüpfungen beachten
