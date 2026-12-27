@@ -2,6 +2,44 @@
   "version": 3,
   "airports": [
     {
+      "icao": "EDAB",
+      "flightCount": 1,
+      "runways": [
+        "07",
+        "07L",
+        "25",
+        "25R"
+      ],
+      "profiles": [
+        {
+          "src": "data/landings/EDAB/20261214_1527_BE58_EDBX_EDAB_EDAB_RWY_25_flight_profile.png",
+          "name": "20261214_1527_BE58_EDBX_EDAB_EDAB_RWY_25_flight_profile.png",
+          "runway": "25",
+          "version": "1797259279742920651",
+          "dataSrc": "data/landings/EDAB/20261214_1527_BE58_EDBX_EDAB_EDAB_RWY_25_landing_data.json",
+          "dataVersion": "1797259279745298885"
+        }
+      ]
+    },
+    {
+      "icao": "EDBX",
+      "flightCount": 1,
+      "runways": [
+        "06",
+        "24"
+      ],
+      "profiles": [
+        {
+          "src": "data/landings/EDBX/20261203_2238_BE58_EDAB_EDBX_EDBX_RWY_06_flight_profile.png",
+          "name": "20261203_2238_BE58_EDAB_EDBX_EDBX_RWY_06_flight_profile.png",
+          "runway": "06",
+          "version": "1796373718456263284",
+          "dataSrc": "data/landings/EDBX/20261203_2238_BE58_EDAB_EDBX_EDBX_RWY_06_landing_data.json",
+          "dataVersion": "1796373718459776029"
+        }
+      ]
+    },
+    {
       "icao": "EDDC",
       "flightCount": 1,
       "runways": [],
@@ -9,7 +47,7 @@
     },
     {
       "icao": "EDDF",
-      "flightCount": 1,
+      "flightCount": 2,
       "runways": [
         "07C",
         "07L",
@@ -28,6 +66,14 @@
           "version": "1796163326239565924",
           "dataSrc": "data/landings/EDDF/20261026_1045_B738_EDDC_EDDF_EDDF_RWY_25C_landing_data.json",
           "dataVersion": "1796163326318964692"
+        },
+        {
+          "src": "data/landings/EDDF/20261203_2311_B738_EDFH_EDDF_EDDF_RWY_25C_flight_profile.png",
+          "name": "20261203_2311_B738_EDFH_EDDF_EDDF_RWY_25C_flight_profile.png",
+          "runway": "25C",
+          "version": "1796337432855736947",
+          "dataSrc": "data/landings/EDDF/20261203_2311_B738_EDFH_EDDF_EDDF_RWY_25C_landing_data.json",
+          "dataVersion": "1796337432859975851"
         }
       ]
     },

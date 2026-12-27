@@ -137,27 +137,29 @@
               class="landing-flight-filters"
               id="landing-flight-filters"
               role="group"
-              aria-label="Select flights to compare"
+              aria-label="Select landings to analyze"
             ></div>
-            <div
-              class="landing-approach-window"
-              id="landing-approach-window"
-              role="group"
-              aria-label="Approach distance before threshold"
-            >
-              <span>Approach</span>
-              <button class="flight-filter" type="button" data-approach-window="1" aria-pressed="false">1 NM</button>
-              <button class="flight-filter" type="button" data-approach-window="2" aria-pressed="false">2 NM</button>
-              <button class="flight-filter is-active" type="button" data-approach-window="3" aria-pressed="true">3 NM</button>
+            <div class="landing-chart-options">
+              <div
+                class="landing-approach-window"
+                id="landing-approach-window"
+                role="group"
+                aria-label="Approach distance before threshold"
+              >
+                <span>Approach</span>
+                <button class="flight-filter" type="button" data-approach-window="1" aria-pressed="false">1 NM</button>
+                <button class="flight-filter" type="button" data-approach-window="2" aria-pressed="false">2 NM</button>
+                <button class="flight-filter is-active" type="button" data-approach-window="3" aria-pressed="true">3 NM</button>
+              </div>
+              <label class="landing-runway-toggle">
+                <input id="landing-runway-toggle" type="checkbox" checked />
+                <span>Show runway overlay</span>
+              </label>
+              <label class="landing-runway-toggle">
+                <input id="landing-runway-profile-toggle" type="checkbox" checked />
+                <span>Real runway profile</span>
+              </label>
             </div>
-            <label class="landing-runway-toggle">
-              <input id="landing-runway-toggle" type="checkbox" checked />
-              <span>Show runway overlay</span>
-            </label>
-            <label class="landing-runway-toggle">
-              <input id="landing-runway-profile-toggle" type="checkbox" checked />
-              <span>Real runway profile</span>
-            </label>
           </div>
           <p class="landing-comparison-status" id="landing-comparison-status" role="status" hidden></p>
           <div

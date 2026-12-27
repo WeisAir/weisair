@@ -39,6 +39,12 @@ if AIRCRAFT_FILENAME == "SSG_B748-I_12.acf" then
 	print("WeisAir Panel Scripts loaded for Aircraft" .. " " ..  AIRCRAFT_FILENAME)
 end
 
+if AIRCRAFT_FILENAME == "FPS_B748-I.acf" then 
+	dofile(SCRIPT_DIRECTORY .. "arcaze_scripts/myarcaze_b748_fps.config")
+	dofile(SCRIPT_DIRECTORY .. "weisair_scripts/b748_fps_customs.lua")
+	print("WeisAir Panel Scripts loaded for Aircraft" .. " " ..  AIRCRAFT_FILENAME)
+end
+
 if AIRCRAFT_FILENAME == "LES_Saab_340A.acf" then 
 	dofile(SCRIPT_DIRECTORY .. "arcaze_scripts/myarcaze_saab340a_16.config") 
 	dofile(SCRIPT_DIRECTORY .. "weisair_scripts/s340a_customs.lua")

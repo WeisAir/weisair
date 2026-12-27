@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+ <Style id="line-style">
+      <LineStyle>
+        <color>ffff55ff</color>
+        <width>4</width>
+      </LineStyle>
+      <PolyStyle><color>8fff55ff</color></PolyStyle>
+    <IconStyle><color>ffc2ff0b</color></IconStyle>
+    <LabelStyle><color>ff00ffff</color></LabelStyle>
+    <BalloonStyle>
+    <text><![CDATA[<center><b><font size=4>EDAB-EDBX</font><br/> Bautzen &RightArrow; <br/> &RightArrow; Görlitz<br/></b></center><pre>
+Date        : 2026-12-03 local
+Aircaft     : BE58
+Distance    : 17nm
+Duration    : 00:08:42
+Altitudes   : ^~v
+Waypoints   : 3
+Trackpoints : 56
+</pre>
+<p style="font-size:8px">KMLLogger 1.0.1 2026-01-02 (Mike Nixon)</p>]]></text>
+     </BalloonStyle>
+ </Style>
+<styleUrl>#line-style</styleUrl>
+ <Style id="fix-style">
+    <IconStyle><color>ffc2ff0b</color></IconStyle>
+    <LabelStyle><color>ff00ffff</color></LabelStyle>
+    <BalloonStyle><text>
+    <![CDATA[<center><b><font size=5>$[name]</font> <font size=4>($[description])</font><br/>Bautzen &RightArrow; <br/>&RightArrow; Görlitz<br/>(BE58)</b></center><br/>
+<pre>
+gs  : $[gs]kts
+alt : $[alt]ft
+agl : $[agl]ft
+hdg : $[dn]°    
+vs  : $[vs]ft/min
+wind: $[wd]°/$[ws]kts
+QNH : $[qnh]
+time: $[time]Z
+</pre>]]></text></BalloonStyle>
+</Style>
+<Placemark>
+        <name>EDAB: Bautzen [BE58]</name>
+        <description>APT</description>
+		<styleUrl>#fix-style</styleUrl>
+        <Style><IconStyle><scale>1.0</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+        <ExtendedData>
+          <Data name="gs"><value>0</value></Data>
+          <Data name="alt"><value>600</value></Data>
+          <Data name="agl"><value>0</value></Data>
+          <Data name="dn"><value>68</value></Data>
+          <Data name="vs"><value>0</value></Data>
+          <Data name="wd"><value>0</value></Data>
+          <Data name="ws"><value>0</value></Data>
+          <Data name="qnh"><value>29.92hg/1013.2hPa</value></Data>
+          <Data name="time"><value>07:01:54</value></Data>
+        </ExtendedData>
+ 		<Point>
+           <altitudeMode>absolute</altitudeMode>
+   		 <coordinates>14.50496034,51.19074448,172</coordinates>
+		</Point>
+ </Placemark>
+<Placemark>
+        <name>AB459</name>
+        <description>FIX</description>
+		<styleUrl>#fix-style</styleUrl>
+        <Style><IconStyle><scale>1.0</scale><Icon><href>https://maps.google.com/mapfiles/kml/shapes/triangle.png</href></Icon></IconStyle></Style>
+        <ExtendedData>
+          <Data name="gs"><value>97</value></Data>
+          <Data name="alt"><value>1400</value></Data>
+          <Data name="agl"><value>619</value></Data>
+          <Data name="dn"><value>64</value></Data>
+          <Data name="vs"><value>-350</value></Data>
+          <Data name="wd"><value>92</value></Data>
+          <Data name="ws"><value>0</value></Data>
+          <Data name="qnh"><value>29.92hg/1013.2hPa</value></Data>
+          <Data name="time"><value>07:12:02</value></Data>
+        </ExtendedData>
+ 		<Point>
+           <altitudeMode>absolute</altitudeMode>
+   		 <coordinates>14.84300518,51.16698837,419</coordinates>
+		</Point>
+ </Placemark>
+<Placemark>
+        <name>EDBX: Görlitz [BE58]</name>
+        <description>APT</description>
+		<styleUrl>#fix-style</styleUrl>
+        <Style><IconStyle><scale>1.0</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+        <ExtendedData>
+          <Data name="gs"><value>0</value></Data>
+          <Data name="alt"><value>800</value></Data>
+          <Data name="agl"><value>0</value></Data>
+          <Data name="dn"><value>40</value></Data>
+          <Data name="vs"><value>0</value></Data>
+          <Data name="wd"><value>350</value></Data>
+          <Data name="ws"><value>0</value></Data>
+          <Data name="qnh"><value>29.92hg/1013.2hPa</value></Data>
+          <Data name="time"><value>07:13:57</value></Data>
+        </ExtendedData>
+ 		<Point>
+           <altitudeMode>absolute</altitudeMode>
+   		 <coordinates>14.95109428,51.15927907,235</coordinates>
+		</Point>
+ </Placemark>
+      <Placemark>
+      <name>EDAB-EDBX</name>
+      <styleUrl>#line-style</styleUrl>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellate>0</tessellate>
+        <altitudeMode>absolute</altitudeMode>
+        <coordinates>
+          14.50496034,51.19074448,172
+          14.50584728,51.19092303,173
+          14.50611136,51.19097664,173
+          14.50642509,51.19103724,173
+          14.50679495,51.19110475,173
+          14.50721464,51.19117739,173
+          14.50768137,51.19125771,173
+          14.50819017,51.19134766,173
+          14.50874064,51.19144958,173
+          14.50932450,51.19156172,173
+          14.51305089,51.19227977,193
+          14.52065173,51.19318355,259
+          14.52890714,51.19413405,350
+          14.53803112,51.19543025,424
+          14.54808700,51.19580999,494
+          14.55858395,51.19524661,586
+          14.56946133,51.19414622,652
+          14.58088104,51.19322161,715
+          14.64977630,51.18900843,1200
+          14.72415107,51.18037472,1272
+          14.78481561,51.16306110,827
+          14.79303969,51.15980422,780
+          14.80050083,51.15680862,740
+          14.80768446,51.15400847,687
+          14.81423106,51.15132059,639
+          14.82050284,51.14856280,599
+          14.82660724,51.14590061,562
+          14.83276928,51.14371034,540
+          14.83943502,51.14226893,549
+          14.84696746,51.14122513,580
+          14.85497754,51.14081916,591
+          14.86385804,51.14088810,573
+          14.87317399,51.14126605,558
+          14.88207150,51.14169432,505
+          14.88999311,51.14216123,459
+          14.89846363,51.14300689,419
+          14.90538802,51.14350837,421
+          14.91241922,51.14407907,401
+          14.91942876,51.14507040,379
+          14.92599367,51.14685400,358
+          14.93193257,51.14912796,333
+          14.93703099,51.15244567,296
+          14.94256792,51.15548294,255
+          14.94721862,51.15736813,233
+          14.94770717,51.15757624,234
+          14.94782869,51.15762787,234
+          14.94815757,51.15776600,234
+          14.94857590,51.15794768,234
+          14.94895191,51.15812708,234
+          14.94927692,51.15830048,234
+          14.94957307,51.15845646,235
+          14.94984046,51.15859100,235
+          14.95007682,51.15870818,235
+          14.95029741,51.15881764,235
+          14.95109428,51.15927907,235
+       </coordinates>
+      </LineString>
+    </Placemark>
+</Document>
+</kml>

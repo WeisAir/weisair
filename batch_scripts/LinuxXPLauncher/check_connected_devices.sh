@@ -7,6 +7,7 @@ TARGET_DEVICES=(
     ["1690:fe13"]="WeisAir Switch Panel"
     ["05e3:0626"]="Saitek Rudder Pedals"
     ["294b:1900"]="Honeycomb Alpha Yoke"
+    ["1415:2000"]="Sony PlayStation Eye Camera"
 )
 declare -A REQUIRED_COUNTS=(["06a3:0c2d"]=2)
 

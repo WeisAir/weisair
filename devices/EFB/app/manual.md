@@ -28,6 +28,10 @@ Edit `app-config.json` before starting the app:
 - `streamDeckProfilesPath`: working directory containing aircraft-specific StreamDeck profiles.
 - `streamDeckConfigPath`: path to the StreamDeck `config.yaml` whose `active-preset` is updated.
 - `streamDeckMappings`: glob patterns mapping aircraft `.acf` paths to preset directory names.
+- `autoStartStreamDeck`: when `true`, start StreamDeck automatically after the EFB window loads. Set to `false` to start it manually.
+- `autoSwitchStreamDeckProfile`: when `true`, update the active StreamDeck preset when X-Plane changes aircraft; unmatched aircraft use `WeisAir_EMPTY`. A running StreamDeck process is restarted to load the new preset. Set to `false` to disable automatic switching.
+
+When the EFB stops the StreamDeck process, the plugin sets its display brightness to `0` before closing the device. Starting the process restores the configured `brightness` from `stream-decks` in `config.yaml`.
 
 The current recommended settings are:
 

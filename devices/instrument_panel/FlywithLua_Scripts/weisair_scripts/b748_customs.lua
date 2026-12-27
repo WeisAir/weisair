@@ -1617,3 +1617,144 @@ end
 create_command("WeisAIR/b748/ovhd_annun_test", "ovhd_annun_test", "annun_test_start()", "", "annun_test_end()")
 
 
+function toggle_gpu_connection()
+	dataref("gpu_connect", "ssg/FB/gpu_connect", "writable")
+	
+	if (gpu_connect == 0.0) then set("gpu_connect", 1.0)
+	else set("gpu_connect", 0.0)
+	end
+end
+create_command("WeisAIR/b748/energy/toggle_gpu_connection", "toggle_gpu_connection", "toggle_gpu_connection()", "", "")
+
+
+function toggle_battery_switch()
+	dataref("battery_switch", "sim/cockpit/electrical/battery_on", "readonly")
+	
+	if (battery_switch == 0.0) then set("ssg/Elec/bat1_sw", 1.0)
+	else set("ssg/Elec/bat1_sw", 0.0)
+	end
+end
+create_command("WeisAIR/b748/energy/toggle_battery_switch", "toggle_battery_switch", "toggle_battery_switch()", "", "")
+
+dataref("left_entry_1_state", "sim/cockpit2/switches/custom_slider_on", "writable", 0)
+dataref("right_entry_1_state", "sim/cockpit2/switches/custom_slider_on", "writable", 1)
+dataref("left_entry_2_state", "sim/cockpit2/switches/custom_slider_on", "writable", 2)
+dataref("right_entry_2_state", "sim/cockpit2/switches/custom_slider_on", "writable", 3)
+dataref("left_entry_3_state", "sim/cockpit2/switches/custom_slider_on", "writable", 4)
+dataref("right_entry_3_state", "sim/cockpit2/switches/custom_slider_on", "writable", 5)
+dataref("left_entry_4_state", "sim/cockpit2/switches/custom_slider_on", "writable", 6)
+dataref("right_entry_4_state", "sim/cockpit2/switches/custom_slider_on", "writable", 7)
+dataref("left_entry_5_state", "sim/cockpit2/switches/custom_slider_on", "writable", 8)
+dataref("right_entry_5_state", "sim/cockpit2/switches/custom_slider_on", "writable", 9)
+dataref("left_upper_deck_state", "sim/cockpit2/switches/custom_slider_on", "writable", 10)
+dataref("right_upper_deck_state", "sim/cockpit2/switches/custom_slider_on", "writable", 11)
+dataref("forward_cargo_state", "sim/cockpit2/switches/custom_slider_on", "writable", 12)
+dataref("aft_cargo_state", "sim/cockpit2/switches/custom_slider_on", "writable", 13)
+dataref("bulk_cargo_state", "sim/cockpit2/switches/custom_slider_on", "writable", 14)
+
+dataref("left_entry_1_ratio", "sim/flightmodel2/misc/custom_slider_ratio", "readonly", 0)
+dataref("right_entry_1_ratio", "sim/flightmodel2/misc/custom_slider_ratio", "readonly", 1)
+dataref("left_entry_2_ratio", "sim/flightmodel2/misc/custom_slider_ratio", "readonly", 2)
+dataref("right_entry_2_ratio", "sim/flightmodel2/misc/custom_slider_ratio", "readonly", 3)
+dataref("left_entry_3_ratio", "sim/flightmodel2/misc/custom_slider_ratio", "readonly", 4)
+dataref("right_entry_3_ratio", "sim/flightmodel2/misc/custom_slider_ratio", "readonly", 5)
+dataref("left_entry_4_ratio", "sim/flightmodel2/misc/custom_slider_ratio", "readonly", 6)
+dataref("right_entry_4_ratio", "sim/flightmodel2/misc/custom_slider_ratio", "readonly", 7)
+dataref("left_entry_5_ratio", "sim/flightmodel2/misc/custom_slider_ratio", "readonly", 8)
+dataref("right_entry_5_ratio", "sim/flightmodel2/misc/custom_slider_ratio", "readonly", 9)
+dataref("left_upper_deck_ratio", "sim/flightmodel2/misc/custom_slider_ratio", "readonly", 10)
+dataref("right_upper_deck_ratio", "sim/flightmodel2/misc/custom_slider_ratio", "readonly", 11)
+dataref("forward_cargo_ratio", "sim/flightmodel2/misc/custom_slider_ratio", "readonly", 12)
+dataref("aft_cargo_ratio", "sim/flightmodel2/misc/custom_slider_ratio", "readonly", 13)
+dataref("bulk_cargo_ratio", "sim/flightmodel2/misc/custom_slider_ratio", "readonly", 14)
+
+function toggle_left_entry_1()
+	if (left_entry_1_ratio == 0.0) then set("left_entry_1_state", 1.0)
+	else set("left_entry_1_state", 0.0) end
+end
+create_command("WeisAIR/b748/doors/toggle_left_entry_1", "toggle_left_entry_1", "toggle_left_entry_1()", "", "")
+
+function toggle_left_entry_3()
+	if (left_entry_3_ratio == 0.0) then set("left_entry_3_state", 1.0)
+	else set("left_entry_3_state", 0.0) end
+end
+create_command("WeisAIR/b748/doors/toggle_left_entry_3", "toggle_left_entry_3", "toggle_left_entry_3()", "", "")
+
+function toggle_forward_cargo()
+	if (forward_cargo_ratio == 0.0) then set("forward_cargo_state", 1.0)
+	else set("forward_cargo_state", 0.0) end
+end
+create_command("WeisAIR/b748/doors/toggle_forward_cargo", "toggle_forward_cargo", "toggle_forward_cargo()", "", "")
+
+function toggle_right_entry_1()
+	if (right_entry_1_ratio == 0.0) then set("right_entry_1_state", 1.0)
+	else set("right_entry_1_state", 0.0) end
+end
+create_command("WeisAIR/b748/doors/toggle_right_entry_1", "toggle_right_entry_1", "toggle_right_entry_1()", "", "")
+
+function toggle_right_entry_3()
+	if (right_entry_3_ratio == 0.0) then set("right_entry_3_state", 1.0)
+	else set("right_entry_3_state", 0.0) end
+end
+create_command("WeisAIR/b748/doors/toggle_right_entry_3", "toggle_right_entry_3", "toggle_right_entry_3()", "", "")
+
+function toggle_left_upper_deck()
+	if (left_upper_deck_ratio == 0.0) then set("left_upper_deck_state", 1.0)
+	else set("left_upper_deck_state", 0.0) end
+end
+create_command("WeisAIR/b748/doors/toggle_left_upper_deck", "toggle_left_upper_deck", "toggle_left_upper_deck()", "", "")
+
+function toggle_left_entry_4()
+	if (left_entry_4_ratio == 0.0) then set("left_entry_4_state", 1.0)
+	else set("left_entry_4_state", 0.0) end
+end
+create_command("WeisAIR/b748/doors/toggle_left_entry_4", "toggle_left_entry_4", "toggle_left_entry_4()", "", "")
+
+function toggle_aft_cargo()
+	if (aft_cargo_ratio == 0.0) then set("aft_cargo_state", 1.0)
+	else set("aft_cargo_state", 0.0) end
+end
+create_command("WeisAIR/b748/doors/toggle_aft_cargo", "toggle_aft_cargo", "toggle_aft_cargo()", "", "")
+
+function toggle_right_upper_deck()
+	if (right_upper_deck_ratio == 0.0) then set("right_upper_deck_state", 1.0)
+	else set("right_upper_deck_state", 0.0) end
+end
+create_command("WeisAIR/b748/doors/toggle_right_upper_deck", "toggle_right_upper_deck", "toggle_right_upper_deck()", "", "")
+
+function toggle_right_entry_4()
+	if (right_entry_4_ratio == 0.0) then set("right_entry_4_state", 1.0)
+	else set("right_entry_4_state", 0.0) end
+end
+create_command("WeisAIR/b748/doors/toggle_right_entry_4", "toggle_right_entry_4", "toggle_right_entry_4()", "", "")
+
+function toggle_left_entry_2()
+	if (left_entry_2_ratio == 0.0) then set("left_entry_2_state", 1.0)
+	else set("left_entry_2_state", 0.0) end
+end
+create_command("WeisAIR/b748/doors/toggle_left_entry_2", "toggle_left_entry_2", "toggle_left_entry_2()", "", "")
+
+function toggle_left_entry_5()
+	if (left_entry_5_ratio == 0.0) then set("left_entry_5_state", 1.0)
+	else set("left_entry_5_state", 0.0) end
+end
+create_command("WeisAIR/b748/doors/toggle_left_entry_5", "toggle_left_entry_5", "toggle_left_entry_5()", "", "")
+
+function toggle_bulk_cargo()
+	if (bulk_cargo_ratio == 0.0) then set("bulk_cargo_state", 1.0)
+	else set("bulk_cargo_state", 0.0) end
+end
+create_command("WeisAIR/b748/doors/toggle_bulk_cargo", "toggle_bulk_cargo", "toggle_bulk_cargo()", "", "")
+
+function toggle_right_entry_2()
+	if (right_entry_2_ratio == 0.0) then set("right_entry_2_state", 1.0)
+	else set("right_entry_2_state", 0.0) end
+end
+create_command("WeisAIR/b748/doors/toggle_right_entry_2", "toggle_right_entry_2", "toggle_right_entry_2()", "", "")
+
+function toggle_right_entry_5()
+	if (right_entry_5_ratio == 0.0) then set("right_entry_5_state", 1.0)
+	else set("right_entry_5_state", 0.0) end
+end
+create_command("WeisAIR/b748/doors/toggle_right_entry_5", "toggle_right_entry_5", "toggle_right_entry_5()", "", "")
+

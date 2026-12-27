@@ -1,4 +1,4 @@
-![WeisAir Logo](docs\weisair_logo\iterations\v1.png)
+![WeisAir Logo](batch_scripts\LinuxXPDebrief\webapp\custom_assets\weisair_logo_dark.png)
 
 # Repository Description
 This repository contains all the individual customizations of my X-Plane 12 home flight simulator setup that I call <b> WeisAir Appliance </b>. It comprises configuration files, scripts for all used HID devices but also documentation and imagery such as icons, logos and artwork.
@@ -257,17 +257,17 @@ Below I log learning nuggets that came up once I tried to achieve a 1:1 feature 
 |Component|Issues|Resolution|Workaround|
 |--------|------|-----------|---------|
 |X-Plane 12 Simulator Core| &#x2705; native installer - no issues | n.a.||
-|Navigraph Simlink Plugin| &#10060; No simlink plugin for Linux available | Some Hope: [Sim Tools for Linux](https://forums.x-plane.org/forums/topic/347895-simlink-navigraph-for-linux-basic-airac-updater/?page=1) -> I applied for testing| Use LittleNavMap to get moving maps instead -> need to run ```sudo apt install qtwayland5```, then proceed with default installation|
+|Navigraph Simlink Plugin| &#x2705; native installer (experimental mode) | since 07.12.26 there is a Linux compatible version of Simconnect in experimental state. So far it works fine. So moving maps in Navigraph Charts (Browser version) is fine. Other Navigraph tools (e.g simbrief downloader) are still win/mac only. Some Hope: [Sim Tools for Linux](https://forums.x-plane.org/forums/topic/347895-simlink-navigraph-for-linux-basic-airac-updater/?page=1) -> I applied for testing| Alternative to Charts: Use LittleNavMap to get moving maps instead -> need to run ```sudo apt install qtwayland5```, then proceed with default installation|
 |Saitek Rudder Pedals|X-Plane does not recognize them by default|run the following commands: <ul><li>```lsusb```<li>```sudo nano /etc/udev/rules.d/10-saitek-rudder.rules```<li>add ```SUBSYSTEM=="hidraw", ATTRS{idVendor}=="06a3", ATTRS{idProduct}=="0763", TAG+="uaccess"```<li>```sudo udevadm control --reload-rules```<li>```sudo udevadm trigger```</ul>||
 |Touch Screen Support|My External Waveshare Touch screen is not recognized|Follow instructions on [this website](https://www.gechic.com/en/knowledge-base-2/linux-touch-screen-settings/)
 |Arcaze USB Device | Flywithlua could not read from Device | run the following commands: <ul><li>```lsusb```<li>```sudo nano /etc/udev/rules.d/99-arcaze.rules```<li>add ```KERNEL=="hidraw*", ATTRS{idVendor}=="1690", ATTRS{idProduct}=="fe13", MODE="0666", TAG+="uaccess"```<li>```sudo udevadm control --reload-rules```<li>```sudo udevadm trigger```</ul>||
 |FlyWithLua Plugin|Plugin is not loaded by X-Plane 12| run the following commands <ul><li>```sudo apt install -y libglut3.12 libopenal1```<li>```sudo ln -s /usr/lib/x86_64-linux-gnu/libglut.so.3.12.0 /usr/lib/x86_64-linux-gnu/libglut.so.3```|
 |RealOps Plugin | &#10060; Not available for Linux | n.a.|
-|Simhaptic Plugin | &#10060; Not available for Linux | n.a.|
+|Simhaptic Plugin | &#x2705; Pipewire | In Ubuntu you can natively split audio to both speakers and a second sound card connected to bass shakers using pipewire -> all it needs is a config file configs/bassshaker-combine.conf placed in ~/.config/pipewire/pipewire.conf.d/ which configures the audio fork and the target low-pass-filter frequency. Only trick here is to identify the correct audio devices. HowTo? Play any sound -> switch audio device in ubunto until bass shakers are audible -> bash wpctl status -> note id of the playing device -> wpctl inspect ID -> get node.name -> put it into the .conf file. Same goes for the default audio device -> systemctl --user restart pipewire pipewire-pulse wireplumber -> under ubuntu settings - sound - select the new "Bass Shaker and Audio" Device. NOTE: This is just for pure bass redirection -> telemetry-based sound effects can be achieved by a python script sending sine waves on certain dataref values (e.g. gear touches ground)-> to be done|
 |Traffic Global Plugin | &#10060; Not available for Linux | World Traffic Plugin (€), but probably LiveTraffic is something I will prefer over AI Traffic|
 |xjet Plugin (Airfoillabs) | &#10060; Not available for Linux | Workaround is described [here](https://forums.x-plane.org/forums/topic/341138-does-not-work-on-linux-and-i-do-not-want-to-have-a-plugin-installed/) but not sure whether I want that because I was not 100% happy with the AFL C172NG at all|
 |Simbrief Downloader | &#10060; Not available for Linux | use [SimbriefPyDownloader](https://github.com/clumsynick/SimBriefPyDownloader) instead. Included Binary won't run, use the included python script instead. AIRAC Zip files have to be downloaded manually from [Navigraph](https://navigraph.com/downloads) -> maybe an automated selenium script could do that job
-
+|HeadTracking|&#10060; facetracknoir not supported on linux|[opentrack](https://github.com/opentrack/opentrack/wiki/Building-on-Linux) + [headtrack plugin](https://github.com/amyinorbit/headtrack) + [ONNX runtime](https://github.com/microsoft/onnxruntime/releases/tag/v1.32.0) to install the NEURALNET Tracker as an input source. downloaded ONNX tarball has to be installed  with these commands: <ul><li>``` tar -xzf onnxruntime-linux-x64-1.32.0.tgz``` <li> ``` cd onnxruntime-linux-x64-1.32.0/ && sudo cp -r include/* /usr/local/include/ &&  sudo cp -r lib/* /usr/local/lib/ &&  sudo ldconfig``` </ul> Then launch opentrack, select neuralnettracker as an input and "UDP over network" as output with 127.0.0.1:4242 || 
 
 
 
@@ -279,3 +279,14 @@ Below I log learning nuggets that came up once I tried to achieve a 1:1 feature 
 - For IFR flights, the default XP12 scenery is more than enough. For VFR flight choose XP Map Enhancement for an easy-to-setup ortho solution
 
 - Do not improve your setup too much based on theoretical ideas or other ones opinions. Instead: FLY in your setup -> note down issues and fight them specificallysudo udevadm trigger
+
+# TODO
+
+- WebFMC Click sound
+- SSG -> FPS migration (Streamdeck Profile, Airmanager, what else?) -> simply search replace of SSG/ string to FPS/ string?
+- Flywithlua does not store quarantine setting
+- Park brake general
+- EFB App should auto toggle Streamdeck profile on acf change
+- Default Profile
+- add default checklists
+- 737 -> 733 conversion

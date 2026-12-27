@@ -66,15 +66,17 @@ that crosses 50 feet above the runway threshold; the lower aircraft markers
 rotate relative to the runway heading to show heading corrections. Wind
 direction is shown beside the chart as an arrow relative to a runway marker,
 with its direction, speed, and runway-relative angle; it follows the selected
-aircraft position.
+aircraft position. If terrain elevation extraction fails but airport runway
+metadata is available, landing analysis uses a flat runway reference and
+disables the real-profile option for those records.
 Generated profile images remain available below the chart. The mapper and
 webapp publication results are recorded in `LinuxXPDebrief.log`.
 
-The update script also publishes `data/flight-folders.json` from folders
-present under `flights`. The Photos, Flight Path, and Statistics buttons appear
-only for log entries that match one of those folders. Older log entries without
-a corresponding folder remain visible in the table and on the map, without
-those buttons.
+The debrief watcher and update script publish `data/flight-folders.json` from
+folders present under `flights`. The Photos, Flight Path, and Statistics
+buttons appear only for log entries that match one of those folders. Older log
+entries without a corresponding folder remain visible in the table and on the
+map, without those buttons.
 
 Open a gallery image to view it enlarged. Use the viewer's previous/next
 buttons or the left/right arrow keys to browse that flight's screenshots; the

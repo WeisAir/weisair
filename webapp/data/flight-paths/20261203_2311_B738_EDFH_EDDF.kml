@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+ <Style id="line-style">
+      <LineStyle>
+        <color>ffff55ff</color>
+        <width>4</width>
+      </LineStyle>
+      <PolyStyle><color>8fff55ff</color></PolyStyle>
+    <IconStyle><color>ffc2ff0b</color></IconStyle>
+    <LabelStyle><color>ff00ffff</color></LabelStyle>
+    <BalloonStyle>
+    <text><![CDATA[<center><b><font size=4>EDFH-EDDF</font><br/> Frankfurt-Hahn &RightArrow; <br/> &RightArrow; Frankfurt am Main<br/></b></center><pre>
+Date        : 2026-12-03 local
+Aircaft     : B738
+Distance    : 66nm
+Duration    : 00:16:00
+Altitudes   : ^~v
+Waypoints   : 8
+Trackpoints : 80
+</pre>
+<p style="font-size:8px">KMLLogger 1.0.1 2026-01-02 (Mike Nixon)</p>]]></text>
+     </BalloonStyle>
+ </Style>
+<styleUrl>#line-style</styleUrl>
+ <Style id="fix-style">
+    <IconStyle><color>ffc2ff0b</color></IconStyle>
+    <LabelStyle><color>ff00ffff</color></LabelStyle>
+    <BalloonStyle><text>
+    <![CDATA[<center><b><font size=5>$[name]</font> <font size=4>($[description])</font><br/>Frankfurt-Hahn &RightArrow; <br/>&RightArrow; Frankfurt am Main<br/>(B738)</b></center><br/>
+<pre>
+gs  : $[gs]kts
+alt : $[alt]ft
+agl : $[agl]ft
+hdg : $[dn]°    
+vs  : $[vs]ft/min
+wind: $[wd]°/$[ws]kts
+QNH : $[qnh]
+time: $[time]Z
+</pre>]]></text></BalloonStyle>
+</Style>
+<Placemark>
+        <name>EDFH: Frankfurt-Hahn [B738]</name>
+        <description>APT</description>
+		<styleUrl>#fix-style</styleUrl>
+        <Style><IconStyle><scale>1.0</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+        <ExtendedData>
+          <Data name="gs"><value>0</value></Data>
+          <Data name="alt"><value>1700</value></Data>
+          <Data name="agl"><value>0</value></Data>
+          <Data name="dn"><value>30</value></Data>
+          <Data name="vs"><value>0</value></Data>
+          <Data name="wd"><value>0</value></Data>
+          <Data name="ws"><value>0</value></Data>
+          <Data name="qnh"><value>29.92hg/1013.2hPa</value></Data>
+          <Data name="time"><value>07:01:46</value></Data>
+        </ExtendedData>
+ 		<Point>
+           <altitudeMode>absolute</altitudeMode>
+   		 <coordinates>7.24718451,49.93172096,503</coordinates>
+		</Point>
+ </Placemark>
+<Placemark>
+        <name>EDFE</name>
+        <description>APT</description>
+		<styleUrl>#fix-style</styleUrl>
+        <Style><IconStyle><scale>1.0</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+        <ExtendedData>
+          <Data name="gs"><value>173</value></Data>
+          <Data name="alt"><value>2000</value></Data>
+          <Data name="agl"><value>1578</value></Data>
+          <Data name="dn"><value>64</value></Data>
+          <Data name="vs"><value>700</value></Data>
+          <Data name="wd"><value>55</value></Data>
+          <Data name="ws"><value>1</value></Data>
+          <Data name="qnh"><value>29.92hg/1013.2hPa</value></Data>
+          <Data name="time"><value>07:14:26</value></Data>
+        </ExtendedData>
+ 		<Point>
+           <altitudeMode>absolute</altitudeMode>
+   		 <coordinates>8.64146233,49.96081924,618</coordinates>
+		</Point>
+ </Placemark>
+<Placemark>
+        <name>DF635</name>
+        <description>FIX</description>
+		<styleUrl>#fix-style</styleUrl>
+        <Style><IconStyle><scale>1.0</scale><Icon><href>https://maps.google.com/mapfiles/kml/shapes/triangle.png</href></Icon></IconStyle></Style>
+        <ExtendedData>
+          <Data name="gs"><value>134</value></Data>
+          <Data name="alt"><value>2300</value></Data>
+          <Data name="agl"><value>1798</value></Data>
+          <Data name="dn"><value>354</value></Data>
+          <Data name="vs"><value>-150</value></Data>
+          <Data name="wd"><value>273</value></Data>
+          <Data name="ws"><value>0</value></Data>
+          <Data name="qnh"><value>29.92hg/1013.2hPa</value></Data>
+          <Data name="time"><value>07:15:27</value></Data>
+        </ExtendedData>
+ 		<Point>
+           <altitudeMode>absolute</altitudeMode>
+   		 <coordinates>8.71693897,49.98242950,697</coordinates>
+		</Point>
+ </Placemark>
+<Placemark>
+        <name>DF965</name>
+        <description>FIX</description>
+		<styleUrl>#fix-style</styleUrl>
+        <Style><IconStyle><scale>1.0</scale><Icon><href>https://maps.google.com/mapfiles/kml/shapes/triangle.png</href></Icon></IconStyle></Style>
+        <ExtendedData>
+          <Data name="gs"><value>148</value></Data>
+          <Data name="alt"><value>2200</value></Data>
+          <Data name="agl"><value>1780</value></Data>
+          <Data name="dn"><value>1</value></Data>
+          <Data name="vs"><value>-350</value></Data>
+          <Data name="wd"><value>140</value></Data>
+          <Data name="ws"><value>1</value></Data>
+          <Data name="qnh"><value>29.92hg/1013.2hPa</value></Data>
+          <Data name="time"><value>07:16:17</value></Data>
+        </ExtendedData>
+ 		<Point>
+           <altitudeMode>absolute</altitudeMode>
+   		 <coordinates>8.71672821,50.03521729,680</coordinates>
+		</Point>
+ </Placemark>
+<Placemark>
+        <name>DF675</name>
+        <description>FIX</description>
+		<styleUrl>#fix-style</styleUrl>
+        <Style><IconStyle><scale>1.0</scale><Icon><href>https://maps.google.com/mapfiles/kml/shapes/triangle.png</href></Icon></IconStyle></Style>
+        <ExtendedData>
+          <Data name="gs"><value>155</value></Data>
+          <Data name="alt"><value>1500</value></Data>
+          <Data name="agl"><value>1065</value></Data>
+          <Data name="dn"><value>269</value></Data>
+          <Data name="vs"><value>-1650</value></Data>
+          <Data name="wd"><value>94</value></Data>
+          <Data name="ws"><value>0</value></Data>
+          <Data name="qnh"><value>29.92hg/1013.2hPa</value></Data>
+          <Data name="time"><value>07:16:57</value></Data>
+        </ExtendedData>
+ 		<Point>
+           <altitudeMode>absolute</altitudeMode>
+   		 <coordinates>8.65228081,50.05572128,450</coordinates>
+		</Point>
+ </Placemark>
+<Placemark>
+        <name>DF140</name>
+        <description>FIX</description>
+		<styleUrl>#fix-style</styleUrl>
+        <Style><IconStyle><scale>1.0</scale><Icon><href>https://maps.google.com/mapfiles/kml/shapes/triangle.png</href></Icon></IconStyle></Style>
+        <ExtendedData>
+          <Data name="gs"><value>155</value></Data>
+          <Data name="alt"><value>900</value></Data>
+          <Data name="agl"><value>545</value></Data>
+          <Data name="dn"><value>239</value></Data>
+          <Data name="vs"><value>-1950</value></Data>
+          <Data name="wd"><value>127</value></Data>
+          <Data name="ws"><value>1</value></Data>
+          <Data name="qnh"><value>29.92hg/1013.2hPa</value></Data>
+          <Data name="time"><value>07:17:17</value></Data>
+        </ExtendedData>
+ 		<Point>
+           <altitudeMode>absolute</altitudeMode>
+   		 <coordinates>8.63743305,50.05202484,290</coordinates>
+		</Point>
+ </Placemark>
+<Placemark>
+        <name>DF144</name>
+        <description>FIX</description>
+		<styleUrl>#fix-style</styleUrl>
+        <Style><IconStyle><scale>1.0</scale><Icon><href>https://maps.google.com/mapfiles/kml/shapes/triangle.png</href></Icon></IconStyle></Style>
+        <ExtendedData>
+          <Data name="gs"><value>124</value></Data>
+          <Data name="alt"><value>400</value></Data>
+          <Data name="agl"><value>17</value></Data>
+          <Data name="dn"><value>250</value></Data>
+          <Data name="vs"><value>-550</value></Data>
+          <Data name="wd"><value>239</value></Data>
+          <Data name="ws"><value>1</value></Data>
+          <Data name="qnh"><value>29.92hg/1013.2hPa</value></Data>
+          <Data name="time"><value>07:17:57</value></Data>
+        </ExtendedData>
+ 		<Point>
+           <altitudeMode>absolute</altitudeMode>
+   		 <coordinates>8.59898567,50.04782104,116</coordinates>
+		</Point>
+ </Placemark>
+<Placemark>
+        <name>EDDF: Frankfurt am Main [B738]</name>
+        <description>APT</description>
+		<styleUrl>#fix-style</styleUrl>
+        <Style><IconStyle><scale>1.0</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+        <ExtendedData>
+          <Data name="gs"><value>0</value></Data>
+          <Data name="alt"><value>300</value></Data>
+          <Data name="agl"><value>0</value></Data>
+          <Data name="dn"><value>245</value></Data>
+          <Data name="vs"><value>0</value></Data>
+          <Data name="wd"><value>358</value></Data>
+          <Data name="ws"><value>0</value></Data>
+          <Data name="qnh"><value>29.92hg/1013.2hPa</value></Data>
+          <Data name="time"><value>07:18:59</value></Data>
+        </ExtendedData>
+ 		<Point>
+           <altitudeMode>absolute</altitudeMode>
+   		 <coordinates>8.57206091,50.04151974,110</coordinates>
+		</Point>
+ </Placemark>
+      <Placemark>
+      <name>EDFH-EDDF</name>
+      <styleUrl>#line-style</styleUrl>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellate>0</tessellate>
+        <altitudeMode>absolute</altitudeMode>
+        <coordinates>
+          7.24718451,49.93172096,503
+          7.24752045,49.93206519,502
+          7.24768647,49.93223633,502
+          7.24788981,49.93244696,502
+          7.24812473,49.93269130,501
+          7.24839474,49.93297332,501
+          7.24869476,49.93328490,500
+          7.24902860,49.93362881,500
+          7.24939755,49.93400767,500
+          7.24979891,49.93441991,499
+          7.25023574,49.93486987,499
+          7.25069569,49.93534606,499
+          7.25118869,49.93585897,499
+          7.25170394,49.93639742,499
+          7.25225058,49.93697018,499
+          7.25281633,49.93756387,499
+          7.25491175,49.93976449,514
+          7.26290181,49.94579003,748
+          7.27428453,49.94900629,1038
+          7.37537786,49.94793727,1553
+          7.50729764,49.94012962,1374
+          7.62556898,49.92270295,1279
+          7.74092282,49.89919557,1241
+          7.88027264,49.87426823,1496
+          8.04702390,49.86911562,1849
+          8.21366039,49.88404860,1735
+          8.38114412,49.89787212,1179
+          8.50660455,49.91980974,759
+          8.59806717,49.95323731,753
+          8.62731318,49.96289008,659
+          8.64114171,49.96697276,658
+          8.65374703,49.97044212,668
+          8.66597291,49.97357421,612
+          8.67787172,49.97679176,618
+          8.68812706,49.98116589,645
+          8.69557140,49.98700159,675
+          8.70008815,49.99338916,713
+          8.70165093,49.99963055,706
+          8.70132632,50.00598548,688
+          8.70044733,50.01222221,697
+          8.69920310,50.01847298,690
+          8.69760152,50.02470781,689
+          8.69546165,50.03088106,692
+          8.69236152,50.03690358,695
+          8.68530060,50.04186728,680
+          8.67552246,50.04463553,628
+          8.66539366,50.04706637,588
+          8.65538374,50.04938910,536
+          8.64479019,50.05103383,450
+          8.63387492,50.05247723,387
+          8.62302263,50.05249336,290
+          8.61256790,50.05058830,245
+          8.60277143,50.04873490,192
+          8.59355671,50.04672458,148
+          8.58498136,50.04464914,116
+          8.58155911,50.04381822,113
+          8.58071196,50.04361268,113
+          8.57988406,50.04341134,112
+          8.57906424,50.04321184,112
+          8.57826781,50.04301853,111
+          8.57750140,50.04283298,111
+          8.57691426,50.04269109,110
+          8.57677857,50.04265833,110
+          8.57609886,50.04249420,110
+          8.57548144,50.04234507,110
+          8.57491293,50.04220781,110
+          8.57439341,50.04208224,110
+          8.57393402,50.04197104,110
+          8.57352059,50.04187099,109
+          8.57316104,50.04178407,109
+          8.57285066,50.04170941,110
+          8.57259682,50.04164833,110
+          8.57245296,50.04161384,110
+          8.57206091,50.04151974,110
+       </coordinates>
+      </LineString>
+    </Placemark>
+</Document>
+</kml>
