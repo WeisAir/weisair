@@ -9,7 +9,7 @@
 #   The script will also remove the sd32.pkl file from the profile directory to ensure that the new profile is loaded correctly. 
 #   In order to keep only the aircraft specific profiles in my repo, the aircraft directory is symlinked to the xplane-streamdeck-master directory. This is not a requirement, but it is a good practice to keep the repo clean.
 
-#To be tested: You can also run this script from the batch_scripts directory and pass the profile directory as an argument, e.g. ./update_profile.sh ../devices/streamdeck/xplane-streamdeck-profiles/WeisAir_B58
+#To be tested: You can also run this script from the batch_scripts directory and pass the profile directory as an argument, e.g. ./update_profile.sh ../devices/streamdeck/profiles/xplane-streamdeck-profiles/WeisAir_B58
 
 
 ####################################

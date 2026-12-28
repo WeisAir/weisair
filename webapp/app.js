@@ -1363,7 +1363,7 @@ async function loadFlightLog() {
       logStatus.textContent = "Flight folder index unavailable";
       logStatusContainer.classList.add("is-error");
       errorState.textContent =
-        `${flightFoldersManifestError} Flight-specific actions are hidden; run ../update_webapp.py to publish the folder index.`;
+        `${flightFoldersManifestError} Flight-specific actions are hidden; run ../batch_scripts/LinuxXPDebrief/update_webapp.py to publish the folder index.`;
       errorState.hidden = false;
     }
     updateStatistics();

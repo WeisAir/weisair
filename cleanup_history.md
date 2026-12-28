@@ -96,7 +96,7 @@
   119  git mv AIRAC_downloader/ LinuxXPLauncher/scripts/
   120  git mv RunwayProfileExporter/ LinuxXPDebrief/scripts/
   121  git mv udpLogger/ LinuxXPLauncher/scripts/
-  122  history
+  122  git mv /home/stephan/dev/weisair/batch_scripts/LinuxXPLauncher/check_connected_devices.sh /home/stephan/dev/weisair/batch_scripts/LinuxXPLauncher/scripts/
   123  mv streamdeck_updater/ ../devices/streamdeck/
   124  mv ../devices/streamdeck/xplane-streamdeck-profiles/ ../devices/streamdeck/profiles/
   125  mv ../devices/streamdeck/pilotsdeck_profiles/ ../devices/streamdeck/profiles/

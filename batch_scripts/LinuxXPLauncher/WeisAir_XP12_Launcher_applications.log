@@ -67495,3 +67495,1764 @@ Device budget changed to 10.48 gb. Memory thresholds are now: heavy: 9.98 gb, sl
 [2026-12-25 23:48:57] X-Plane is no longer running; stopping the UDP logger
 [2026-12-25 23:48:57] Stopped xplane_udp_csv.py process 58431 with SIGTERM
 [2026-12-25 23:48:57] X-Plane shutdown detected; debrief watcher exiting
+DEBUG [/home/stephan/dev/opentrack/opentrack/main-window.cpp:285]: dbus: attaching main service
+DEBUG [/home/stephan/dev/opentrack/tracker-neuralnet/ftnoir_tracker_neuralnet.cpp:595]: Loading pose net  "/home/stephan/dev/opentrack/build/install/libexec/opentrack/models/head-pose-0.5-small.onnx"
+DEBUG [/home/stephan/dev/opentrack/tracker-neuralnet/model_adapters.cpp:222]: Pose model inputs ( 1 )
+DEBUG [/home/stephan/dev/opentrack/tracker-neuralnet/model_adapters.cpp:223]: Pose model outputs ( 5 ):
+DEBUG [/home/stephan/dev/opentrack/tracker-neuralnet/model_adapters.cpp:233]: 	 pos_size  ( std::vector(1, 3) ) dtype:  1   ok
+DEBUG [/home/stephan/dev/opentrack/tracker-neuralnet/model_adapters.cpp:233]: 	 quat  ( std::vector(1, 4) ) dtype:  1   ok
+DEBUG [/home/stephan/dev/opentrack/tracker-neuralnet/model_adapters.cpp:233]: 	 box  ( std::vector(1, 4) ) dtype:  1   ok
+DEBUG [/home/stephan/dev/opentrack/tracker-neuralnet/model_adapters.cpp:233]: 	 pos_size_scales  ( std::vector(1, 3) ) dtype:  1   ok
+DEBUG [/home/stephan/dev/opentrack/tracker-neuralnet/model_adapters.cpp:233]: 	 rotaxis_scales_tril  ( std::vector(1, 3, 3) ) dtype:  1   ok
+DEBUG [/home/stephan/dev/opentrack/logic/work.cpp:84]: dbus: attaching work service
+DEBUG [/home/stephan/dev/opentrack/logic/pipeline.cpp:225]: nan check failed for: m_newpose, raw, value function: void pipeline_impl::pipeline::logic() line: 465
+
+(X-Plane-x86_64:41681): Gtk-WARNING **: 22:23:43.016: gtk_disable_setlocale() must be called before gtk_init()
+[2026-12-28 22:23:43] Updating landing analysis in the webapp
+[2026-12-28 22:23:43] Successfully updated landing analysis in the webapp
+[2026-12-28 22:23:43] Watcher started; monitoring /home/stephan/X-Plane 12/FlightLog1.0.csv and /home/stephan/X-Plane 12/X-Plane-x86_64 every 5 seconds
+[2026-12-28 22:23:43] Initial flight log record count: 16
+[1228/222343.099154:WARNING:policy_logger.cc(148)] :components/enterprise/browser/controller/chrome_browser_cloud_management_controller.cc(88) Could not create policy manager as CBCM is not enabled.
+int XPluginStart(char*, char*, char*) Little Xpconnect
+MicroProfile: Web server started on 127.0.0.1:1338
+MicroProfile: Web server started on 192.168.2.112:1338
+Picking device: NVIDIA GeForce GTX 1080 Ti
+Device budget changed to 10.63 gb. Memory thresholds are now: heavy: 10.13 gb, slight: 9.88 gb, none: 9.38 gb, negative: 8.88 gb. Current: 21.06 mb
+28-12-2026 22:23:43.484 <Main Thread    > INFO Main: Starting: X-plane plugin | version 4.5.3
+28-12-2026 22:23:43.484 <Main Thread    > INFO Main: Init Air Bus...
+28-12-2026 22:23:43.484 <Main Thread    > INFO SimDataServer: listening on 7100
+28-12-2026 22:23:43.484 <Main Thread    > INFO SimDataServer: listening on 7102
+28-12-2026 22:23:43.485 <Main Thread    > INFO Main: Initializing GUI...
+28-12-2026 22:23:43.485 <Main Thread    > INFO Main: Done initializing!
+28-12-2026 22:23:43.485 <Main Thread    > INFO Main: Serving forever...
+[2026-12-28 22:23:43.810 INFO ]: static void atools::settings::Settings::logMessages() Using settings file "/home/stephan/.config/ABarthel/little_xpconnect.ini"
+[2026-12-28 22:23:43.810 INFO ]: ================================================================================
+[2026-12-28 22:23:43.810 INFO ]: Starting "Little Xpconnect" version "1.2.2"
+[2026-12-28 22:23:43.810 INFO ]: Organization "ABarthel" domain "littlenavmap.org"
+[2026-12-28 22:23:43.810 INFO ]: Application file path "/home/stephan/X-Plane 12/X-Plane-x86_64"
+[2026-12-28 22:23:43.810 INFO ]: Application dir path "/home/stephan/X-Plane 12"
+[2026-12-28 22:23:43.810 INFO ]: Application arguments ()
+[2026-12-28 22:23:43.810 INFO ]: Current working directory "/home/stephan/X-Plane 12"
+[2026-12-28 22:23:43.810 INFO ]: Library paths ("/home/stephan/X-Plane 12")
+[2026-12-28 22:23:43.810 INFO ]: Log file 1 "/tmp/abarthel-little_xpconnect.log"
+[2026-12-28 22:23:43.810 INFO ]: Default text codec "UTF-8"
+[2026-12-28 22:23:43.810 INFO ]: Locale BCP47 name "en"
+[2026-12-28 22:23:43.810 INFO ]: Locale name "en_US"
+[2026-12-28 22:23:43.810 INFO ]: Locale decimal point '.'
+[2026-12-28 22:23:43.810 INFO ]: Locale group separator ','
+[2026-12-28 22:23:43.810 INFO ]: UI languages ("en-US")
+[2026-12-28 22:23:43.810 INFO ]: ABI "x86_64-little_endian-lp64"
+[2026-12-28 22:23:43.810 INFO ]: build CPU arch "x86_64" current "x86_64"
+[2026-12-28 22:23:43.810 INFO ]: kernel "linux" version "7.0.0-44-generic"
+[2026-12-28 22:23:43.810 INFO ]: product name "Ubuntu 24.04.5 LTS" type "ubuntu" version "24.04"
+[2026-12-28 22:23:43.810 INFO ]: Qt version 5.15.2
+[2026-12-28 22:23:43.810 INFO ]: DesktopLocation ("/home/stephan/Desktop")
+[2026-12-28 22:23:43.810 INFO ]: DocumentsLocation ("/home/stephan/Documents")
+[2026-12-28 22:23:43.810 INFO ]: FontsLocation ("/home/stephan/.local/share/fonts", "/home/stephan/.fonts", "/usr/share/ubuntu/fonts", "/usr/share/gnome/fonts", "/home/stephan/.local/share/flatpak/exports/share/fonts", "/var/lib/flatpak/exports/share/fonts", "/usr/local/share/fonts", "/usr/share/fonts", "/var/lib/snapd/desktop/fonts")
+[2026-12-28 22:23:43.810 INFO ]: ApplicationsLocation ("/home/stephan/.local/share/applications", "/usr/share/ubuntu/applications", "/usr/share/gnome/applications", "/home/stephan/.local/share/flatpak/exports/share/applications", "/var/lib/flatpak/exports/share/applications", "/usr/local/share/applications", "/usr/share/applications", "/var/lib/snapd/desktop/applications")
+[2026-12-28 22:23:43.810 INFO ]: MusicLocation ("/home/stephan/Music")
+[2026-12-28 22:23:43.810 INFO ]: MoviesLocation ("/home/stephan/Videos")
+[2026-12-28 22:23:43.810 INFO ]: PicturesLocation ("/home/stephan/Pictures")
+[2026-12-28 22:23:43.810 INFO ]: TempLocation ("/tmp")
+[2026-12-28 22:23:43.810 INFO ]: HomeLocation ("/home/stephan")
+[2026-12-28 22:23:43.810 INFO ]: DataLocation ("/home/stephan/.local/share/ABarthel/Little Xpconnect", "/usr/share/ubuntu/ABarthel/Little Xpconnect", "/usr/share/gnome/ABarthel/Little Xpconnect", "/home/stephan/.local/share/flatpak/exports/share/ABarthel/Little Xpconnect", "/var/lib/flatpak/exports/share/ABarthel/Little Xpconnect", "/usr/local/share/ABarthel/Little Xpconnect", "/usr/share/ABarthel/Little Xpconnect", "/var/lib/snapd/desktop/ABarthel/Little Xpconnect")
+[2026-12-28 22:23:43.810 INFO ]: CacheLocation ("/home/stephan/.cache/ABarthel/Little Xpconnect")
+[2026-12-28 22:23:43.810 INFO ]: GenericDataLocation ("/home/stephan/.local/share", "/usr/share/ubuntu", "/usr/share/gnome", "/home/stephan/.local/share/flatpak/exports/share", "/var/lib/flatpak/exports/share", "/usr/local/share", "/usr/share", "/var/lib/snapd/desktop")
+[2026-12-28 22:23:43.810 INFO ]: RuntimeLocation ("/run/user/1000")
+[2026-12-28 22:23:43.811 INFO ]: ConfigLocation ("/home/stephan/.config", "/etc/xdg/xdg-ubuntu", "/etc/xdg")
+[2026-12-28 22:23:43.811 INFO ]: DownloadLocation ("/home/stephan/Downloads")
+[2026-12-28 22:23:43.811 INFO ]: GenericCacheLocation ("/home/stephan/.cache")
+[2026-12-28 22:23:43.811 INFO ]: GenericConfigLocation ("/home/stephan/.config", "/etc/xdg/xdg-ubuntu", "/etc/xdg")
+[2026-12-28 22:23:43.811 INFO ]: AppDataLocation ("/home/stephan/.local/share/ABarthel/Little Xpconnect", "/usr/share/ubuntu/ABarthel/Little Xpconnect", "/usr/share/gnome/ABarthel/Little Xpconnect", "/home/stephan/.local/share/flatpak/exports/share/ABarthel/Little Xpconnect", "/var/lib/flatpak/exports/share/ABarthel/Little Xpconnect", "/usr/local/share/ABarthel/Little Xpconnect", "/usr/share/ABarthel/Little Xpconnect", "/var/lib/snapd/desktop/ABarthel/Little Xpconnect")
+[2026-12-28 22:23:43.811 INFO ]: AppConfigLocation ("/home/stephan/.config/ABarthel/Little Xpconnect", "/etc/xdg/xdg-ubuntu/ABarthel/Little Xpconnect", "/etc/xdg/ABarthel/Little Xpconnect")
+[ALSOFT] (WW) Querying error state on null context (implicitly 0xa004)
+[ALSOFT] (EE) Failed to set real-time priority for thread: Operation not permitted (1)
+[ALSOFT] (EE) Failed to set real-time priority for thread: Operation not permitted (1)
+chunk 'dataªd' 484522
+28-12-2026 22:23:47.924 <Main Thread    > INFO Main: Enabling plugin
+28-12-2026 22:23:47.924 <SimVideoStreamS> INFO SimVideoStreamServer: listening on 6100
+ERROR: 40964 (../FlyWithLua.cpp:864
+[2026-12-28 22:23:48.061 DEBUG]: int XPluginEnable() Little Xpconnect
+[2026-12-28 22:23:48.061 DEBUG]: SharedMemoryWriter::SharedMemoryWriter(bool)
+[2026-12-28 22:23:48.061 DEBUG]: xpc::XpConnect::XpConnect(bool)
+[2026-12-28 22:23:48.061 WARN ]: bool DataRef::find(bool) Cannot find dataref "sim/multiplayer/position/plane20_lat"
+[2026-12-28 22:23:48.061 WARN ]: bool DataRef::find(bool) Cannot find dataref "sim/multiplayer/position/plane20_lon"
+[2026-12-28 22:23:48.061 WARN ]: bool DataRef::find(bool) Cannot find dataref "sim/multiplayer/position/plane20_psi"
+[2026-12-28 22:23:48.061 WARN ]: bool DataRef::find(bool) Cannot find dataref "sim/multiplayer/position/plane20_el"
+[2026-12-28 22:23:48.061 DEBUG]: LittleXpconnect virtual void SharedMemoryWriter::run()
+[2026-12-28 22:23:48.061 INFO ]: LittleXpconnect virtual void SharedMemoryWriter::run() Created "LittleXpconnect" native "/tmp/qipc_sharedmemory_LittleXpconnect95a51c8248d6bdb605dc1935e50241bbbbc64b65"
+[2026-12-28 22:23:48] Detected X-Plane running; will stop the UDP logger after X-Plane exits
+Unable to read VR Path Registry from /home/stephan/.config/openvr/openvrpaths.vrpath
+sh: 1: xscreensaver-command: not found
+[ALSOFT] (WW) Querying error state on null context (implicitly 0xa004)
+[ALSOFT] (EE) Failed to set real-time priority for thread: Operation not permitted (1)
+[ALSOFT] (WW) Querying error state on null context (implicitly 0xa004)
+Made offscreen for pre-sim render: 2560 x 1305
+Transition level (9800) is below transition altitude (11800) in ZWFY. Discarding TRL.
+Transition level (9800) is below transition altitude (11800) in ZLYA. Discarding TRL.
+Transition level (5000) is below transition altitude (6000) in HUKS. Discarding TRL.
+Transition level (20000) is below transition altitude (21000) in XAY004L. Discarding TRL.
+Transition level (20000) is below transition altitude (21000) in AYBM. Discarding TRL.
+Transition level (20000) is below transition altitude (21000) in XAY000E. Discarding TRL.
+Transition level (20000) is below transition altitude (21000) in BAA. Discarding TRL.
+LSTSH Zermatt-Tasch airfield IS A HELIPORT WITH NO HELIPADS!
+DPMS active.
+DPMS timeouts: 0 standby, 0 suspend, 0 off.
+Trying 'libdbus-1.so.3'
+Gnome Screensaver inhibited.
+Rebuilding frame graph
+Made offscreen for pre-sim render: 2560 x 1440
+Device budget changed to 10.50 gb. Memory thresholds are now: heavy: 10.00 gb, slight: 9.75 gb, none: 9.25 gb, negative: 8.75 gb. Current: 314.53 mb
+PERLIN AVERAGE: 127
+Running scripts/B58_01_logic/B58_01_logic.lua
+Aircraft scripts will be fully reloaded when flight details change. 
+Running scripts/B58_02_dme/B58_02_dme.lua
+Running scripts/B58_50_sound/B58_50_sound.lua
+Running scripts/B58_90_lighting/B58_90_lighting.lua
+Clearing all patches.
+[2026-12-28 22:27:58.592 DEBUG]: static void xpc::AircraftFileLoader::readValuesFromAircraftFile(AircraftEntryType&, const QString&, const QStringList&, bool) Reading from "/home/stephan/X-Plane 12/Aircraft/Laminar Research/Beechcraft Baron 58/Baron_58.acf" keys ("acf/_name", "acf/_ICAO", "acf/_tailnum", "acf/_is_helicopter", "_engn/0/_type")
+[2026-12-28 22:27:58.610 DEBUG]: static void xpc::AircraftFileLoader::readValuesFromAircraftFile(AircraftEntryType&, const QString&, const QStringList&, bool) Reading from "/home/stephan/X-Plane 12/Aircraft/Laminar Research/Beechcraft Baron 58/Baron_58.acf" done read 28789 lines Key/values found QHash(("acf/_is_helicopter", "0")("acf/_name", "Beechcraft Baron 58")("acf/_tailnum", "N45XS")("acf/_ICAO", "BE58")("_engn/0/_type", "RCP_INJ"))
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   425  100   425    0     0   2705      0 --:--:-- --:--:-- --:--:--  2724  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   425  100   425    0     0   5318      0 --:--:-- --:--:-- --:--:--  5379Listening on 127.0.0.1:49005
+Writing CSV to: /home/stephan/dev/weisair/batch_scripts/LinuxXPLauncher/scripts/udpLogger/xplane_log.csv
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001fa6714343d44d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000306d7f43750387
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000f35804349bd02
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004bb480436b6a40
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000020488143a03081
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a6c881433452a1
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000654782431402c1
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002ec6824347b4e0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000dd458343ea4f00
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000dcc48343ca2f10
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e3448443b53020
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f9c38443741330
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000184485435f1740
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001ac385438bf74f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007c428643d9e35f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000035c1864308bb6f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ef40874346b27f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a1bf874345c487
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000123f884346bb8f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fbbd8843daa997
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000953d894377a39f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006cbc8943ef90a7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f33c8a435e99af
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000085bb8a437982b7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000463c8b43898ebf
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d7ba8b439d77c7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002c3b8c43e87ccf
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c3b98c435766d7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000593a8d43be6fdf
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000064bb8d439d88e7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000923b8e438d8bef
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e5b98e43af70f7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d73a8f43ad98ff
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ddba8f43d9d003
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000a3b904342d207
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c5bb90431cd80b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000143c91438fda0f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c6bc914321e013
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000083d92432de217
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000071bd924375e51b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002f3e934368eb1f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000037bf9343aaf323
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ba409443c3ff27
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000ac1944342022c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000001409543faf92f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000dcbd9543d4e833
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000483f964333f437
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e5bf96431bf93b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000061419743f40440
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a1c197434e0d44
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b94298430b1648
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fdc298432a184c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000026429943741150
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b4c29943194954
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f9429a43464b58
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000eac19a43cb425c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004f439b43f04d60
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000cec29b43e94964
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006b439c43d34e68
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000bac49c4347596c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b3459d43166170
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000041c59d43845d74
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f7449e43335b78
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b4c39e431a517c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000dd429f43312580
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000dfc29f433b2582
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c843a043dd2884
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000cec2a043f62486
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f643a143962988
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000059c3a14321278a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005f43a24338278c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000001c3a243c0258e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ef43a343792990
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004dc5a343f12e92
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005945a443b03a94
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000008c4a443314296
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000143a543143e98
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000094c2a543613c9a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009542a6432f419c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a8c2a64379419e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007241a743a33ca0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000bec1a743d43da2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007a41a843803fa4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000070c1a843593fa6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fb40a943843da8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000052c1a943e23eaa
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005641aa43f13eac
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000003c1aa43a53dae
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003a40ab43803ab0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c7c0ab43b73cb2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000340ac439f3eb4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002dc1ac434843b6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004040ad43913fb8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000088bfad432247ba
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002e40ae43bb49bc
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009bbfae437147be
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f23faf43cc48c0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008cbfaf433247c2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007441b0431b71c4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000047bfb0436668c6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001641b1438f73c8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000cfc1b143ff9aca
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009142b243069ecc
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000096c3b2431aa2ce
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000723fb343799dd0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c7c3b34300ced2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000545b443f8d2d4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001cc5b44356d3d6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000bd45b543ede1d8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000075c4b543ccdcda
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d543b643e8e6dc
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006dc2b64349e1de
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004441b743a5dce0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000066c0b7432cd9e2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006940b84339d9e4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000086bfb843aed5e6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a63fb9432cd6e8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004abfb943bdd4ea
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000423fba439bd4ec
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000062beba431ed1ee
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007c3fbb4383d5f0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000030bebb4354d0f2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008b3ebc43c0d1f4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007ebfbc43fee1f6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d73dbd4362dbf8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000002bdbd430bd8fa
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000dd3dbe437adbfc
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d2bcbe4367e8fe
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005b3dbf43a17b00
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c3bebf43707e01
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005a3fc043a68802
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b6c0c043de9203
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007f41c143719404
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000056ac243532a05
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000063e8c243773006[ALSOFT] (WW) Querying error state on null context (implicitly 0xa004)
+[ALSOFT] (EE) Failed to set real-time priority for thread: Operation not permitted (1)
+[ALSOFT] (WW) Querying error state on null context (implicitly 0xa004)
+
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000cb68c343473107
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000091e7c343d42e08
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002c68c4430a3009
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000029e7c443032e0a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004a68c54344300b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000024e7c543f82d0c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006667c643b2340d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000077e7c643d3340e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009f68c74323370f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000019e8c743183610
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000669c843e73d11
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000001eac843954712
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000b69c943aa4513
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000002e9c943984514
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001469ca43ba4515
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000de9ca43ae4516
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b869cb43034717
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b4e9cb43fb4618
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b36acc43f94819
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004aeacc4328481a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006a69cd4368461b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fde9cd438e471c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008569ce439d461d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000059eace43f9b71d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009e6ecf43f9b71d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000042eecf43f9b71d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002b6fd043f9b71d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002aa2d243d7c41d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ee57d34364cb1e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b5d7d343f2ca1f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003d58d44302cc20
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000005d7d44393c921
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b657d543f5ca22
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006ad6d5435dc823
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000257d6438cc924
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002cd8d643e1cb25
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005e58d74346cc26
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000dbd7d74340cb27
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ec57d84362cb28
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001ad7d843bdc929
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e657d94355cb2a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000046d7d94316ca2b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009758da43b8cc2c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000064d8da4350cc2d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c059db4309cf2e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000040dbdb4338de2f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c25bdc433cdf30
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009adadc43ebdc31
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000605add4378dc32
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b3dbdd431ddf33
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001f5cde43f5df34
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000054dcde434be935
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009d5bdf433cee36
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000046dadf43f6f137
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007a5ae0435ff238
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b5dbe043c3fc39
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000be5be14379183b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000070dbe14314203c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009f5ae243721e3d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003fdbe243b11f3e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000be5be343d3283f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000073dbe3433e2840
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e25be4431b2941
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000093dae443622e42
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000045ae543462d43
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000020dae5437d2d44
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009159e6435e2c45
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ccdae643d42e46
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008859e7434c2c47
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a8d9e7438c2c48
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a558e843872a49
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000094d8e843662a4a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000cb57e943d2284b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ced7e943d8284c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a256ea4381264d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000076d6ea4329264e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004255eb43c2234f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000cdd5eb43d62450
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006e56ec43182651
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000dad6ec43f12652
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f157ed431f2953
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004cd8ed43d52954
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000457ee43452755
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000041d8ee43bf2956
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004c57ef43d42757
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000007d6ef434b2558
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009257f043612859
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d8d8f043ec2a5a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a658f143882a5b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000cbd7f143922b5c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006656f243c9285d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000092d7f243202b5e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009656f34329295f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005dd7f343b72a60
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001458f443242c61
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d0d8f4439d2d62
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004959f5438f2e63
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001fd8f5433b2c64
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c857f6438c2b65
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000024d9f643442e66
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fe58f743f92d67
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006adaf743d03068
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007c5af843f53069
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000085d9f843072f6a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b759f943a5306b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000018d9f943662f6c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d659fa43e3306d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000bed9fa43b3306e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c359fb43bc306f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fcd8fb432e2f70
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004459fc43bf2f71
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000024dbfc43d53972
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000215cfd43da3c73
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001ddbfd43d13a74
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f75afe43853a75
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000084dcfe43234476
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003a5dff438e4577
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007ddcff43144478
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ed2d0044cf4279
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fe6d004413437a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e6ad0044b0427b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e7ed0044b6427c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002d2e0144cc437d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008d6d01444f417e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000daad014483427f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b3ed0144f32080
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000712e02446fa280
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f96d0244802181
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a3ad0244d3a081
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005ded0244472082
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000832d034493a082
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e76d03445b2183
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000083ad034494a083
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000046ed0344182084
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001c2d0444c59f84
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f26c0444721f85
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000073ac0444749e85
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000073ec0444741e86
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000cc2c0544269f86
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e06c05444d1f87
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000076ad054479a087
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000099ed0544be2088
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006a2d064461a088
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005c6d0644452089
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000081ad064490a089
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002bed0644e31f8a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000082d07449d9f8a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000416c07440f1e8b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000073ac0744739e8b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000017ec0744bc1d8c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000722b0844729c8c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000276b0844db1b8d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004dab0844279c8d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000aeea0844e91a8e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000252a0944d8998e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000bd69094408198f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000065aa0944589a8f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b2e90944f11890
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000096290a44b99890
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000de680a44491791
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007ba80a44839691
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005ced0a44691b92
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000962c0b44aaa592
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f66b0b446b2493
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000066ab0b444ba393
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005ceb0b44372394
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ef2b0c445ea494
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000556c0c44142095
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000038ac0c445dad95
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000097eb0c441c2c96
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000502c0d448dad96
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b56b0d44582c97
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000079ab0d44deab97
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000eaea0d44c22a98
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000262b0e4439ab98
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a36b0e44332c99
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ebaa0e44c3aa99
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000063ea0e44b4299a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ed2a0f44c7aa9a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e66a0f44b92a9b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003caa0f4466a99b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000095e90f4417289c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000a2a104401a99c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e6691044b9289d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006aaa1044c1a99d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000015ea104417299e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007f291144eaa79e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d168114490269f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000034a8114455a59f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003be811446225a0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000006281244f9a4a0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fd671244e624a1
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004da7124487a3a1
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000035e712445823a2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a626134439a2a2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009a6613442022a3
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000045a7134476a3a3
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000060e71344ac23a4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000182714441da3a4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f8661444dd22a5
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005ea71444a9a3a5
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000094e714441524a6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e926154449a3a6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e66615444523a7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000062a615443ba2a7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000bce61544f022a8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007027164457a4a8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000de6616443423a9
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008da6164492a2a9
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003de616440c23aa
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c42617441ba4aa
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ec6617446a24ab
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000027a71744e0a4ab
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000035e71744fd24ac
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006827184462a5ac
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000396718440425ad
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000cca718442ba6ad
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000cee718442e26ae
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000662819445ea7ae
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fa6819448728af
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000068a9194442acaf
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a1e91944b32cb0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fb291a4468adb0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000716a1a447232b1
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008faa1a44beb5b1
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000dfea1a445e36b2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000aa2a1b44f5b5b2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008f6a1b44bf35b3
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000065ab1b446bb7b3
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d9eb1b445238b4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000122c1c44c5b8b4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000286c1c44f038b5
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000dbac1c4457bab5
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000026ed1c44ed3ab6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000572d1d445ebeb6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000296d1d44053fb7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e2ac1d4445c1b7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c9ec1d441341b8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006c2c1e445ac0b8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d56c1e442144b9
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b0ac1e44d6c3b9
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000085ed1e44a949ba
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000d2e1f4474d1ba
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000586d1f440b50bb
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000096ac1f4487cebb
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004bec1f44f04dbc
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000142c20442fd1bc
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c56c20442456bd
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000024ad2044f4ddbd
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000bbec2044225dbe
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000662d214478debe
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ff6d2144aa5fbf
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d5ad214457dfbf
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000075ee21449760c0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ea2e224481e1c0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003b6f22442162c1
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000dfae22446be1c1
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000075ef22449562c2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000383023441ce4c2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000537023445264c3
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008bb02344c2e4c3
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000adf023440765c4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006b31244482e6c4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001c722444e467c5
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003ab2244420e8c5
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d2f124445067c6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000028322544fce7c6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a1712544ee66c7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000092b12544ace8c7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005af125443c68c8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000026322644d4e9c8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a6722644d56ac9
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000066b2264454eac9
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a9f12644d968ca
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000096312744b4e8ca
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e97027445967cb
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000024b12744d0e7cb
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a6f02744d366cc
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005730284436e6cc
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000cc6f28442065cd
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b9af2844fae4cd
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000054f028442f66ce
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000030302944e9e5ce
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000837029448e66cf
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c8af294419e5cf
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000042f029440c66d0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005e302a4444e6d0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001e702a44c465d1
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006fb02a4465e6d1
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006cf02a446166d2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d4302b4430e7d2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000de702b444467d3
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000037b02b44f7e5d3
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009ff02b44c666d4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006e312c4464e8d4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000013722c44ae69d5
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000016b22c44b4e9d5
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000027f22c44d669d6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000068312d4458e8d6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e5712d445269d7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000bab12d44fde8d7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004ff12d442568d8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000bc312e4401e9d8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e9702e445b67d9
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000045b02e4413e6d9
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000098ef2e44b964da
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f72f2f4477e5da
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000073702f446f66db
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f0b02f4468e7db
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007cf12f448068dc
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000513130442ae8dc
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c07030440867dd
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003fb0304405e6dd
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000aff03044e766de
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008830314499e6de
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000032703144ec65df
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c3af31440ee5df
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e9ef31445a65e0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000833032448fe6e0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000547032443066e1
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c0b0324408e7e1
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000056f032443566e2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001d313344c2e7e2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c67133441569e3
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000dab133443ce9e3
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000065f133445368e4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d031344427e9e4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c17134440b69e5
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000032b23444ede9e5
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000060f234441d6be6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006c32354435ebe6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d3723544036ce7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009db2354498ebe7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000072f23544426be8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d431364406eae8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000807136445f69e9
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000038b23644cdeae9
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000001f236445f6aea
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009f3237449cebea
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000e7237447a6aeb
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001eb237449aeaeb
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c4f23744e66bec
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009332384484ebec
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007e723844596bed
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000edb1384438eaed
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f3f13844436aee
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e93139442feaee
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000044713944e668ef
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000060b139441ee9ef
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000aff03944bb67f0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a6303a44aae7f0
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000025703a44a766f1
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f3af3a4444e6f1
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000054f03a440667f2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ea303b4432e8f2
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000038713b44ce68f3
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a8b13b44ade9f3
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000def13b44196af4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000088323c446eebf4
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000014733c44876cf5
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a6b23c44aaebf5
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000053f23c44036bf6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000092323d4481ebf6
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ed713d44386af7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002eb23d44baeaf7
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000acf13d44b669f8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000009313e4471e8f8
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000012713e448168f9
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000deb13e441aeaf9
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000002f23e44626afa
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ba323f44d1ebfa
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000096723f448a6bfb
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000006b23f4469eafb
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001df23f44976afc
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006d31404438e9fc
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f17040444068fd
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f6b04044f3e8fd
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009af040443a68fe
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000055314144b1e9fe
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000015724144306bff
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000030b2414467ebff
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000075f14144f83400
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000070314244597600
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000006724244eeb600
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007bb1424464f600
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001cf24244053701
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004a324344337701
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ec714344e1b601
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002eb24344faf701
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000066f24344313802
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a8324444737802
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003b72444407b802
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c5b2444491f802
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005cf24444273803
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006f3245443a7803
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000010724544dcb703
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008ab2454456f803
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ecf14544b83704
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000021324644ec7704
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ee714644bab704
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000083b146444ef704
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f7f14644c33705
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007b314744477705
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000cc71474498b705
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000050b147441cf705
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fbf14744c73706
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f0314844bb7706
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009872484463b806
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009fb248446bf806
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008af24844563807
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000603249442c7807
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000007734944d3b807
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000049b3494414f907
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000cef249449a3808
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006e334a44397908
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000036734a4401b908
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d1b34a449df908
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000046f34a44123909
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000011344b44dd7909
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000be734b448ab909
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002bb34b44f6f809
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000076f34b4442390a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009e334c446a790a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000071734c443db90a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000033b44c44fff90a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008bf34c4457390b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000020334d44ec780b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a4724d4470b80b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000cb34d44d8f80b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008ff24d445b380c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000052334e441e790c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009d734e4469b90c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000056b44e4422fa0c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ccf44e44983a0d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000067344f44327a0d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000088744f4454ba0d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001eb44f44eaf90d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000014f44f44e0390e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c4345044907a0e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ac74504478ba0e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007ab4504445fa0e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000030f55044fc3a0f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000d355144d97a0f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006774514433ba0f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000aab3514476f90f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f2f35144bd3910
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000069345244347a10
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000019745244e4b910
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002eb45244faf910
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000035f452448c3a11
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000053553445c7b11
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000975534460bb11
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ccb4534423fb11
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000039f55344903b12
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000af355444067c12
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fc75544453bc12
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a5b654446ffe12
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003af65444043e13
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000da365544a47e13
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b17655447bbe13
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c1b655448bfe13
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005cf75544263f14
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000753756443f7f14
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000000785644cabf14
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d7b75644a1ff14
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000042f856440c4015
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f92e5744037215
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004d7a57443fc315
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000012ba5744a70316
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000077f957440d4316
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009e3d5844a68816
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fd7d584404c916
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b7bd5844be0817
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e3fd5844eb4817
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000403e5944b18a17
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000617e5944d3ca17
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001dbe59448e0a18
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000097fd5944844b18
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008e3d5a447b8b18
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000db7c5a44c9ca18
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004abd5a44950919
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000030fd5a44944c19
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000493d5b44c38e19
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b9805b4495d519
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000050c05b442b151a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d0005c44ab551a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000024405c4400951a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009e805c4479d51a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008fc05c446b151b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d6005d44b1551b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a9405d4484951b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000011815d44ecd51b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b2c05d448e151c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009f005e447a551c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000037405e4412951c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ee7f5e44c9d41c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a7bf5e4482141d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000005ff5e44e0531d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000163f5f44f1931d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000aa7f5f4485d41d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a1bf5f447c141e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d7ff5f44b2541e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000af3f60448a941e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000477f604422d41e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000072be60444d131f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008cfe604467531f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000403e61441b931f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e27d6144d1d41f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003ebe61442e1520
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000dffd6144cf5420
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a73e6244979520
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ee7e6244ded520
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000014bf62447f1621
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005dff62442d5721
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d13f6344a29721
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a27f634472d721
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000020bf6344f11622
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000deff6344ae5722
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d33f6444a49722
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000927f644463d722
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001cc06444ec1723
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000095ff6444655723
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000813f6544519723
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009c7f65446dd723
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003fbf6544101724
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003bff65440c5724
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000d3f6644dd9624
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000267f6644f6d624
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000086be6644571625
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000afe6644da5525
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000af3e67447f9625
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000997e674469d625
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000edbd6744be1526
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000cfe6744dd5526
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d53d6844a69526
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ce7d68449fd526
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000005bd6844d61427
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d9fc6844aa5427
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002a3d6944fb9427
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000857d694456d527
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000025be6944f61528
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a5fe6944755628
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000f3e6a44e09528
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000127e6a44e3d528
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000008cbd6a445d1529
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fdfc6a44ce5429
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000513c6b44219429
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000697c6b443ad429
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002fbd6b44ff142a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000006fd6b44d7542a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000733c6c4443942a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000967c6c4467d42a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c8bc6c4499142b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000075fd6c4446552b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002f3d6d4400952b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a37d6d4474d52b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004ebe6d441e162c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000dbfd6d44ac552c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f23d6e4464962c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009a7e6e440cd72c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d4be6e4446172d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fefe6e4470572d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000002d3f6f449f972d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a77f6f4419d82d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000055c06f44c7182e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f400704466592e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c640704438992e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000078170447ad92e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006ec170446f1a2f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003e0171443f5a2f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000011417144129a2f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001581714416da2f
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000057c17144581a30
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b3017244b45a30
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e5417244e69a30
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000c5817244c6da30
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f2c17244f31a31
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000076017344775a31
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000085417344869a31
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007781734478da31
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000082c17344831a32
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000df007444e05932
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f8407444f99932
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a4807444a5d932
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000004c17444051a33
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ec007544ed5933
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005a4175445a9a33
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000009e8175449fda33
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003fc275443f1b34
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a6027644a75b34
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000043427644449b34
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000b3827644b4db34
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001ec276441f1b35
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d3027744d45b35
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000005e4277445e9b35
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000001582774416db35
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000046c27744471b36
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000eb027844ec5b36
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000004d4378442f9e36
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000016837844f9dd36
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000013c37844f51d37
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a7027944895d37
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000f437944f19d37
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007482794456dd37
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000013c27944f51c38
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000086017a44685c38
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a1417a44839c38
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000d5807a44b7db38
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000008c07a44eb1a39
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000007bff7a445d5a39
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000893f7b446b9a39
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000de7e7b4482db39
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000033bf7b44d81b3a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000067017c44065d3a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000003a407c441da03a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000062807c4445e03a
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000e3c07c44c6203b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000010017d44b7613b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000071417d4417a23b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ec807d4492e13b
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000022c17d44c9213c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000ce007e4475613c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000049417e44efa13c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a0100000051817e44f7e13c
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000000cc27e44b2223d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000db017f4481623d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000f3417f449aa23d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000a9827f4493e33d
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a010000006bc37f4454243e
+Received 473 bytes from ('127.0.0.1', 49001); groups=[1, 3, 18, 17, 20, 152, 8, 13, 14, 26, 29, 45, 127]
+raw packet: length=473, prefix=b'DATA*', hex=444154412a01000000fc018044e2643eRebuilding frame graph
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/ProFontWindows.ttf'
+[00000] [imgui-error] (current settings: Assert=1, Log=1, Tooltip=1)
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/ProFontWindows.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/ProFontWindows.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Light.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Light.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Light.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Regular.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Regular.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Regular.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+Running scripts/B58_01_logic/B58_01_logic.lua
+Aircraft scripts will be fully reloaded when flight details change. 
+Running scripts/B58_02_dme/B58_02_dme.lua
+Running scripts/B58_50_sound/B58_50_sound.lua
+Running scripts/B58_90_lighting/B58_90_lighting.lua
+Rebuilding frame graph
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/ProFontWindows.ttf'
+[00000] [imgui-error] (current settings: Assert=1, Log=1, Tooltip=1)
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/ProFontWindows.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/ProFontWindows.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Light.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Light.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Light.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Regular.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Regular.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Regular.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+No tris found for airport Klinikum EvB Potsdam
+No tris found for airport [H] Klinikum Elsterwerda
+No tris found for airport [H] Uniklinikum Dresden
+No tris found for airport [H] LRZ Senftenberg
+No tris found for airport [H] Klinikum Herzberg
+No tris found for airport [H] CharitÃ© Berlin
+No tris found for airport [H] Unfallkrankenhaus Berlin
+No tris found for airport Hubertushoehe
+No tris found for airport [H] Bad Saarow Helios Klinkum
+No tris found for airport [H] Klinikum Cottbus
+No tris found for airport [H] Klinikum Frankfurt (Oder)
+No tris found for airport [H] Klinikum Berlin Buch
+No tris found for airport [H] Immanuel Klinikum Bernau
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/ProFontWindows.ttf'
+[00000] [imgui-error] (current settings: Assert=1, Log=1, Tooltip=1)
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/Fl[2026-12-28 22:41:07] Detected 1 new line(s); copied 17 lines to /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/FlightLog1.0.csv; ACF=BE58 ICAO_D=EDBX ICAO_A=EDBX DATE_FLIGHT=20261228 TIME_FLIGHT=2231
+[2026-12-28 22:41:07] Created flight directory structure: /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/{xp_logs_stats,geo,data,capture}
+[2026-12-28 22:41:07] Copied UDP logger CSV to /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/data/20261228_2231_BE58_EDBX_EDBX.csv
+[2026-12-28 22:41:07] Running flight plot script for 20261228_2231_BE58_EDBX_EDBX.csv
+[2026-12-28 22:41:07] Flight plot script completed successfully for 20261228_2231_BE58_EDBX_EDBX.csv
+[2026-12-28 22:41:07] Copied flight KML to /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/geo/EDBX-EDBX_20261228_2231.kml
+[2026-12-28 22:41:07] Running KMZ generator for EDBX-EDBX_20261228_2231.kml
+[2026-12-28 22:41:08] Created flight KMZ: /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/geo/20261228_2231_BE58_EDBX_EDBX.kmz
+[2026-12-28 22:41:09] Copied X-Plane log file to /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/xp_logs_stats/Log.txt
+[2026-12-28 22:41:09] Copied X-Plane log file to /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/xp_logs_stats/telemetry_0.tlm
+[2026-12-28 22:41:09] Running landing analysis for /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/data/20261228_2231_BE58_EDBX_EDBX.csv
+[2026-12-28 22:41:17] Landing analysis script completed successfully for /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/data/20261228_2231_BE58_EDBX_EDBX.csv
+[2026-12-28 22:41:17] Updating landing analysis in the webapp
+[2026-12-28 22:41:17] Successfully updated landing analysis in the webapp
+yWithLua/Custom_Fonts/ProFontWindows.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/ProFontWindows.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Light.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Light.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Light.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Regular.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Regular.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+[00000] While loading './Resources/plugins/FlyWithLua/Custom_Fonts/Roboto-Regular.ttf'
+[00000] [imgui-error] In window 'NULL': Could not load font file!
+28-12-2026 22:41:20.012 <Main Thread    > INFO Main: Disabling plugin
+[2026-12-28 22:41:20.201 DEBUG]: void XPluginDisable() Little Xpconnect
+[2026-12-28 22:41:20.213 DEBUG]: void XPluginDisable() Little Xpconnect Terminating thread
+[2026-12-28 22:41:20.213 DEBUG]: LittleXpconnect virtual void SharedMemoryWriter::run() terminate true
+[2026-12-28 22:41:20.213 INFO ]: LittleXpconnect virtual void SharedMemoryWriter::run() Detached from "LittleXpconnect" native "/tmp/qipc_sharedmemory_LittleXpconnect95a51c8248d6bdb605dc1935e50241bbbbc64b65"
+[2026-12-28 22:41:20.213 DEBUG]: virtual SharedMemoryWriter::~SharedMemoryWriter()
+[2026-12-28 22:41:20.213 DEBUG]: xpc::XpConnect::~XpConnect()
+[2026-12-28 22:41:20.213 DEBUG]: void XPluginDisable() Little Xpconnect Terminating thread done
+28-12-2026 22:41:20.238 <Main Thread    > INFO Main: Asked to stop, cleaning up...
+28-12-2026 22:41:20.322 <Main Thread    > INFO Main: Done cleaning up, exiting now.
+0x00000005: deleting my context 0x18385920
+[2026-12-28 22:41:20.487 DEBUG]: void XPluginStop() Little Xpconnect Logging shutdown
+[2026-12-28 22:41:20.488 DEBUG]: void XPluginStop() Little Xpconnect Logging shutdown done
+[2026-12-28 22:41:22] X-Plane is no longer running; stopping the UDP logger
+[2026-12-28 22:41:22] Stopped xplane_udp_csv.py process 40678 with SIGTERM
+[2026-12-28 22:41:22] X-Plane shutdown detected; debrief watcher exiting

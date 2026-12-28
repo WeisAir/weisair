@@ -7,7 +7,7 @@ import sys
 from pathlib import Path, PurePosixPath
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-WEBAPP_DIRECTORY = SCRIPT_DIR / "webapp"
+WEBAPP_DIRECTORY = SCRIPT_DIR.parents[1] / "webapp"
 
 
 def quote_sftp_path(path):

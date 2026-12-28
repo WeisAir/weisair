@@ -628,6 +628,26 @@
         "width": 1920,
         "height": 1080
       }
+    ],
+    "20261228_2231_BE58_EDBX_EDBX": [
+      {
+        "src": "data/photos/20261228_2231_BE58_EDBX_EDBX/photo-001.webp",
+        "originalName": "Baron_58 - 2026-12-28 10.34.08 PM.png",
+        "sourceSize": 5716506,
+        "sourceModifiedNs": "1798493649515507905",
+        "size": 180434,
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "src": "data/photos/20261228_2231_BE58_EDBX_EDBX/photo-002.webp",
+        "originalName": "Baron_58 - 2026-12-28 10.37.32 PM.png",
+        "sourceSize": 4593971,
+        "sourceModifiedNs": "1798493852640307997",
+        "size": 123990,
+        "width": 1920,
+        "height": 1080
+      }
     ]
   }
 }

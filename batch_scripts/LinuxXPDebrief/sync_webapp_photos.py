@@ -12,7 +12,7 @@ from PIL import Image, ImageOps
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 FLIGHT_DIRECTORY = SCRIPT_DIR / "flights"
-PHOTO_DIRECTORY = SCRIPT_DIR / "webapp" / "data" / "photos"
+PHOTO_DIRECTORY = SCRIPT_DIR.parents[1] / "webapp" / "data" / "photos"
 MANIFEST_PATH = PHOTO_DIRECTORY / "manifest.json"
 FLIGHT_NAME_PATTERN = re.compile(r"^\d{8}_\d{4}_[A-Za-z0-9_-]+_[A-Za-z0-9_-]+_[A-Za-z0-9_-]+$")
 IMAGE_SUFFIXES = {".png", ".jpg", ".jpeg", ".webp"}

@@ -8,7 +8,9 @@ from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 FLIGHT_DIRECTORY = SCRIPT_DIR / "flights"
-FLIGHT_FOLDERS_DESTINATION = SCRIPT_DIR / "webapp" / "data" / "flight-folders.json"
+FLIGHT_FOLDERS_DESTINATION = (
+    SCRIPT_DIR.parents[1] / "webapp" / "data" / "flight-folders.json"
+)
 FLIGHT_NAME_PATTERN = re.compile(
     r"^\d{8}_\d{4}_[A-Za-z0-9_-]+_[A-Za-z0-9_-]+_[A-Za-z0-9_-]+$"
 )

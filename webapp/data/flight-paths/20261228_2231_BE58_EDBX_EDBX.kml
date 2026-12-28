@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+ <Style id="line-style">
+      <LineStyle>
+        <color>ffff55ff</color>
+        <width>4</width>
+      </LineStyle>
+      <PolyStyle><color>8fff55ff</color></PolyStyle>
+    <IconStyle><color>ffc2ff0b</color></IconStyle>
+    <LabelStyle><color>ff00ffff</color></LabelStyle>
+    <BalloonStyle>
+    <text><![CDATA[<center><b><font size=4>EDBX-EDBX</font><br/> Görlitz &RightArrow; <br/> &RightArrow; Görlitz<br/></b></center><pre>
+Date        : 2026-12-28 local
+Aircaft     : BE58
+Distance    : 12nm
+Duration    : 00:07:52
+Altitudes   : ^~v
+Waypoints   : 2
+Trackpoints : 67
+</pre>
+<p style="font-size:8px">KMLLogger 1.0.1 2026-01-02 (Mike Nixon)</p>]]></text>
+     </BalloonStyle>
+ </Style>
+<styleUrl>#line-style</styleUrl>
+ <Style id="fix-style">
+    <IconStyle><color>ffc2ff0b</color></IconStyle>
+    <LabelStyle><color>ff00ffff</color></LabelStyle>
+    <BalloonStyle><text>
+    <![CDATA[<center><b><font size=5>$[name]</font> <font size=4>($[description])</font><br/>Görlitz &RightArrow; <br/>&RightArrow; Görlitz<br/>(BE58)</b></center><br/>
+<pre>
+gs  : $[gs]kts
+alt : $[alt]ft
+agl : $[agl]ft
+hdg : $[dn]°    
+vs  : $[vs]ft/min
+wind: $[wd]°/$[ws]kts
+QNH : $[qnh]
+time: $[time]Z
+</pre>]]></text></BalloonStyle>
+</Style>
+<Placemark>
+        <name>EDBX: Görlitz [BE58]</name>
+        <description>APT</description>
+		<styleUrl>#fix-style</styleUrl>
+        <Style><IconStyle><scale>1.0</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+        <ExtendedData>
+          <Data name="gs"><value>0</value></Data>
+          <Data name="alt"><value>800</value></Data>
+          <Data name="agl"><value>0</value></Data>
+          <Data name="dn"><value>232</value></Data>
+          <Data name="vs"><value>0</value></Data>
+          <Data name="wd"><value>0</value></Data>
+          <Data name="ws"><value>0</value></Data>
+          <Data name="qnh"><value>29.92hg/1013.2hPa</value></Data>
+          <Data name="time"><value>11:14:03</value></Data>
+        </ExtendedData>
+ 		<Point>
+           <altitudeMode>absolute</altitudeMode>
+   		 <coordinates>14.95522022,51.16085919,235</coordinates>
+		</Point>
+ </Placemark>
+<Placemark>
+        <name>EDBX: Görlitz [BE58]</name>
+        <description>APT</description>
+		<styleUrl>#fix-style</styleUrl>
+        <Style><IconStyle><scale>1.0</scale><Icon><href>https://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+        <ExtendedData>
+          <Data name="gs"><value>0</value></Data>
+          <Data name="alt"><value>800</value></Data>
+          <Data name="agl"><value>0</value></Data>
+          <Data name="dn"><value>29</value></Data>
+          <Data name="vs"><value>0</value></Data>
+          <Data name="wd"><value>1</value></Data>
+          <Data name="ws"><value>0</value></Data>
+          <Data name="qnh"><value>29.92hg/1013.2hPa</value></Data>
+          <Data name="time"><value>11:23:54</value></Data>
+        </ExtendedData>
+ 		<Point>
+           <altitudeMode>absolute</altitudeMode>
+   		 <coordinates>14.95328303,51.16030006,235</coordinates>
+		</Point>
+ </Placemark>
+      <Placemark>
+      <name>EDBX-EDBX</name>
+      <styleUrl>#line-style</styleUrl>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellate>0</tessellate>
+        <altitudeMode>absolute</altitudeMode>
+        <coordinates>
+          14.95522022,51.16085919,235
+          14.95476260,51.16069026,235
+          14.95453838,51.16060952,235
+          14.95426927,51.16050364,235
+          14.95396726,51.16037648,235
+          14.95362137,51.16022939,235
+          14.95324479,51.16006905,235
+          14.95283236,51.15989343,235
+          14.95238014,51.15970452,235
+          14.95137400,51.15929587,235
+          14.94805021,51.15801362,266
+          14.94244232,51.15547143,342
+          14.93805723,51.15168752,391
+          14.93456577,51.14666850,407
+          14.93095874,51.14149147,429
+          14.92820646,51.13586585,468
+          14.92725535,51.13002732,483
+          14.93137905,51.12538516,535
+          14.93877323,51.12236376,525
+          14.94700777,51.11971295,532
+          14.95557291,51.11759401,534
+          14.96428143,51.11636996,529
+          14.97267796,51.11577478,519
+          14.98069474,51.11589378,503
+          14.98747987,51.11752381,489
+          14.99403951,51.12010530,467
+          15.00035692,51.12322077,514
+          15.00489490,51.12728843,538
+          15.00744290,51.13233990,543
+          15.00838748,51.13789598,572
+          15.00531400,51.14239264,580
+          14.99990100,51.14583298,538
+          14.99414237,51.14890953,509
+          14.98845729,51.15173497,495
+          14.98282222,51.15436791,490
+          14.97698194,51.15691284,476
+          14.97072784,51.15870428,479
+          14.96392068,51.15873794,465
+          14.95685669,51.15835649,448
+          14.94995997,51.15766266,448
+          14.94342088,51.15613464,435
+          14.93698481,51.15443573,433
+          14.93040689,51.15282379,423
+          14.92418641,51.15132766,430
+          14.91781259,51.14983717,447
+          14.91111052,51.14829832,483
+          14.90873446,51.14491952,531
+          14.91515727,51.14373523,512
+          14.92148013,51.14706675,405
+          14.92827878,51.14924679,341
+          14.93442943,51.15113539,301
+          14.93943847,51.15381291,269
+          14.94409826,51.15625243,253
+          14.94894605,51.15829998,235
+          14.94928012,51.15840896,235
+          14.94976881,51.15858302,235
+          14.95021904,51.15875801,235
+          14.95063603,51.15893532,235
+          14.95101469,51.15910995,235
+          14.95135902,51.15928111,235
+          14.95166814,51.15945104,235
+          14.95194549,51.15961469,235
+          14.95220322,51.15974983,235
+          14.95244825,51.15985843,235
+          14.95250471,51.15988207,235
+          14.95266630,51.15994882,235
+          14.95328303,51.16030006,235
+       </coordinates>
+      </LineString>
+    </Placemark>
+</Document>
+</kml>

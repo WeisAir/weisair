@@ -2,8 +2,8 @@
 
 # Configurable application paths and commands.
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-USB_CHECK_SCRIPT="${SCRIPT_DIR}/check_connected_devices.sh"
-AIRAC_DOWNLOADER_SCRIPT="${SCRIPT_DIR}/../AIRAC_downloader/download_airac.sh"
+USB_CHECK_SCRIPT="${SCRIPT_DIR}/scripts/check_connected_devices.sh"
+AIRAC_DOWNLOADER_SCRIPT="${SCRIPT_DIR}/scripts/AIRAC_downloader/download_airac.sh"
 LITTLENAVMAP_EXECUTABLE="/home/stephan/X-Plane-12-Assets/tools/LittleNavmap-linux-ubuntu-24.04-3.0.18/littlenavmap"
 # Override with WEISAIR_OPENTRACK_EXECUTABLE if opentrack is installed elsewhere.
 OPENTRACK_EXECUTABLE="${WEISAIR_OPENTRACK_EXECUTABLE:-/home/stephan/dev/opentrack/build/install/bin/opentrack}"
@@ -18,8 +18,8 @@ DEBRIEF_ENABLED="${WEISAIR_DEBRIEF_ENABLED:-true}"
 LITTLENAVMAP_ENABLED="${WEISAIR_LITTLENAVMAP_ENABLED:-false}"
 # Set WEISAIR_OPENTRACK_ENABLED=false to skip the headtracker.
 OPENTRACK_ENABLED="${WEISAIR_OPENTRACK_ENABLED:-true}"
-UDP_LOGGER_SCRIPT="../udpLogger/xplane_udp_csv.py"
-UDP_LOG_CSV="${SCRIPT_DIR}/../udpLogger/xplane_log.csv"
+UDP_LOGGER_SCRIPT="${SCRIPT_DIR}/scripts/udpLogger/xplane_udp_csv.py"
+UDP_LOG_CSV="${SCRIPT_DIR}/scripts/udpLogger/xplane_log.csv"
 PYTHON_EXECUTABLE="python3"
 STATUS_BAR_SCRIPT="${SCRIPT_DIR}/WeisAir_XP12_Launcher_status.py"
 # Set WEISAIR_STATUS_BAR=0 to use the original launcher without the status bar.

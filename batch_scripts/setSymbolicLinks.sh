@@ -77,9 +77,8 @@ for dir in /mnt/58AEA11AAEA0F224/3_ARPT/KaiTak_VHHX_XP12/apt/*/; do ln -s "$dir"
 #Aircrafts
 ln -s /mnt/58AEA11AAEA0F224/Aircraft/ /home/stephan/X-Plane\ 12/Aircraft
 
-#Lua/Py Scripts (Linux X-Plane installation -> local weisair repo on primary machine)
-ln -s /home/stephan/dev/weisair/junctions/Scripts /home/stephan/X-Plane-12-Assets/plugins/FlyWithLua/Scripts
-ln -s /home/stephan/dev/weisair/junctions/PythonScripts /home/stephan/X-Plane-12-Assets/plugins/PythonPlugins
+#Lua Scripts (Linux X-Plane installation -> local weisair repo on primary machine)
+ln -s /home/stephan/dev/weisair/devices/instrument_panel/FlywithLua_Scripts /home/stephan/X-Plane-12-Assets/plugins/FlyWithLua/Scripts
 
 #XPME Base Files
 #for dir in /home/stephan/X-Plane-12-Assets/XPME_base/*/; do ln -s "$dir" /home/stephan/X-Plane-12-Assets/Custom\ Scenery/; done

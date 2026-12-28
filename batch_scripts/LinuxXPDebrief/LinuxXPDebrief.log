@@ -1145,3 +1145,214 @@ Published 5 landing profiles for 13 destination airports to /home/stephan/dev/we
 [2026-12-25 23:48:57] X-Plane is no longer running; stopping the UDP logger
 [2026-12-25 23:48:57] Stopped xplane_udp_csv.py process 58431 with SIGTERM
 [2026-12-25 23:48:57] X-Plane shutdown detected; debrief watcher exiting
+Published 7 flight folders to /home/stephan/dev/weisair/webapp/data/flight-folders.json
+Published 68 optimized screenshots for 7 flights to /home/stephan/dev/weisair/webapp/data/photos
+Published plots for 7 flights (7 interactive, 7 PNG) to /home/stephan/dev/weisair/webapp/data/statistics
+Published flight paths for 7 flights to /home/stephan/dev/weisair/webapp/data/flight-paths
+[2026-12-28 22:23:43] Updating landing analysis in the webapp
+Published 5 landing profiles for 13 destination airports to /home/stephan/dev/weisair/webapp/data/landings
+[2026-12-28 22:23:43] Successfully updated landing analysis in the webapp
+[2026-12-28 22:23:43] Watcher started; monitoring /home/stephan/X-Plane 12/FlightLog1.0.csv and /home/stephan/X-Plane 12/X-Plane-x86_64 every 5 seconds
+[2026-12-28 22:23:43] Initial flight log record count: 16
+[2026-12-28 22:23:48] Detected X-Plane running; will stop the UDP logger after X-Plane exits
+[2026-12-28 22:41:07] Detected 1 new line(s); copied 17 lines to /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/FlightLog1.0.csv; ACF=BE58 ICAO_D=EDBX ICAO_A=EDBX DATE_FLIGHT=20261228 TIME_FLIGHT=2231
+[2026-12-28 22:41:07] Created flight directory structure: /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/{xp_logs_stats,geo,data,capture}
+Published 8 flight folders to /home/stephan/dev/weisair/webapp/data/flight-folders.json
+[2026-12-28 22:41:07] Copied UDP logger CSV to /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/data/20261228_2231_BE58_EDBX_EDBX.csv
+[2026-12-28 22:41:07] Running flight plot script for 20261228_2231_BE58_EDBX_EDBX.csv
+Gnuplot data:   20261228_2231_BE58_EDBX_EDBX.dat
+Gnuplot script: 20261228_2231_BE58_EDBX_EDBX.gnuplot
+Plot image:     20261228_2231_BE58_EDBX_EDBX.png
+Interactive HTML: 20261228_2231_BE58_EDBX_EDBX.html
+HTML assets:     20261228_2231_BE58_EDBX_EDBX_assets
+[2026-12-28 22:41:07] Flight plot script completed successfully for 20261228_2231_BE58_EDBX_EDBX.csv
+Published plots for 8 flights (8 interactive, 8 PNG) to /home/stephan/dev/weisair/webapp/data/statistics
+[2026-12-28 22:41:07] Copied flight KML to /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/geo/EDBX-EDBX_20261228_2231.kml
+Published flight paths for 8 flights to /home/stephan/dev/weisair/webapp/data/flight-paths
+[2026-12-28 22:41:07] Running KMZ generator for EDBX-EDBX_20261228_2231.kml
+-> Starte Erstellung des KMZ-Pakets...
+-> Screenshot-Zeitfilter anhand von 1 Fluglog-Zeitfenster(n).
+[FLIGHT DEBUG] Baron_58 - 2026-12-03 10.43.13 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-12-03 10.43.07 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-11-12 09.54.28 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-09-28 10.05.47 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-18 11.04.27 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-10-14 10.37.43 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.49.33 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-14 10.36.19 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-13 08.25.45 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.39.22 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-12-03 10.27.12 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.05.24 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.45.09 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-09-28 10.05.31 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-14 10.36.35 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-28 10.04.10 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-18 11.04.43 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.37.13 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-28 10.32.55 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-18 11.03.28 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-13 08.24.55 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-09-28 10.06.46 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.31.19 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-12-14 03.34.50 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-10-05 11.24.48 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-12-03 10.27.29 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.50.36 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-11-12 10.05.29 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-18 11.03.08 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-13 08.26.16 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.51.28 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-13 08.22.16 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-12-14 03.36.03 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-28 10.17.37 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-12-03 10.18.37 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-12-03 11.28.35 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-18 11.44.12 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.31.13 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-10-29 08.46.58 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.43.38 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-28 10.09.44 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.37.09 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-13 08.25.12 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-13 08.27.23 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-18 11.43.32 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-12-14 03.39.43 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-09-28 10.05.50 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-28 10.05.29 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-28 10.09.35 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-12-03 11.25.11 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-11-12 10.15.30 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-12-14 03.36.36 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.49.47 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-29 08.47.09 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-12-14 03.32.04 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-12-03 10.46.31 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.06.39 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-28 10.21.51 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-07 11.20.37 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-12-03 11.19.39 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.45.15 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-11-12 10.02.36 PM.png: SKIPPED (aircraft does not match BE58)
+[GPS DEBUG] Baron_58 - 2026-12-28 10.34.08 PM.png: lon=14.92764722, lat=51.13439444
+[TIME DEBUG] Baron_58 - 2026-12-28 10.34.08 PM.png: timestamp=2026-12-28T21:34:08+00:00; source=filename; flight-log-ranges=1; route=<none> to <none>; INCLUDED
+[FLIGHT DEBUG] b738 - 2026-11-12 10.01.34 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-12-03 11.26.14 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-28 10.37.49 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-28 10.22.45 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-18 11.01.21 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-12-14 03.37.51 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-11-12 10.10.38 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-12-03 10.39.39 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.49.19 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-28 10.34.24 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-11-12 10.14.46 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.07.00 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-11-10 10.18.34 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-12-03 11.22.18 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-28 10.35.54 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-13 08.27.40 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-12-14 03.24.22 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.23.59 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-28 10.22.21 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.34.01 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-12-03 11.28.44 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-12-14 03.29.22 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-13 08.25.23 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.51.38 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.37.12 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-12-14 03.40.06 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-11-10 10.18.23 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-09-28 10.06.57 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-28 10.32.02 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-13 08.26.45 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.47.31 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.48.39 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.37.08 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-18 11.01.43 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-11-12 10.01.48 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-13 08.26.42 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-11-10 10.18.37 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-12-03 10.09.45 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-09-28 10.07.17 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-12-03 11.26.53 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.11.24 AM.png: SKIPPED (aircraft does not match BE58)
+[GPS DEBUG] Baron_58 - 2026-12-28 10.37.32 PM.png: lon=14.97361389, lat=51.15808611
+[TIME DEBUG] Baron_58 - 2026-12-28 10.37.32 PM.png: timestamp=2026-12-28T21:37:32+00:00; source=filename; flight-log-ranges=1; route=<none> to <none>; INCLUDED
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.52.13 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-12-03 10.02.00 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-13 08.25.33 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-29 08.46.40 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-18 11.00.18 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-12-14 03.33.06 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-13 08.25.03 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-29 08.47.36 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.49.43 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-11-10 10.19.17 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-11-12 10.16.44 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.19.46 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-18 11.45.09 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-13 08.26.00 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.37.13 PM 1.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-11-12 10.00.31 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-11-10 10.18.22 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.37.11 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-11-12 10.16.16 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-12-03 10.05.24 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-11-12 10.17.30 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-13 08.22.58 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.49.12 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-12-14 03.32.59 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-12-14 03.37.24 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-18 11.05.00 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.37.06 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-09-28 10.05.38 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.23.28 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-12-14 03.36.51 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.47.21 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.51.52 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-12-03 11.15.01 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-28 10.05.15 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] Baron_58 - 2026-10-31 10.37.13 PM 2.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] SSG_B748-I_12 - 2026-12-13 08.23.36 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-11-10 10.18.39 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] b738 - 2026-12-03 11.18.41 PM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-10-18 11.43.29 PM.png: SKIPPED (date does not match 20261228)
+[FLIGHT DEBUG] b738 - 2026-10-26 11.36.41 AM.png: SKIPPED (aircraft does not match BE58)
+[FLIGHT DEBUG] Baron_58 - 2026-12-03 10.44.34 PM.png: SKIPPED (date does not match 20261228)
+
+-> KML wurde erfolgreich um 2 passende Bild-Placemarks erweitert.
+-> 81 Bilder passten nicht zum Flugzeug.
+-> 63 Bilder passten nicht zum Flugdatum.
+-> 2 passende Bilder wurden nach '/home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/capture' kopiert.
+ 🎉 Erfolg: KMZ-Datei wurde unter '20261228_2231_BE58_EDBX_EDBX.kmz.tmp.41867' erstellt!
+[2026-12-28 22:41:08] Created flight KMZ: /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/geo/20261228_2231_BE58_EDBX_EDBX.kmz
+Published 70 optimized screenshots for 8 flights to /home/stephan/dev/weisair/webapp/data/photos
+[2026-12-28 22:41:09] Copied X-Plane log file to /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/xp_logs_stats/Log.txt
+[2026-12-28 22:41:09] Copied X-Plane log file to /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/xp_logs_stats/telemetry_0.tlm
+[2026-12-28 22:41:09] Running landing analysis for /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/data/20261228_2231_BE58_EDBX_EDBX.csv
+Traceback (most recent call last):
+  File "/home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/scripts/ApproachRunwayProfileExporter/runway_profile-v14.py", line 1049, in <module>
+    main()
+  File "/home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/scripts/ApproachRunwayProfileExporter/runway_profile-v14.py", line 919, in main
+    prof = build_runway_profile(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/scripts/ApproachRunwayProfileExporter/runway_profile-v14.py", line 762, in build_runway_profile
+    raw_elev_m, used_dsf = extract_elevations_from_dsf_stack(
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/scripts/ApproachRunwayProfileExporter/runway_profile-v14.py", line 416, in extract_elevations_from_dsf_stack
+    raise RuntimeError(
+RuntimeError: No base terrain mesh found for +50+010/+51+014.dsf in the selected scenery layers.
+WARNING: Sloped runway profile extraction failed for EDBX (exit status 1); using flat runway elevations from apt.dat.
+Running runway profile generator for EDBX in /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/landings/EDBX...
+Created 1 flat runway references for EDBX from apt.dat.
+Matched approach to EDBX RWY 24 (length 752 m, width 40 m)
+Saved flight-to-runway profile chart to: /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/landings/EDBX/20261228_2231_BE58_EDBX_EDBX_EDBX_RWY_24_flight_profile.png
+Saved interactive landing data to: /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/landings/EDBX/20261228_2231_BE58_EDBX_EDBX_EDBX_RWY_24_landing_data.json
+[2026-12-28 22:41:17] Landing analysis script completed successfully for /home/stephan/dev/weisair/batch_scripts/LinuxXPDebrief/flights/20261228_2231_BE58_EDBX_EDBX/data/20261228_2231_BE58_EDBX_EDBX.csv
+[2026-12-28 22:41:17] Updating landing analysis in the webapp
+Published 6 landing profiles for 13 destination airports to /home/stephan/dev/weisair/webapp/data/landings
+[2026-12-28 22:41:17] Successfully updated landing analysis in the webapp
+[2026-12-28 22:41:22] X-Plane is no longer running; stopping the UDP logger
+[2026-12-28 22:41:22] Stopped xplane_udp_csv.py process 40678 with SIGTERM
+[2026-12-28 22:41:22] X-Plane shutdown detected; debrief watcher exiting

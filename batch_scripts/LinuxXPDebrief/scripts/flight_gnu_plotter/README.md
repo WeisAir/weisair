@@ -6,7 +6,7 @@ version of the plot.
 Rendering the PNG requires the `gnuplot` executable to be available in `PATH`.
 
 ```sh
-python analysis/plot_xplane_flight.py path/to/xplane_log.csv
+python batch_scripts/LinuxXPDebrief/scripts/flight_gnu_plotter/plot_xplane_flight.py path/to/xplane_log.csv
 ```
 
 The default plot uses Zulu time on the x-axis, pressure altitude on the left
@@ -28,7 +28,7 @@ data. Dotted vertical guides connect each event time through the graph and
 event rows. Nearby events within a row are staggered into separate lanes to
 keep their labels readable.
 The plotter resolves either generic UDP headers or
-the readable names from `batch_scripts/udpLogger/xplane_udp_mapping.csv`.
+the readable names from `batch_scripts/LinuxXPLauncher/scripts/udpLogger/xplane_udp_mapping.csv`.
 Fields not present in a log are reported and skipped. The provided
 `xplane_log_b738_enva_enrm.csv` does not contain the mapped indicated-airspeed
 field (`vind_kias`), so its speed series is omitted unless that field is logged.

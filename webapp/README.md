@@ -83,7 +83,7 @@ buttons or the left/right arrow keys to browse that flight's screenshots; the
 gallery wraps from the last image to the first and vice versa.
 
 For a manual refresh after changing debrief data outside the watcher, run
-`python3 ../update_webapp.py` from this directory. It updates
+`python3 ../batch_scripts/LinuxXPDebrief/update_webapp.py` from this directory. It updates
 `data/FlightLog1.0.csv` only when its contents differ, then runs the screenshot,
 statistics, flight-path, and landing-analysis publishers.
 
@@ -115,8 +115,8 @@ Replace the example values with the connection details from your hosting
 account. Then run from this directory:
 
 ```sh
-python3 ../deploy_webapp.py strato-weisair public_html/weisair --dry-run
-python3 ../deploy_webapp.py strato-weisair public_html/weisair
+python3 ../batch_scripts/LinuxXPDebrief/deploy_webapp.py strato-weisair public_html/weisair --dry-run
+python3 ../batch_scripts/LinuxXPDebrief/deploy_webapp.py strato-weisair public_html/weisair
 ```
 
 Replace the example remote directory with the web root from your hosting

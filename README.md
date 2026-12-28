@@ -1,4 +1,4 @@
-![WeisAir Logo](batch_scripts\LinuxXPDebrief\webapp\custom_assets\weisair_logo_dark.png)
+![WeisAir Logo](webapp/custom_assets/weisair_logo_dark.png)
 
 # Repository Description
 This repository contains all the individual customizations of my X-Plane 12 home flight simulator setup that I call <b> WeisAir Appliance </b>. It comprises configuration files, scripts for all used HID devices but also documentation and imagery such as icons, logos and artwork.
@@ -129,23 +129,13 @@ This chapter lists the required congiguration for individual hardware and softwa
   - Allow webfmc-win.exe (located in %XPLANEDIR%/Resources/Plugins/webfmc/bin) within private network
   - **ToDo** Add Screenshots
 
-#### Junctions
+#### Shared X-Plane Assets
 
-I decided to create file system junctions to hard disk directories that I use in multiple usage scenarios. That allowes me to:
-
-- have multiple installations of X-Plane 12 running in parallel (e.g. stable version / latest beta version) without having large files doubled such as
-  - Scenery
-  - Aircrafts
-  - Screenshots / Recordings
-
-- Have all my custom configuration in one place (i.e. this repo) to maintain the code centrally and just link it to the X-Plane Configuration, e.g.
-  - Lua Scripts
-  - AirManager Instruments / Panel
-  - Custom StreamDeck Graphics
-
-The following table shows the most relevant junctions and their purpose:.
-
-**ToDo**: Add table
+The former `junctions/` repository directory has been removed. Assets maintained
+here now live in their owning directories, including
+`devices/instrument_panel/FlywithLua_Scripts`, `airmanager/`, and
+`devices/streamdeck/`. On Linux, `batch_scripts/setSymbolicLinks.sh` links the
+FlyWithLua scripts into the X-Plane installation.
 
 ### X-Plane 12 Settings
 #### Graphics

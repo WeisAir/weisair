@@ -23,7 +23,7 @@
     },
     {
       "icao": "EDBX",
-      "flightCount": 1,
+      "flightCount": 2,
       "runways": [
         "06",
         "24"
@@ -36,6 +36,14 @@
           "version": "1796373718456263284",
           "dataSrc": "data/landings/EDBX/20261203_2238_BE58_EDAB_EDBX_EDBX_RWY_06_landing_data.json",
           "dataVersion": "1796373718459776029"
+        },
+        {
+          "src": "data/landings/EDBX/20261228_2231_BE58_EDBX_EDBX_EDBX_RWY_24_flight_profile.png",
+          "name": "20261228_2231_BE58_EDBX_EDBX_EDBX_RWY_24_flight_profile.png",
+          "runway": "24",
+          "version": "1798494076987001765",
+          "dataSrc": "data/landings/EDBX/20261228_2231_BE58_EDBX_EDBX_EDBX_RWY_24_landing_data.json",
+          "dataVersion": "1798494076988559813"
         }
       ]
     },

@@ -1,30 +1,24 @@
 # Ignore
 /configs/fms_data_manager_backups
-/configs/flywithlua_scripts/
 /configs/preferences
 /devices/EFB/app/node_modules
 /docs/issues
-/junctions/Global Scenery/
-/junctions/screenshots/
-/junctions/tmp/
-#/junctions/Scripts/
-/junctions/Scripts/3jFPS12*
-/junctions/Scripts/LandingRate.lua
-/junctions/Scripts/streamdeck_handlers*
-/junctions/Aircraft/
+/devices/instrument_panel/FlywithLua_Scripts/3jFPS12*
+/devices/instrument_panel/FlywithLua_Scripts/LandingRate.lua
+/devices/instrument_panel/FlywithLua_Scripts/streamdeck_handlers*
 /licenses
-/performance_tests/xp_fps_tests/*
-/performance_tests/xplane_fps_testautomation/XPFiles/*
+/docs/performance_tests/xp_fps_tests/*
+/batch_scripts/xplane_fps_testautomation/XPFiles/*
 /tools/
-/devices/streamdeck/xplane-streamdeck-profiles/sdprofileconversion/B738
-/devices/streamdeck/xplane-streamdeck-profiles/sdprofileconversion/B733
-/devices/streamdeck/xplane-streamdeck-profiles/sdprofileconversion/B748
-/devices/streamdeck/xplane-streamdeck-profiles/sdprofileconversion/E170
+/devices/streamdeck/profiles/xplane-streamdeck-profiles/sdprofileconversion/B738
+/devices/streamdeck/profiles/xplane-streamdeck-profiles/sdprofileconversion/B733
+/devices/streamdeck/profiles/xplane-streamdeck-profiles/sdprofileconversion/B748
+/devices/streamdeck/profiles/xplane-streamdeck-profiles/sdprofileconversion/E170
 /WeisAir_XP12_Launcher_status.log
 /WeisAir_XP12_Launcher_applications.log
 /batch_scripts/LinuxXPDebrief/flights
 
 # but not
-#!junctions/Scripts/myarcaze.lua
-#!junctions/Scripts/arcaze_scripts/*.*
-#!junctions/Scripts/weisair_scripts/*.*
+!/devices/instrument_panel/FlywithLua_Scripts/myarcaze.lua
+!/devices/instrument_panel/FlywithLua_Scripts/arcaze_scripts/*.*
+!/devices/instrument_panel/FlywithLua_Scripts/weisair_scripts/*.*

@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-WEBAPP_DATA_DIRECTORY = SCRIPT_DIR / "webapp" / "data"
+WEBAPP_DATA_DIRECTORY = SCRIPT_DIR.parents[1] / "webapp" / "data"
 FLIGHT_LOG_SOURCE = SCRIPT_DIR / "FlightLog1.0.csv"
 FLIGHT_LOG_DESTINATION = WEBAPP_DATA_DIRECTORY / "FlightLog1.0.csv"
 SYNC_SCRIPTS = (

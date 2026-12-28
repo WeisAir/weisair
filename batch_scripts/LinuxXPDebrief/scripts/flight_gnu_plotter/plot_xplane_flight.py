@@ -20,8 +20,10 @@ from urllib.parse import quote, unquote, urlsplit
 
 
 MAPPING_PATH = (
-    Path(__file__).resolve().parent.parent
+    Path(__file__).resolve().parents[4]
     / "batch_scripts"
+    / "LinuxXPLauncher"
+    / "scripts"
     / "udpLogger"
     / "xplane_udp_mapping.csv"
 )

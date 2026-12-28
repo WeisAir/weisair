@@ -11,7 +11,7 @@ from urllib.parse import quote
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 FLIGHT_DIRECTORY = SCRIPT_DIR / "flights"
-STATISTICS_DIRECTORY = SCRIPT_DIR / "webapp" / "data" / "statistics"
+STATISTICS_DIRECTORY = SCRIPT_DIR.parents[1] / "webapp" / "data" / "statistics"
 MANIFEST_PATH = STATISTICS_DIRECTORY / "manifest.json"
 FLIGHT_NAME_PATTERN = re.compile(
     r"^\d{8}_\d{4}_[A-Za-z0-9_-]+_[A-Za-z0-9_-]+_[A-Za-z0-9_-]+$"

@@ -12,7 +12,7 @@ from urllib.parse import quote
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 LANDINGS_DIRECTORY = SCRIPT_DIR / "landings"
-WEBAPP_DATA_DIRECTORY = SCRIPT_DIR / "webapp" / "data"
+WEBAPP_DATA_DIRECTORY = SCRIPT_DIR.parents[1] / "webapp" / "data"
 FLIGHT_LOG_PATH = WEBAPP_DATA_DIRECTORY / "FlightLog1.0.csv"
 WEBAPP_LANDINGS_DIRECTORY = WEBAPP_DATA_DIRECTORY / "landings"
 MANIFEST_PATH = WEBAPP_LANDINGS_DIRECTORY / "manifest.json"

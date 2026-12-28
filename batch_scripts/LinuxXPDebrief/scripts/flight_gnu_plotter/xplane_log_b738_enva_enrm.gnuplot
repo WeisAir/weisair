@@ -1,5 +1,5 @@
 set terminal pngcairo size 1600,900
-set output '/home/stephan/dev/weisair/analysis/xplane_log_b738_enva_enrm.png'
+set output 'xplane_log_b738_enva_enrm.png'
 set title 'xplane_log_b738_enva_enrm' noenhanced
 set xlabel "Zulu time"
 set ylabel "Altitude (ft) / airspeed (kt)"
@@ -19,5 +19,5 @@ set label 1 'Gear Up' at first 40999.418, graph 0.025 center point pt 9 ps 1.2 o
 set label 2 'Flaps DOWN 50%' at first 40912.931, graph 0.08 center point pt 11 ps 1.2 offset 0,1
 set label 3 'Flaps UP 25%' at first 41013.831, graph 0.08 center point pt 9 ps 1.2 offset 0,1
 set label 4 'Flaps UP 0%' at first 41115.458, graph 0.08 center point pt 9 ps 1.2 offset 0,1
-plot '/home/stephan/dev/weisair/analysis/xplane_log_b738_enva_enrm.dat' using 1:2 with lines title 'Altitude (ft)', \
-     '/home/stephan/dev/weisair/analysis/xplane_log_b738_enva_enrm.dat' using 1:3 with lines axes x1y2 title 'Speedbrake (deployment ratio)'
+plot 'xplane_log_b738_enva_enrm.dat' using 1:2 with lines title 'Altitude (ft)', \
+     'xplane_log_b738_enva_enrm.dat' using 1:3 with lines axes x1y2 title 'Speedbrake (deployment ratio)'
