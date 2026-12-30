@@ -210,6 +210,41 @@ actions:
         direction: ltr
         align: center
 
+  - index: 15
+    name: toggle_head_tracker
+    type: single
+    icon: button
+    command: amyinorbit/htrack/toggle
+    special-labels:
+      - label: Toggle
+        text-center:
+          x: center
+          y: 35
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: Head
+        text-center:
+          x: center
+          y: 51
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+      - label: Tracker
+        text-center:
+          x: center
+          y: 67
+        font-path: IBMPlexMono-Bold.ttf
+        font-size: 16
+        color: white
+        direction: ltr
+        align: center
+
+
   - index: 16
     name: landing_lights
     type: single
